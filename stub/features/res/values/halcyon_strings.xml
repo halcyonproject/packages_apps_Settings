@@ -544,4 +544,8 @@
     <!-- Performance activity animations -->
     <string name="activity_anim_perf_override_title">Lightweight activity animations</string>
     <string name="activity_anim_perf_override_summary">Use lightweight spring and alpha animations for activity transitions</string>
+
+    <!-- Running services - Background processes tab -->
+    <string name="background_processes_settings_title">Background processes</string>
+
 </resources>

@@ -597,4 +597,9 @@ Duress PIN works the same way duress password does."</string>
     <string name="duress_pwd_pin_mismatch_error">Duress PINs don\'t match</string>
     <string name="duress_pwd_password_mismatch_error">Duress passwords don\'t match</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">App volume</string>
+    <string name="app_volume_title">Per-app volume control</string>
+    <string name="app_volume_summary">Show per-app volume button into volume dialog</string>
+
 </resources>

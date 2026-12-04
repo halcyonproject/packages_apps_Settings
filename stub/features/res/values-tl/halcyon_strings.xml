@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2017-2021 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Advanced keyboard settings -->
+    <string name="keyboard_extras_title">Mga Dagdag</string>
+    <string name="advanced_keyboard_settings_title">Mga advanced na setting</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">Naka-root na pag-debug</string>
+    <string name="adb_enable_summary_root">Payagan ang pagpapatakbo ng pag-debug ng Android bilang root</string>
+
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
+    <string name="show_dev_countdown_cm">{count, plural,
+      =1      {# hakbang na lang ang natitira bago mo ma-enable ang mga setting ng development.}
+      other   {# hakbang na lang ang natitira bago mo ma-enable ang mga setting ng development.}
+    }</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
+    <string name="show_dev_on_cm">Na-enable mo na ang mga setting ng development!</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
+    <string name="show_dev_already_cm">Hindi na kailangan, na-enable mo na ang mga setting ng development.</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">I-tap para patulugin</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Mag-double-tap sa status bar o lockscreen para patayin ang display</string>
+
+    <!-- Hotspot extras -->
+    <string name="tethering_allow_vpn_upstreams_title">Gamitin ang VPN para sa mga nakakonektang device</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Kapag gumagamit ng VPN ang device na ito, gagamitin ng lahat ng device na nakakonekta sa hotspot ang parehong VPN</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Balasahin ang layout</string>
+    <string name="unlock_scramble_pin_layout_summary">Balasahin ang layout ng PIN kapag ina-unlock ang device</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Purong itim</string>
+    <string name="berry_black_theme_summary">Purong itim na background para sa madilim na tema</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">Gumamit ng assisted GPS</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">Mag-download ng data ng tulong ng satellite mula sa internet na makakapagpabilis nang malaki sa pagsisimula ng GPS. Para sa mga pang-emergency na tawag, palaging pinapayagan ang assisted GPS.</string>
+
+    <!-- Battery Info: Technology -->
+    <string name="battery_technology">Teknolohiya</string>
+
+    <!-- Battery Info: Health -->
+    <string name="battery_health">Kalusugan</string>
+    <string name="battery_health_good">Mabuti</string>
+    <string name="battery_health_overheat">Sobrang init</string>
+    <string name="battery_health_dead">Sira na</string>
+    <string name="battery_health_over_voltage">Sobrang boltahe</string>
+    <string name="battery_health_unspecified_failure">Hindi tinukoy na pagkabigo</string>
+    <string name="battery_health_cold">Malamig</string>
+    <string name="battery_health_unknown">Hindi alam</string>
+
+    <!-- Battery Info: Temperature -->
+    <string name="battery_temperature">Temperatura</string>
+
+    <!-- Battery Info: Voltage -->
+    <string name="battery_voltage">Boltahe</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">Kapasidad ng disenyo</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Maximum Capacity -->
+    <string name="battery_maximum_capacity">Pinakamataas na kapasidad</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">Babala: Maaaring hindi gumana nang maayos ang opsyong ito o magdulot ng pagkawala ng data kaya hindi ito inirerekomenda!</string>
+
+    <!-- Copy to clipboard -->
+    <string name="copied_to_clipboard">Nakopya sa clipboard</string>
+    <string name="longpress_to_clipboard">Pindutin nang matagal para kopyahin</string>
+
+    <!-- Radio Info -->
+    <string name="radio_info_title">Impormasyon ng radyo</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">Mga heads-up na notification</string>
+    <string name="heads_up_notifications_enabled_summary">Ipakita ang mga priyoridad na notification sa isang maliit na lumulutang na window</string>
+
+    <!-- LiveDisplay -->
+    <string name="live_display_summary">I-optimize ang iyong screen batay sa oras ng araw at mga kondisyon sa paligid para mapabuti ang pagbabasa at mabawasan ang pagod sa mata</string>
+    <string name="live_display_mode">Mode ng display</string>
+    <string name="live_display_color_temperature_title">Temperatura ng kulay</string>
+    <string name="live_display_color_temperature_summary">Araw: <xliff:g id="day_temperature">%1$d</xliff:g>K  Gabi: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
+    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
+    <string name="live_display_day">Araw</string>
+    <string name="live_display_night">Gabi</string>
+    <string name="live_display_outdoor_mode_title">Awtomatikong outdoor mode</string>
+    <string name="live_display_outdoor_mode_summary">Awtomatikong taasan ang liwanag at saturation sa ilalim ng matinding sikat ng araw</string>
+    <string name="live_display_anti_flicker_title">Anti flicker</string>
+    <string name="live_display_anti_flicker_summary">Pigilan ang labis na pagkurap at bawasan ang pagod sa mata sa mahinang ilaw. Maaari nitong pababain ang katumpakan ng kulay at maapektuhan ang pagpapakita ng ilang item.</string>
+    <string name="live_display_low_power_title">Bawasan ang paggamit ng kuryente</string>
+    <string name="live_display_low_power_summary">I-adjust ang display para sa pinakamababang paggamit ng kuryente nang walang pagbaba ng kalidad</string>
+    <string name="live_display_enhance_color_title">Pagandahin ang mga kulay</string>
+    <string name="live_display_enhance_color_summary">Pagandahin ang tingkad ng kulay ng balat, tanawin, at iba pang larawan</string>
+    <string name="live_display_color_profile_title">Profile ng kulay</string>
+    <string name="live_display_color_profile_standard_title">Standard</string>
+    <string name="live_display_color_profile_standard_summary">Tumpak na mga kulay at maliliwanag na puti</string>
+    <string name="live_display_color_profile_natural_title">Natural</string>
+    <string name="live_display_color_profile_natural_summary">Makatotohanang mga kulay at kulay ng balat</string>
+    <string name="live_display_color_profile_dynamic_title">Dynamic</string>
+    <string name="live_display_color_profile_dynamic_summary">Pinahusay na mga kulay at maliliwanag na puti</string>
+    <string name="live_display_color_profile_cinema_title">Sinehan</string>
+    <string name="live_display_color_profile_cinema_summary">Perpektong pagpapakita ng kulay para sa video</string>
+    <string name="live_display_color_profile_astronomy_title">Astronomiya</string>
+    <string name="live_display_color_profile_astronomy_summary">Malalim na pula para mapanatili ang night vision</string>
+    <string name="live_display_color_profile_photography_title">Potograpiya</string>
+    <string name="live_display_color_profile_photography_summary">Perpektong pagpapakita ng kulay para sa mga larawan</string>
+    <string name="live_display_color_profile_basic_title">Basic</string>
+    <string name="live_display_color_profile_basic_summary">Gamitin ang display nang hindi naka-calibrate</string>
+    <string name="live_display_color_profile_adaptive_title">Adaptive</string>
+    <string name="live_display_color_profile_adaptive_summary">Umaangkop ang mga kulay sa mga kondisyon sa paligid</string>
+    <string name="live_display_color_profile_reading_title">Pagbabasa</string>
+    <string name="live_display_color_profile_reading_summary">Mas maiinit na kulay para sa mas kaunting pagod sa mata</string>
+    <string name="live_display_color_profile_srgb_title">sRGB</string>
+    <string name="live_display_color_profile_srgb_summary">Mga kulay na tumpak sa sRGB color space</string>
+    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
+    <string name="live_display_color_profile_dci_p3_summary">Mga kulay na tumpak sa DCI-P3 color space</string>
+    <string name="live_display_color_profile_none_title">Default</string>
+    <string name="live_display_color_profile_none_summary">Default na profile ng kulay</string>
+    <string name="live_display_color_profile_hal_native_title">Native</string>
+    <string name="live_display_color_profile_hal_native_summary">Mga kulay na native sa display panel</string>
+    <string name="live_display_color_profile_p3_ce_title">DCI-P3 Enhanced</string>
+    <string name="live_display_color_profile_p3_ce_summary">Pinahusay na mga kulay sa DCI-P3 color space</string>
+    <string name="live_display_color_profile_srgb_d65_title">sRGB D65</string>
+    <string name="live_display_color_profile_srgb_d65_summary">Mga kulay na tumpak sa sRGB color space na may D65 white point</string>
+    <string name="live_display_color_profile_srgb_native_title">sRGB Native</string>
+    <string name="live_display_color_profile_srgb_native_summary">sRGB gamut na may native white point</string>
+    <string name="live_display_color_profile_hdr1_title">HDR</string>
+    <string name="live_display_color_profile_hdr1_summary">Profile ng kulay na high dynamic range</string>
+    <string name="live_display_color_profile_38_default_oled_title">Default ng OLED</string>
+    <string name="live_display_color_profile_38_default_oled_summary">Na-optimize na mga kulay para sa OLED display</string>
+    <string name="live_display_color_profile_02_cool_title">Malamig</string>
+    <string name="live_display_color_profile_02_cool_summary">Mas malamig na white point</string>
+    <string name="live_display_color_profile_01_warm_title">Mainit</string>
+    <string name="live_display_color_profile_01_warm_summary">Mas mainit na white point</string>
+    <string name="live_display_reading_mode_title">Mode ng pagbabasa</string>
+    <string name="live_display_reading_mode_summary">Grayscale mode para sa matagalang pagbabasa</string>
+    <string name="color_calibration_title">Pag-calibrate ng kulay</string>
+    <string name="color_calibration_summary">I-calibrate ang mga kulay sa screen</string>
+    <string name="color_red_title">Pula</string>
+    <string name="color_green_title">Berde</string>
+    <string name="color_blue_title">Asul</string>
+
+    <!-- LiveDisplay : Picture Adjustment -->
+    <string name="picture_adjustment_title">Pag-adjust ng larawan</string>
+    <string name="picture_adjustment_summary">I-adjust ang hue, saturation, intensity, at contrast</string>
+    <string name="adj_hue_title">Hue</string>
+    <string name="adj_saturation_title">Saturation</string>
+    <string name="adj_intensity_title">Intensity</string>
+    <string name="adj_contrast_title">Contrast</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">Mataas na sensitivity sa pagpindot</string>
+    <string name="high_touch_sensitivity_summary">Taasan ang sensitivity ng touchscreen para magamit ito habang nakasuot ng guwantes</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">Pag-hover sa touchscreen</string>
+    <string name="touchscreen_hovering_summary">Pinapayagan kang mag-hover sa screen tulad ng mouse sa mga web browser, remote desktop, atbp</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">Mataas na touch polling rate</string>
+    <string name="high_touch_polling_rate_summary">Taasan ang polling rate ng touchscreen</string>
+
+    <!-- Charging control settings -->
+    <string name="charging_control_title">Kontrol sa pag-charge</string>
+    <string name="charging_control_summary">I-customize ang iskedyul at mga limitasyon sa pag-charge para sa baterya</string>
+    <string name="charging_control_enable_title">I-enable ang kontrol sa pag-charge</string>
+    <string name="charging_control_mode_title">Mode ng pag-charge</string>
+    <string name="charging_control_mode_auto_title">Awtomatikong iskedyul</string>
+    <string name="charging_control_mode_auto_summary">Awtomatikong tukuyin kung kailan magsisimulang mag-charge batay sa mga nakatakdang alarm</string>
+    <string name="charging_control_mode_custom_title">Custom na iskedyul</string>
+    <string name="charging_control_mode_custom_summary">Magtakda ng target na oras hanggang sa mapuno ang charge</string>
+    <string name="charging_control_mode_limit_title">Limitahan ang pag-charge</string>
+    <string name="charging_control_mode_limit_summary">Limitahan ang pag-charge sa isang partikular na porsyento</string>
+    <string name="charging_control_start_time_title">Oras ng pagsisimula</string>
+    <string name="charging_control_start_time_summary">Mag-a-activate ang kontrol sa pag-charge kapag nagsimula kang mag-charge pagkatapos ng %s</string>
+    <string name="charging_control_target_time_title">Target na oras para sa buong charge</string>
+    <string name="charging_control_target_time_summary">Mapupuno ang baterya pagsapit ng %s</string>
+    <string name="charging_control_limit_title">Limitasyon</string>
+    <string name="charging_control_limit_summary">Kasalukuyang limitasyon: %d%%</string>
+    <string name="reset">I-reset</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Hanapin ang sensor ng fingerprint sa harap ng iyong tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Hanapin ang sensor ng fingerprint sa harap ng iyong device.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Hanapin ang sensor ng fingerprint sa harap ng iyong telepono.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Hanapin ang sensor ng fingerprint sa likod ng iyong tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Hanapin ang sensor ng fingerprint sa likod ng iyong device.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Hanapin ang sensor ng fingerprint sa likod ng iyong telepono.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Hanapin ang sensor ng fingerprint sa gilid ng iyong tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Hanapin ang sensor ng fingerprint sa gilid ng iyong device.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Hanapin ang sensor ng fingerprint sa gilid ng iyong telepono.</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Pindutin ang sensor sa harap ng iyong tablet.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Pindutin ang sensor sa harap ng iyong device.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Pindutin ang sensor sa harap ng iyong telepono.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Pindutin ang sensor sa likod ng iyong tablet.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Pindutin ang sensor sa likod ng iyong device.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Pindutin ang sensor sa likod ng iyong telepono.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Pindutin ang sensor sa gilid ng iyong tablet.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Pindutin ang sensor sa gilid ng iyong device.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Pindutin ang sensor sa gilid ng iyong telepono.</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_settings_picker_pattern_size_message">Pumili ng laki ng pattern</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">Ipakita ang error ng pattern</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">Ipakita ang mga tuldok ng pattern</string>
+
+    <!-- Display : Rotation -->
+    <string name="display_rotation_title">Mga setting ng pag-ikot</string>
+    <string name="display_rotation_enabled">Naka-enable ang auto-rotation</string>
+    <string name="display_rotation_disabled">Naka-disable ang auto-rotation</string>
+    <string name="display_rotation_unit">digri</string>
+    <string name="display_rotation_category_title">Mga mode ng pag-ikot</string>
+    <string name="display_rotation_0_title">0 digri</string>
+    <string name="display_rotation_90_title">90 digri</string>
+    <string name="display_rotation_180_title">180 digri</string>
+    <string name="display_rotation_270_title">270 digri</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">Isang beses na auto-brightness</string>
+    <string name="auto_brightness_one_shot_summary">Mangyayari lang ang pag-adjust ng liwanag sa sandaling buksan ang screen</string>
+
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">Smart 5G</string>
+    <string name="smart_5g_summary">Awtomatikong lumipat sa pagitan ng 5G at 4G para mabawasan ang paggamit ng baterya</string>
+
+    <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">Menu ng power</string>
+    <string name="lockscreen_enable_power_menu_summary">Payagan ang pag-access sa menu ng power sa secure na lockscreen</string>
+
+    <!-- Torch Power button gestures -->
+    <string name="power_button_torch_title">Mabilisang flashlight</string>
+    <string name="power_button_torch_summary">Kapag nakapatay ang screen, ang matagal na pagpindot sa power button ay magpapagana sa flashlight</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">Kontrol sa pag-playback</string>
+    <string name="volume_button_music_control_summary">Kapag nakapatay ang screen, ang matagal na pagpindot sa mga volume key ay maglalaktaw ng mga track ng musika</string>
+
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">Umikot sa mga mode</string>
+    <string name="prevent_ringing_option_cycle_summary">Naka-on (umikot sa mga mode)</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">Gisingin kapag isinaksak</string>
+    <string name="wake_when_plugged_or_unplugged_summary">Buksan ang screen kapag kumokonekta o nagdidiskonekta ng pinagmulan ng kuryente</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">Huwag pansinin ang mga flag ng seguridad ng window</string>
+    <string name="ignore_window_secure_summary">Alisin ang mga limitasyon sa screenshot at screenrecord para sa lahat ng app. Maaari itong maging maginhawa sa ilang kaso ngunit maaaring magdulot ng pagtagas ng privacy.</string>
+
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">Mga opsyon sa pag-vibrate habang nasa tawag</string>
+    <string name="incall_vibrate_connect_title">Mag-vibrate kapag kumonekta</string>
+    <string name="incall_vibrate_call_wait_title">Mag-vibrate kapag may naghihintay na tawag</string>
+    <string name="incall_vibrate_disconnect_title">Mag-vibrate kapag nadiskonekta</string>
+
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">Ipakita ang Ambient</string>
+    <string name="doze_gesture_ambient_summary">Ipakita ang Ambient Display sa halip na gisingin nang buo ang screen</string>
+    <string name="gesture_wake_ambient">Ipakita ang Ambient</string>
+    <string name="gesture_wake">Gisingin nang buo</string>
+
+    <!-- Doze enablement -->
+    <string name="doze_enabled_title">Ambient display</string>
+    <string name="doze_enabled_summary">Kung ie-enable ang functionality ng doze package</string>
+
+    <!-- Refresh rate -->
+    <string name="refresh_rate_title">Refresh rate</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (Adaptive)</string>
+    <string name="refresh_rate_vrr_title">Adaptive refresh rate</string>
+    <string name="refresh_rate_vrr_summary">Awtomatikong ibaba ang refresh rate kapag idle ang display, para makatipid ng baterya. Maaaring magdulot ng pagkurap o pagbabago ng kulay sa ilang display</string>
+    <string name="refresh_rate_footer">Ang mas mataas na refresh rate ay ginagawang mas maayos ang display, ngunit pinapataas nito ang paggamit ng kuryente</string>
+    <string name="keywords_refresh_rate">refresh, rate, maayos, peak, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+
+    <!-- Battery saver refresh rate -->
+    <string name="battery_saver_refresh_rate_title">Bawasan ang refresh rate</string>
+    <string name="battery_saver_refresh_rate_summary">Gumamit ng 60 Hz screen refresh rate para makatipid ng baterya kapag naka-on ang Pangtipid ng Baterya</string>
+
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_entry_purpose">Nagbibigay-daan sa mga user na i-enable o i-disable ang Adaptive Battery, na nag-o-optimize sa paggamit ng baterya ng app batay sa mga pattern ng paggamit ng telepono para pahabain ang buhay ng baterya.</string>
+    <string name="adaptive_battery_management_enabled_purpose">Kung naka-enable ang Adaptive Battery para i-optimize ang paggamit ng baterya batay sa mga pattern ng paggamit ng app.</string>
+    <string name="adaptive_battery_switch_title">Gamitin ang Adaptive Battery</string>
+    <string name="basic_battery_saver_title">Standard na Pangtipid ng Baterya</string>
+    <string name="basic_battery_saver_summary">Nililimitahan ang mga visual effect at aktibidad sa background. Binubuksan ang Madilim na tema, kung hindi pa naka-on.</string>
+    <string name="basic_battery_saver_purpose">Ine-enable ang Standard na mode ng Pangtipid ng Baterya na naglilimita sa mga visual effect at aktibidad sa background</string>
+    <string name="battery_saver_reminder_category">Mga Paalala</string>
+    <string name="battery_saver_reminder_switch_title">Mga paalala ng Pangtipid ng Baterya</string>
+    <string name="battery_saver_reminder_switch_summary">Makatanggap ng mga paalala kapag mahina na ang baterya</string>
+    <string name="battery_saver_schedule_category">Iskedyul</string>
+    <string name="battery_saver_schedule_switch_title">I-on batay sa antas ng baterya</string>
+    <string name="battery_saver_schedule_switch_summary">Mag-o-on ang Pangtipid ng Baterya kapag bumaba ang baterya sa antas na itinakda mo</string>
+    <string name="battery_saver_schedule_purpose">Nagbibigay-daan sa mga user na i-configure ang mga iskedyul ng Pangtipid ng Baterya, kabilang ang awtomatikong pag-activate batay sa porsyento ng baterya at awtomatikong pag-deactivate kapag naka-charge, pati na rin ang pamamahala sa mga paalala ng notification ng mahinang baterya.</string>
+    <string name="battery_schedule_title">Iskedyul at mga paalala</string>
+    <string name="battery_schedule_summary">Pamahalaan kung kailan mag-o-on ang Pangtipid ng Baterya</string>
+    <string name="extreme_battery_saver_title">Matinding Pangtipid ng Baterya</string>
+    <string name="extreme_battery_saver_summary">Kasama ang lahat ng pagbabagong nakalista sa itaas. Ipinapahinto rin ang mga hindi mahahalagang app at ang mga notification nito.</string>
+    <string name="extreme_battery_saver_purpose">Ine-enable ang mode ng Matinding Pangtipid ng Baterya na nagpapahinto sa mga hindi mahahalagang app at notification</string>
+    <string name="low_power_mode_reminder_enabled_purpose">Kung tatanggap ng mga paalala ng notification kapag mahina na ang baterya</string>
+
+    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">Palaging Naka-on na Fingerprint</string>
+    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">Nagbibigay-daan sa pag-unlock kahit nakapatay ang screen.\nAng pag-enable ay maaaring magdulot ng hindi sinasadyang paggising.</string>
+
+    <!-- Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">Nakatagong network</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">Hindi lalabas ang pangalan ng iyong mobile hotspot sa listahan ng mga available na WLAN network.</string>
+    <string name="wifi_hotspot_client_manager_title">Mga nakakonektang device</string>
+    <string name="wifi_hotspot_client_manager_summary">Ilista at pamahalaan ang mga device na nakakonekta sa hotspot</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Ilista ang mga device na nakakonekta sa hotspot</string>
+    <string name="wifi_hotspot_client_limit_title">Limitasyon ng mga nakakonektang device</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Mga Naka-block na Device</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Mga Nakakonektang Device</string>
+    <string name="wifi_hotspot_block_client_dialog_title">I-block ang device</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Ididiskonekta ng pagkilos na ito ang \"<xliff:g id="device_name">%1$s</xliff:g>\" mula sa device na ito at idaragdag ito sa blocklist</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">I-unblock ang device</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">Makakakonekta na ang device na \"<xliff:g id="device_name">%1$s</xliff:g>\" sa hotspot na ito</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Walang available na client sa ngayon. Ililista rito ang mga nakakonekta at naka-block na device kapag available na.</string>
+
+    <!-- Status bar Icon Manager -->
+    <string name="icon_manager_title">Tagapamahala ng icon</string>
+    <string name="icon_manager_summary">Kontrolin ang pagkakita ng mga icon sa status bar</string>
+
+    <!-- Notch: Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">Mga full screen na app</string>
+    <string name="display_cutout_force_fullscreen_summary">Pilitin ang mga app na huwag pansinin ang espasyo ng notch</string>
+    <string name="app_list_search">Maghanap</string>
+    <string name="app_list_search_apps">Maghanap ng mga app</string>
+    <string name="app_list_loading">Nilo-load ang mga app\u2026</string>
+
+    <!-- Screenshot shutter -->
+    <string name="screenshot_shutter_sound_title">Tunog ng screenshot</string>
+
+    <!-- Global Actions -->
+    <string name="global_actions_advanced_reboot_title">I-enable ang advanced na pag-restart</string>
+    <string name="global_actions_advanced_reboot_summary">Ipakita ang mga opsyon para sa recovery at bootloader sa menu ng power</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Mag-swipe para mag-screenshot</string>
+    <string name="three_finger_gesture_summary">Mag-swipe pababa gamit ang tatlong daliri para kumuha ng screenshot</string>
+
+    <!-- Status bar - Network Traffic -->
+    <string name="network_traffic_settings_title">Monitor ng trapiko ng network</string>
+    <string name="network_traffic_settings_summary">Ipakita ang kasalukuyang antas ng trapiko ng network sa status bar</string>
+    <string name="network_traffic_mode_title">Mode ng display</string>
+    <string name="network_traffic_mode_disable">Naka-disable</string>
+    <string name="network_traffic_mode_up">Pag-upload lang</string>
+    <string name="network_traffic_mode_down">Pag-download lang</string>
+    <string name="network_traffic_mode_all">Pag-upload at pag-download</string>
+    <string name="network_traffic_autohide">Awtomatikong itago</string>
+    <string name="network_traffic_autohide_summary">Itago ang monitor ng trapiko kapag walang aktibidad</string>
+    <string name="network_traffic_units_title">Mga unit ng pagsukat ng trapiko</string>
+    <string name="network_traffic_units_kilobits">Kilobits bawat segundo (kb/s)</string>
+    <string name="network_traffic_units_megabits">Megabits bawat segundo (Mb/s)</string>
+    <string name="network_traffic_units_kilobytes">Kilobytes bawat segundo (kB/s)</string>
+    <string name="network_traffic_units_megabytes">Megabytes bawat segundo (MB/s)</string>
+    <string name="network_traffic_units_auto">Awtomatiko (kB/s o MB/s)</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">i-pause ang animation</string>
+
+    <!-- Hide developer status -->
+    <string name="search">Maghanap</string>
+    <string name="search_apps">Maghanap ng mga app</string>
+    <string name="hide_developer_status_title">Itago ang status ng developer</string>
+    <string name="hide_developer_status_summary">Itago ang status ng developer mula sa mga app</string>
+
+    <!-- Pocket mode -->
+    <string name="proximity_wake_title">Pigilan ang hindi sinasadyang paggising</string>
+    <string name="proximity_wake_summary">Suriin ang proximity sensor bago gisingin ang screen</string>
+
+    <!-- Lockscreen battery info indicator -->
+    <string name="lockscreen_battery_info_title">Impormasyon sa Pag-charge sa Lock Screen</string>
+    <string name="lockscreen_battery_info_summary">Ipakita ang kuryente, boltahe, wattage, at temperatura habang nagcha-charge</string>
+
+    <!-- Navbar options -->
+    <string name="navbar_category">Navigation bar</string>
+    <string name="show_navbar_hint_title">Pahiwatig ng nabigasyon</string>
+    <string name="show_navbar_hint_summary">Ipakita ang bar ng pahiwatig ng nabigasyon sa ibaba ng screen</string>
+
+    <!-- Screen rotation suggestion button -->
+    <string name="show_rotation_suggestions_title">I-enable ang button ng suhestiyon sa pag-ikot ng screen</string>
+    <string name="show_rotation_suggestions_summary">Magpakita ng lumulutang na button para ikutin ang screen kapag nakatagilid ang device at naka-disable ang auto-rotation</string>
+
+    <!-- System update preference -->
+    <string name="system_update_last_checked_time">Huling sinuri: <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="system_update_last_checked_date_time">Huling sinuri: <xliff:g id="date">%1$s</xliff:g> (<xliff:g id="time">%2$s</xliff:g>)</string>
+    <string name="system_update_available_with_version">May available na update: <xliff:g id="version">%1$s</xliff:g></string>
+
+    <!-- App lock -->
+    <string name="app_lock_title">Lock ng app</string>
+    <plurals name="app_lock_summary">
+        <item quantity="one"><xliff:g example="1" id="Number of applications">%1$d</xliff:g> application ang protektado</item>
+        <item quantity="other"><xliff:g example="10" id="Number of applications">%1$d</xliff:g> na application ang protektado</item>
+    </plurals>
+    <string name="app_lock_authentication_dialog_title">I-unlock</string>
+    <string name="enable_debugging">I-enable ang pag-debug</string>
+    <string name="disable_debugging">I-disable ang pag-debug</string>
+    <string name="app_lock_packages_title">Mga protektadong app</string>
+    <string name="app_lock_packages_summary">Piliin ang mga app na poprotektahan gamit ang biometrics o mga kredensyal ng device</string>
+    <string name="app_lock_timeout_title">Timeout ng auto lock</string>
+    <string name="app_lock_timeout_summary">Tagal ng oras pagkatapos nito ay dapat i-lock ang na-unlock na app sa background</string>
+    <string name="app_lock_notifications_title">Itago ang nilalaman ng mga notification</string>
+    <string name="app_lock_notifications_summary">Itatago at iko-collapse ang nilalaman ng notification para sa mga napiling app kapag naka-lock ang mga ito. Awtomatikong idi-disable ang mga heads up notification.</string>
+    <string name="app_lock_notifications_disabled_summary">Protektahan muna ang isang application</string>
+    <string name="app_lock_biometrics_allowed_title">I-enable ang biometrics para sa pag-unlock</string>
+    <string name="app_lock_footer_text">Awtomatikong isasara ang mga bubble pagkatapos ng timeout</string>
+    <string name="enable_protection">I-enable ang proteksyon</string>
+    <string name="hide_from_launcher_title">Itago mula sa launcher</string>
+    <string name="hide_from_launcher_summary">Pigilan ang application na ito na lumabas sa anumang launcher. Nangangailangan ng pag-restart ng launcher para magkabisa ang mga pagbabago.</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">Spoofing</string>
+    <string name="spoofing_summary">Play Integrity, pagkakakilanlan ng device, at mga override ng app</string>
+    <string name="spoofing_integrity_category">Integridad</string>
+    <string name="spoofing_identity_category">Pagkakakilanlan ng device</string>
+    <string name="spoofing_app_specific_category">Mga override na partikular sa app</string>
+    <string name="tricky_store_title">Attestation</string>
+    <string name="tricky_store_summary">Keybox at mga target na app para sa attestation</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Fingerprint at mga field ng build na ibinibigay sa DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Mga prop ng Pixel</string>
+    <string name="spoofing_pixel_props_summary">I-spoof ang mga napiling app bilang isang Pixel</string>
+    <string name="spoofing_photos_title">Google Photos</string>
+    <string name="spoofing_photos_summary">I-spoof ang Google Photos bilang isang Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">I-reset sa mga default</string>
+    <string name="spoofing_reset_defaults_dialog_title">I-reset ang mga setting ng spoofing?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Nililinis nito ang config ng Play Integrity at ang override ng security patch, at ibinabalik ang default na listahan ng target. Pinapanatili ang keybox at ang mga switch ng pag-enable.</string>
+    <string name="spoofing_reset_defaults_confirm">I-reset</string>
+    <string name="spoofing_reset_defaults_done">Na-reset ang mga setting ng spoofing</string>
+    <string name="pif_no_config">Walang configuration</string>
+    <string name="pif_active_model">Aktibo: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Kunin ang fingerprint ng Pixel</string>
+    <string name="pif_import">Mag-import ng configuration</string>
+    <string name="pif_delete">Tanggalin ang configuration</string>
+    <string name="pif_delete_title">Tanggalin ang configuration?</string>
+    <string name="pif_delete_message">Tinatanggal ang naka-save na fingerprint.</string>
+    <string name="pif_imported">Na-import ang configuration</string>
+    <string name="pif_fetched_model">Nakuha ang fingerprint para sa <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">I-clear ang data ng Play Store?</string>
+    <string name="pif_wipe_playstore_message">Pinakamahusay na gumagana ang paglalapat ng fingerprint na ito sa isang bagong session ng Play Store. I-clear ang data ng Play Store app ngayon? Isa-sign out ka nito at lilinisin ang lokal na cache at pila ng pag-download nito.</string>
+    <string name="pif_wipe_confirm">I-clear ang data</string>
+    <string name="pif_failed">Nabigo: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Hindi wastong format ng fingerprint</string>
+    <string name="pif_no_devices">Walang nahanap na device</string>
+    <string name="pif_select_device">Pumili ng device</string>
+    <string name="pif_recommended">Inirerekomenda</string>
+    <string name="pif_advanced">Advanced na spoofing</string>
+    <string name="pif_spoof_build_title">I-spoof ang mga field ng build</string>
+    <string name="pif_spoof_build_summary">Ipakita ang mga field ng Build ng fingerprint sa DroidGuard</string>
+    <string name="pif_spoof_props_title">I-spoof ang mga property ng system</string>
+    <string name="pif_spoof_props_summary">Ipakita ang build id, patch, at pagkakakilanlan ng produkto ng fingerprint sa DroidGuard</string>
+    <string name="pif_spoof_provider_title">I-spoof ang keystore provider</string>
+    <string name="pif_spoof_provider_summary">Biguin ang mga kahilingan ng certificate-chain ng DroidGuard. Hayaang naka-off kapag gumagamit ng keybox</string>
+    <string name="pif_spoof_signature_title">I-spoof ang lagda ng ROM</string>
+    <string name="pif_spoof_signature_summary">Eksperimental na lagda na ipinapakita sa DroidGuard</string>
+    <string name="pif_vending_finger_title">Fingerprint ng Play Store</string>
+    <string name="pif_vending_finger_summary">Ipakita rin ang fingerprint sa Play Store. Hayaang naka-off maliban kung kailangan mo ito</string>
+    <string name="pif_vending_finger_custom">Custom na fingerprint ng Play Store: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">I-spoof ang SDK ng Play Store</string>
+    <string name="pif_vending_sdk_summary">Ipakita ang SDK 32 sa Play Store. Hindi kailanman itinataas nang higit sa totoong SDK. Hayaang naka-off maliban kung sumusubok</string>
+    <string name="pif_fields">Mga field ng fingerprint</string>
+    <string name="pif_edit_value">I-edit ang <xliff:g id="field" example="MODEL">%1$s</xliff:g></string>
+    <string name="pif_value_empty">Hindi maaaring walang laman ang value</string>
+    <string name="pif_value_integer">Dapat ay isang integer</string>
+    <string name="ts_no_keybox">Walang naka-install na keybox</string>
+    <string name="ts_keybox_installed">Naka-install ang keybox</string>
+    <string name="ts_keybox_user">Keybox na na-import mo</string>
+    <string name="ts_import_keybox">Mag-import ng keybox</string>
+    <string name="ts_delete_keybox">Tanggalin ang keybox</string>
+    <string name="ts_delete_keybox_title">Tanggalin ang keybox?</string>
+    <string name="ts_delete_keybox_message">Tinatanggal ang naka-install na keybox.</string>
+    <string name="ts_keybox_imported">Na-import ang keybox</string>
+    <string name="ts_wipe_playstore_message">Nagka-cache ang Play Store ng mga hatol sa integridad. I-clear ang data nito ngayon para magkabisa ang bagong keybox? Isa-sign out ka nito at lilinisin ang lokal na cache at pila ng pag-download nito.</string>
+    <string name="ts_keybox_deleted">Natanggal ang keybox</string>
+    <string name="ts_targets">Mga target na app</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> na app</string>
+    <string name="ts_import_targets">Mag-import ng listahan ng target</string>
+    <string name="ts_targets_imported">Na-import ang listahan ng target</string>
+    <string name="ts_patch">Override ng security patch</string>
+    <string name="ts_patch_summary_unset">Hindi nakatakda. Ginagamit ng attestation ang patch ng device</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (mahigit isang taon na)</string>
+    <string name="ts_patch_custom">Patch bawat package</string>
+    <string name="ts_patch_invalid">Gamitin ang YYYY-MM-DD, isang YYYY-MM-05 na template, o mga block bawat package</string>
+    <string name="ts_failed">Nabigo: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Target na mode</string>
+    <string name="ts_mode_off">Hindi naka-target</string>
+    <string name="ts_mode_auto">Awtomatiko</string>
+    <string name="ts_mode_leaf">Leaf hack</string>
+    <string name="ts_mode_cert">Pagbuo ng certificate</string>
+    <string name="ts_mode_skip">Laktawan</string>
+    <string name="pp_enable">I-spoof ang mga prop ng Pixel</string>
+    <string name="pp_model">I-spoof bilang</string>
+    <string name="pp_targets">Mga target na app</string>
+    <string name="spoof_show_system">Ipakita ang mga system app</string>
+    <string name="spoof_filter">Filter</string>
+    <string name="spoof_no_apps">Walang tugmang app</string>
+
+    <!-- Performance activity animations -->
+    <string name="activity_anim_perf_override_title">Magaang animation ng aktibidad</string>
+    <string name="activity_anim_perf_override_summary">Gumamit ng mga magaang spring at alpha animation para sa mga transition ng aktibidad</string>
+
+    <!-- Running services - Background processes tab -->
+    <string name="background_processes_settings_title">Mga proseso sa background</string>
+
+    <!-- Override Mock Location restriction -->
+    <string name="override_mock_location_title">I-override ang paghihigpit sa MockLocation</string>
+    <string name="override_mock_location_summary">Kapag naka-enable, hindi matutukoy ng mga app ang mga pekeng lokasyon</string>
+
+    <!-- Duress password -->
+    <string name="duress_pwd_pref_title">Duress password</string>
+    <string name="duress_pwd_description">"Maaaring ilagay ang duress password sa halip na password ng user sa anumang lugar na humihingi nito, tulad ng lock screen ng sinumang user at anumang prompt ng password ng user o profile sa trabaho.
+
+Ang pagsusumite ng duress password ay agad na gagawing permanenteng hindi naa-access ang mga nilalaman ng storage, tatanggalin ang lahat ng eSIM at pagkatapos ay papatayin ang device. Mananatiling naka-install ang operating system.
+
+Gumagana ang duress PIN sa parehong paraan tulad ng duress password."</string>
+    <string name="duress_pwd_enter_pin">Ilagay ang duress PIN</string>
+    <string name="duress_pwd_confirm_pin">Kumpirmahin ang duress PIN</string>
+    <string name="duress_pwd_enter_password">Ilagay ang duress password</string>
+    <string name="duress_pwd_confirm_password">Kumpirmahin ang duress password</string>
+    <string name="duress_pwd_action_add">Magdagdag ng duress PIN at password</string>
+    <string name="duress_pwd_add_button">Idagdag</string>
+    <string name="duress_pwd_toast_added">Naidagdag ang duress PIN at password</string>
+    <string name="duress_pwd_toast_updated">Na-update ang duress PIN at password</string>
+    <string name="duress_pwd_update_button">I-update</string>
+    <string name="duress_pwd_cancel_button">Kanselahin</string>
+    <string name="duress_pwd_proceed_button">Magpatuloy</string>
+    <string name="duress_pwd_delete_button">Tanggalin</string>
+    <string name="duress_pwd_action_update">I-update ang duress PIN at password</string>
+    <string name="duress_pwd_action_delete">Tanggalin ang duress PIN at password</string>
+    <string name="duress_pwd_action_delete_confirmation">Tanggalin ang duress PIN at password?</string>
+    <string name="duress_pwd_save_warning_title">BABALA</string>
+    <string name="duress_pwd_save_warning_text">"Ang pagsusumite ng duress PIN/password sa halip na PIN/password ng user ay <b>agad na gagawing permanenteng hindi naa-access ang mga nilalaman ng storage</b> at tatanggalin ang lahat ng eSIM."</string>
+    <string name="duress_pwd_save_error">Hindi na-save ang duress PIN at password.\n\nMga Detalye:\n%1$s</string>
+    <string name="duress_pwd_delete_error">Hindi natanggal ang duress PIN at password.\n\nMga Detalye:\n%1$s</string>
+    <string name="duress_pwd_error_dialog_dismiss">I-dismiss</string>
+    <string name="duress_pwd_action_add_pin">Magdagdag ng duress PIN</string>
+    <string name="duress_pwd_action_add_password">Magdagdag ng duress password</string>
+    <string name="duress_pwd_action_update_pin">I-update ang duress PIN</string>
+    <string name="duress_pwd_action_update_password">I-update ang duress password</string>
+    <string name="duress_pwd_action_delete_pin">Tanggalin ang duress PIN</string>
+    <string name="duress_pwd_action_delete_password">Tanggalin ang duress password</string>
+    <string name="duress_pwd_same_as_owner_pin_error">Hindi maaaring magkapareho ang duress PIN at ang iyong screen lock PIN</string>
+    <string name="duress_pwd_same_as_owner_password_error">Hindi maaaring magkapareho ang duress password at ang iyong screen lock password</string>
+    <string name="duress_pwd_requires_pin_or_password">Magtakda ng PIN o password na screen lock para gumamit ng duress credential</string>
+    <string name="duress_pwd_toast_added_pin">Naidagdag ang duress PIN</string>
+    <string name="duress_pwd_toast_added_password">Naidagdag ang duress password</string>
+    <string name="duress_pwd_toast_updated_pin">Na-update ang duress PIN</string>
+    <string name="duress_pwd_toast_updated_password">Na-update ang duress password</string>
+    <string name="duress_pwd_toast_deleted_pin">Natanggal ang duress PIN</string>
+    <string name="duress_pwd_toast_deleted_password">Natanggal ang duress password</string>
+    <string name="duress_pwd_pin_mismatch_error">Hindi tugma ang mga duress PIN</string>
+    <string name="duress_pwd_password_mismatch_error">Hindi tugma ang mga duress password</string>
+
+</resources>

@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2017-2021 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Advanced keyboard settings -->
+    <string name="keyboard_extras_title">Tiện ích mở rộng</string>
+    <string name="advanced_keyboard_settings_title">Cài đặt nâng cao</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">Gỡ lỗi với quyền root</string>
+    <string name="adb_enable_summary_root">Cho phép chạy gỡ lỗi Android với quyền root</string>
+
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
+    <string name="show_dev_countdown_cm">{count, plural,
+      =1      {Bạn còn # bước nữa để bật cài đặt nhà phát triển.}
+      other   {Bạn còn # bước nữa để bật cài đặt nhà phát triển.}
+    }</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
+    <string name="show_dev_on_cm">Bạn đã bật cài đặt nhà phát triển!</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
+    <string name="show_dev_already_cm">Không cần nữa, bạn đã bật cài đặt nhà phát triển rồi.</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">Chạm để tắt màn hình</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Chạm hai lần vào thanh trạng thái hoặc màn hình khóa để tắt màn hình</string>
+
+    <!-- Hotspot extras -->
+    <string name="tethering_allow_vpn_upstreams_title">Sử dụng VPN cho các thiết bị đã kết nối</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Khi thiết bị này đang sử dụng VPN, tất cả các thiết bị kết nối với điểm phát sóng sẽ sử dụng cùng một VPN</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Xáo trộn bố cục</string>
+    <string name="unlock_scramble_pin_layout_summary">Xáo trộn bố cục mã PIN khi mở khóa thiết bị</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Đen thuần túy</string>
+    <string name="berry_black_theme_summary">Nền đen thuần túy cho giao diện tối</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">Sử dụng GPS hỗ trợ</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">Tải dữ liệu hỗ trợ vệ tinh từ internet để cải thiện đáng kể hiệu suất khởi động GPS. Đối với cuộc gọi khẩn cấp, GPS hỗ trợ luôn được phép.</string>
+
+    <!-- Battery Info: Technology -->
+    <string name="battery_technology">Công nghệ</string>
+
+    <!-- Battery Info: Health -->
+    <string name="battery_health">Tình trạng</string>
+    <string name="battery_health_good">Tốt</string>
+    <string name="battery_health_overheat">Quá nhiệt</string>
+    <string name="battery_health_dead">Hỏng</string>
+    <string name="battery_health_over_voltage">Quá áp</string>
+    <string name="battery_health_unspecified_failure">Lỗi không xác định</string>
+    <string name="battery_health_cold">Lạnh</string>
+    <string name="battery_health_unknown">Không xác định</string>
+
+    <!-- Battery Info: Temperature -->
+    <string name="battery_temperature">Nhiệt độ</string>
+
+    <!-- Battery Info: Voltage -->
+    <string name="battery_voltage">Điện áp</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">Dung lượng thiết kế</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Maximum Capacity -->
+    <string name="battery_maximum_capacity">Dung lượng tối đa</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">Cảnh báo: Tùy chọn này có thể không hoạt động bình thường hoặc dẫn đến mất dữ liệu, do đó không được khuyến nghị!</string>
+
+    <!-- Copy to clipboard -->
+    <string name="copied_to_clipboard">Đã sao chép vào khay nhớ tạm</string>
+    <string name="longpress_to_clipboard">Nhấn giữ để sao chép</string>
+
+    <!-- Radio Info -->
+    <string name="radio_info_title">Thông tin vô tuyến</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">Thông báo nổi</string>
+    <string name="heads_up_notifications_enabled_summary">Hiển thị các thông báo ưu tiên trong một cửa sổ nổi nhỏ</string>
+
+    <!-- LiveDisplay -->
+    <string name="live_display_summary">Tối ưu hóa màn hình dựa trên thời gian trong ngày và điều kiện môi trường để cải thiện khả năng đọc và giảm mỏi mắt</string>
+    <string name="live_display_mode">Chế độ hiển thị</string>
+    <string name="live_display_color_temperature_title">Nhiệt độ màu</string>
+    <string name="live_display_color_temperature_summary">Ban ngày: <xliff:g id="day_temperature">%1$d</xliff:g>K  Ban đêm: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
+    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
+    <string name="live_display_day">Ban ngày</string>
+    <string name="live_display_night">Ban đêm</string>
+    <string name="live_display_outdoor_mode_title">Chế độ ngoài trời tự động</string>
+    <string name="live_display_outdoor_mode_summary">Tự động tăng độ sáng và độ bão hòa dưới ánh sáng mặt trời gắt</string>
+    <string name="live_display_anti_flicker_title">Chống nhấp nháy</string>
+    <string name="live_display_anti_flicker_summary">Ngăn ngừa nhấp nháy quá mức và giảm mỏi mắt trong điều kiện ánh sáng yếu. Có thể làm giảm độ chính xác màu sắc và ảnh hưởng đến cách hiển thị một số mục.</string>
+    <string name="live_display_low_power_title">Giảm mức tiêu thụ điện năng</string>
+    <string name="live_display_low_power_summary">Điều chỉnh màn hình để tiêu thụ ít điện năng nhất mà không làm giảm chất lượng</string>
+    <string name="live_display_enhance_color_title">Tăng cường màu sắc</string>
+    <string name="live_display_enhance_color_summary">Cải thiện độ sống động màu sắc của tông màu da, phong cảnh và các hình ảnh khác</string>
+    <string name="live_display_color_profile_title">Hồ sơ màu</string>
+    <string name="live_display_color_profile_standard_title">Tiêu chuẩn</string>
+    <string name="live_display_color_profile_standard_summary">Màu sắc chính xác và màu trắng sáng</string>
+    <string name="live_display_color_profile_natural_title">Tự nhiên</string>
+    <string name="live_display_color_profile_natural_summary">Màu sắc chân thực và tông màu da tự nhiên</string>
+    <string name="live_display_color_profile_dynamic_title">Sống động</string>
+    <string name="live_display_color_profile_dynamic_summary">Màu sắc tăng cường và màu trắng sáng</string>
+    <string name="live_display_color_profile_cinema_title">Rạp chiếu phim</string>
+    <string name="live_display_color_profile_cinema_summary">Tái tạo màu sắc hoàn hảo cho video</string>
+    <string name="live_display_color_profile_astronomy_title">Thiên văn học</string>
+    <string name="live_display_color_profile_astronomy_summary">Màu đỏ đậm để bảo vệ tầm nhìn ban đêm</string>
+    <string name="live_display_color_profile_photography_title">Nhiếp ảnh</string>
+    <string name="live_display_color_profile_photography_summary">Tái tạo màu sắc hoàn hảo cho ảnh</string>
+    <string name="live_display_color_profile_basic_title">Cơ bản</string>
+    <string name="live_display_color_profile_basic_summary">Sử dụng màn hình chưa hiệu chỉnh</string>
+    <string name="live_display_color_profile_adaptive_title">Thích ứng</string>
+    <string name="live_display_color_profile_adaptive_summary">Màu sắc thích ứng với điều kiện môi trường</string>
+    <string name="live_display_color_profile_reading_title">Đọc sách</string>
+    <string name="live_display_color_profile_reading_summary">Màu ấm hơn để giảm mỏi mắt</string>
+    <string name="live_display_color_profile_srgb_title">sRGB</string>
+    <string name="live_display_color_profile_srgb_summary">Màu sắc chính xác theo không gian màu sRGB</string>
+    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
+    <string name="live_display_color_profile_dci_p3_summary">Màu sắc chính xác theo không gian màu DCI-P3</string>
+    <string name="live_display_color_profile_none_title">Mặc định</string>
+    <string name="live_display_color_profile_none_summary">Hồ sơ màu mặc định</string>
+    <string name="live_display_color_profile_hal_native_title">Gốc</string>
+    <string name="live_display_color_profile_hal_native_summary">Màu sắc gốc của tấm nền màn hình</string>
+    <string name="live_display_color_profile_p3_ce_title">DCI-P3 nâng cao</string>
+    <string name="live_display_color_profile_p3_ce_summary">Màu sắc tăng cường trong không gian màu DCI-P3</string>
+    <string name="live_display_color_profile_srgb_d65_title">sRGB D65</string>
+    <string name="live_display_color_profile_srgb_d65_summary">Màu sắc chính xác theo không gian màu sRGB với điểm trắng D65</string>
+    <string name="live_display_color_profile_srgb_native_title">sRGB gốc</string>
+    <string name="live_display_color_profile_srgb_native_summary">Gam màu sRGB với điểm trắng gốc</string>
+    <string name="live_display_color_profile_hdr1_title">HDR</string>
+    <string name="live_display_color_profile_hdr1_summary">Hồ sơ màu dải tương phản động cao</string>
+    <string name="live_display_color_profile_38_default_oled_title">Mặc định OLED</string>
+    <string name="live_display_color_profile_38_default_oled_summary">Màu sắc được tối ưu hóa cho màn hình OLED</string>
+    <string name="live_display_color_profile_02_cool_title">Lạnh</string>
+    <string name="live_display_color_profile_02_cool_summary">Điểm trắng lạnh hơn</string>
+    <string name="live_display_color_profile_01_warm_title">Ấm</string>
+    <string name="live_display_color_profile_01_warm_summary">Điểm trắng ấm hơn</string>
+    <string name="live_display_reading_mode_title">Chế độ đọc</string>
+    <string name="live_display_reading_mode_summary">Chế độ thang độ xám để đọc lâu dài</string>
+    <string name="color_calibration_title">Hiệu chỉnh màu sắc</string>
+    <string name="color_calibration_summary">Hiệu chỉnh màu sắc trên màn hình</string>
+    <string name="color_red_title">Đỏ</string>
+    <string name="color_green_title">Xanh lục</string>
+    <string name="color_blue_title">Xanh lam</string>
+
+    <!-- LiveDisplay : Picture Adjustment -->
+    <string name="picture_adjustment_title">Điều chỉnh hình ảnh</string>
+    <string name="picture_adjustment_summary">Điều chỉnh sắc độ, độ bão hòa, cường độ và độ tương phản</string>
+    <string name="adj_hue_title">Sắc độ</string>
+    <string name="adj_saturation_title">Độ bão hòa</string>
+    <string name="adj_intensity_title">Cường độ</string>
+    <string name="adj_contrast_title">Độ tương phản</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">Độ nhạy cảm ứng cao</string>
+    <string name="high_touch_sensitivity_summary">Tăng độ nhạy màn hình cảm ứng để có thể sử dụng khi đeo găng tay</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">Di chuột trên màn hình cảm ứng</string>
+    <string name="touchscreen_hovering_summary">Cho phép bạn di trên màn hình như chuột trong trình duyệt web, máy tính từ xa, v.v.</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">Tốc độ lấy mẫu cảm ứng cao</string>
+    <string name="high_touch_polling_rate_summary">Tăng tốc độ lấy mẫu cảm ứng</string>
+
+    <!-- Charging control settings -->
+    <string name="charging_control_title">Kiểm soát sạc</string>
+    <string name="charging_control_summary">Tùy chỉnh lịch trình sạc và giới hạn cho pin</string>
+    <string name="charging_control_enable_title">Bật kiểm soát sạc</string>
+    <string name="charging_control_mode_title">Chế độ sạc</string>
+    <string name="charging_control_mode_auto_title">Lịch trình tự động</string>
+    <string name="charging_control_mode_auto_summary">Tự động xác định thời điểm bắt đầu sạc dựa trên báo thức đã đặt</string>
+    <string name="charging_control_mode_custom_title">Lịch trình tùy chỉnh</string>
+    <string name="charging_control_mode_custom_summary">Đặt thời gian mục tiêu để sạc đầy</string>
+    <string name="charging_control_mode_limit_title">Giới hạn sạc</string>
+    <string name="charging_control_mode_limit_summary">Giới hạn sạc ở một mức phần trăm nhất định</string>
+    <string name="charging_control_start_time_title">Thời gian bắt đầu</string>
+    <string name="charging_control_start_time_summary">Kiểm soát sạc sẽ kích hoạt khi bạn bắt đầu sạc sau %s</string>
+    <string name="charging_control_target_time_title">Thời gian mục tiêu sạc đầy</string>
+    <string name="charging_control_target_time_summary">Pin sẽ được sạc đầy vào %s</string>
+    <string name="charging_control_limit_title">Giới hạn</string>
+    <string name="charging_control_limit_summary">Giới hạn hiện tại: %d%%</string>
+    <string name="reset">Đặt lại</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Xác định vị trí cảm biến vân tay ở mặt trước máy tính bảng của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Xác định vị trí cảm biến vân tay ở mặt trước thiết bị của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Xác định vị trí cảm biến vân tay ở mặt trước điện thoại của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Xác định vị trí cảm biến vân tay ở mặt sau máy tính bảng của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Xác định vị trí cảm biến vân tay ở mặt sau thiết bị của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Xác định vị trí cảm biến vân tay ở mặt sau điện thoại của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Xác định vị trí cảm biến vân tay ở cạnh bên máy tính bảng của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Xác định vị trí cảm biến vân tay ở cạnh bên thiết bị của bạn.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Xác định vị trí cảm biến vân tay ở cạnh bên điện thoại của bạn.</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Chạm vào cảm biến ở mặt trước máy tính bảng của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Chạm vào cảm biến ở mặt trước thiết bị của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Chạm vào cảm biến ở mặt trước điện thoại của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Chạm vào cảm biến ở mặt sau máy tính bảng của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Chạm vào cảm biến ở mặt sau thiết bị của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Chạm vào cảm biến ở mặt sau điện thoại của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Chạm vào cảm biến ở cạnh bên máy tính bảng của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Chạm vào cảm biến ở cạnh bên thiết bị của bạn.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Chạm vào cảm biến ở cạnh bên điện thoại của bạn.</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_settings_picker_pattern_size_message">Chọn kích thước mẫu hình</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">Hiển thị lỗi mẫu hình</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">Hiển thị các dấu chấm mẫu hình</string>
+
+    <!-- Display : Rotation -->
+    <string name="display_rotation_title">Cài đặt xoay</string>
+    <string name="display_rotation_enabled">Tự động xoay đã được bật</string>
+    <string name="display_rotation_disabled">Tự động xoay đã bị tắt</string>
+    <string name="display_rotation_unit">độ</string>
+    <string name="display_rotation_category_title">Các chế độ xoay</string>
+    <string name="display_rotation_0_title">0 độ</string>
+    <string name="display_rotation_90_title">90 độ</string>
+    <string name="display_rotation_180_title">180 độ</string>
+    <string name="display_rotation_270_title">270 độ</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">Độ sáng tự động một lần</string>
+    <string name="auto_brightness_one_shot_summary">Việc điều chỉnh độ sáng sẽ chỉ diễn ra tại thời điểm bật màn hình</string>
+
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">5G thông minh</string>
+    <string name="smart_5g_summary">Tự động chuyển đổi giữa 5G và 4G để giảm mức tiêu thụ pin</string>
+
+    <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">Menu nguồn</string>
+    <string name="lockscreen_enable_power_menu_summary">Cho phép truy cập menu nguồn trên màn hình khóa bảo mật</string>
+
+    <!-- Torch Power button gestures -->
+    <string name="power_button_torch_title">Đèn pin nhanh</string>
+    <string name="power_button_torch_summary">Khi màn hình tắt, nhấn giữ nút nguồn sẽ bật đèn pin</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">Điều khiển phát lại</string>
+    <string name="volume_button_music_control_summary">Khi màn hình tắt, nhấn giữ các phím âm lượng sẽ chuyển bài hát</string>
+
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">Chuyển đổi qua các chế độ</string>
+    <string name="prevent_ringing_option_cycle_summary">Bật (chuyển đổi qua các chế độ)</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">Đánh thức khi cắm sạc</string>
+    <string name="wake_when_plugged_or_unplugged_summary">Bật màn hình khi kết nối hoặc ngắt kết nối nguồn điện</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">Bỏ qua cờ bảo mật cửa sổ</string>
+    <string name="ignore_window_secure_summary">Xóa giới hạn chụp ảnh màn hình và quay màn hình cho tất cả ứng dụng. Điều này có thể thuận tiện trong một số trường hợp nhưng có thể dẫn đến rò rỉ quyền riêng tư.</string>
+
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">Tùy chọn rung trong cuộc gọi</string>
+    <string name="incall_vibrate_connect_title">Rung khi kết nối</string>
+    <string name="incall_vibrate_call_wait_title">Rung khi có cuộc gọi chờ</string>
+    <string name="incall_vibrate_disconnect_title">Rung khi ngắt kết nối</string>
+
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">Hiển thị Màn hình chờ</string>
+    <string name="doze_gesture_ambient_summary">Hiển thị Màn hình chờ thay vì đánh thức hoàn toàn màn hình</string>
+    <string name="gesture_wake_ambient">Hiển thị Màn hình chờ</string>
+    <string name="gesture_wake">Đánh thức hoàn toàn</string>
+
+    <!-- Doze enablement -->
+    <string name="doze_enabled_title">Màn hình chờ</string>
+    <string name="doze_enabled_summary">Có bật chức năng gói doze hay không</string>
+
+    <!-- Refresh rate -->
+    <string name="refresh_rate_title">Tần số quét</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (Thích ứng)</string>
+    <string name="refresh_rate_vrr_title">Tần số quét thích ứng</string>
+    <string name="refresh_rate_vrr_summary">Tự động giảm tần số quét khi màn hình không hoạt động để tiết kiệm pin. Có thể gây nhấp nháy hoặc lệch màu trên một số màn hình</string>
+    <string name="refresh_rate_footer">Tần số quét cao hơn giúp màn hình mượt mà hơn nhưng làm tăng mức tiêu thụ pin</string>
+    <string name="keywords_refresh_rate">tần số quét, làm mới, mượt mà, tối đa, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+
+    <!-- Battery saver refresh rate -->
+    <string name="battery_saver_refresh_rate_title">Giảm tần số quét</string>
+    <string name="battery_saver_refresh_rate_summary">Sử dụng tần số quét màn hình 60 Hz để tiết kiệm pin khi bật Trình tiết kiệm pin</string>
+
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_entry_purpose">Cho phép người dùng bật hoặc tắt Pin thích ứng, tính năng tối ưu hóa mức sử dụng pin của ứng dụng dựa trên thói quen sử dụng điện thoại để kéo dài thời lượng pin.</string>
+    <string name="adaptive_battery_management_enabled_purpose">Có bật Pin thích ứng để tối ưu hóa mức sử dụng pin dựa trên thói quen sử dụng ứng dụng hay không.</string>
+    <string name="adaptive_battery_switch_title">Sử dụng Pin thích ứng</string>
+    <string name="basic_battery_saver_title">Trình tiết kiệm pin tiêu chuẩn</string>
+    <string name="basic_battery_saver_summary">Giới hạn hiệu ứng hình ảnh và hoạt động nền. Bật Giao diện tối nếu chưa bật.</string>
+    <string name="basic_battery_saver_purpose">Bật chế độ Trình tiết kiệm pin tiêu chuẩn giúp giới hạn hiệu ứng hình ảnh và hoạt động nền</string>
+    <string name="battery_saver_reminder_category">Lời nhắc</string>
+    <string name="battery_saver_reminder_switch_title">Lời nhắc Trình tiết kiệm pin</string>
+    <string name="battery_saver_reminder_switch_summary">Nhận lời nhắc khi pin yếu</string>
+    <string name="battery_saver_schedule_category">Lịch trình</string>
+    <string name="battery_saver_schedule_switch_title">Bật dựa trên mức pin</string>
+    <string name="battery_saver_schedule_switch_summary">Trình tiết kiệm pin sẽ bật khi pin giảm xuống mức bạn đặt</string>
+    <string name="battery_saver_schedule_purpose">Cho phép người dùng định cấu hình lịch trình Trình tiết kiệm pin, bao gồm tự động kích hoạt dựa trên phần trăm pin và tự động tắt khi sạc, cũng như quản lý lời nhắc thông báo pin yếu.</string>
+    <string name="battery_schedule_title">Lịch trình và lời nhắc</string>
+    <string name="battery_schedule_summary">Quản lý thời điểm bật Trình tiết kiệm pin</string>
+    <string name="extreme_battery_saver_title">Trình tiết kiệm pin cực đại</string>
+    <string name="extreme_battery_saver_summary">Bao gồm tất cả các thay đổi được liệt kê ở trên. Đồng thời tạm dừng các ứng dụng không thiết yếu và thông báo của chúng.</string>
+    <string name="extreme_battery_saver_purpose">Bật chế độ Trình tiết kiệm pin cực đại giúp tạm dừng các ứng dụng và thông báo không thiết yếu</string>
+    <string name="low_power_mode_reminder_enabled_purpose">Có nhận lời nhắc thông báo khi pin yếu hay không</string>
+
+    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">Vân tay luôn bật</string>
+    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">Cho phép mở khóa khi tắt màn hình.\nViệc bật có thể gây đánh thức ngoài ý muốn.</string>
+
+    <!-- Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">Mạng ẩn</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">Tên điểm phát sóng di động của bạn sẽ không xuất hiện trong danh sách các mạng WLAN khả dụng.</string>
+    <string name="wifi_hotspot_client_manager_title">Thiết bị đã kết nối</string>
+    <string name="wifi_hotspot_client_manager_summary">Liệt kê và quản lý các thiết bị đã kết nối với điểm phát sóng</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Liệt kê các thiết bị đã kết nối với điểm phát sóng</string>
+    <string name="wifi_hotspot_client_limit_title">Giới hạn thiết bị kết nối</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Thiết bị bị chặn</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Thiết bị đã kết nối</string>
+    <string name="wifi_hotspot_block_client_dialog_title">Chặn thiết bị</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Hành động này sẽ ngắt kết nối \"<xliff:g id="device_name">%1$s</xliff:g>\" khỏi thiết bị này và thêm vào danh sách chặn</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">Bỏ chặn thiết bị</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">Thiết bị \"<xliff:g id="device_name">%1$s</xliff:g>\" sẽ có thể kết nối với điểm phát sóng này</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Hiện không có máy khách nào khả dụng. Các thiết bị đã kết nối và bị chặn sẽ được liệt kê tại đây khi khả dụng.</string>
+
+    <!-- Status bar Icon Manager -->
+    <string name="icon_manager_title">Trình quản lý biểu tượng</string>
+    <string name="icon_manager_summary">Kiểm soát khả năng hiển thị của các biểu tượng trên thanh trạng thái</string>
+
+    <!-- Notch: Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">Ứng dụng toàn màn hình</string>
+    <string name="display_cutout_force_fullscreen_summary">Buộc các ứng dụng bỏ qua vùng khuyết</string>
+    <string name="app_list_search">Tìm kiếm</string>
+    <string name="app_list_search_apps">Tìm kiếm ứng dụng</string>
+    <string name="app_list_loading">Đang tải ứng dụng\u2026</string>
+
+    <!-- Screenshot shutter -->
+    <string name="screenshot_shutter_sound_title">Âm thanh chụp ảnh màn hình</string>
+
+     <!-- Global Actions -->
+    <string name="global_actions_advanced_reboot_title">Bật khởi động lại nâng cao</string>
+    <string name="global_actions_advanced_reboot_summary">Hiển thị các tùy chọn recovery và bootloader trong menu nguồn</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Vuốt để chụp ảnh màn hình</string>
+    <string name="three_finger_gesture_summary">Vuốt xuống bằng ba ngón tay để chụp ảnh màn hình</string>
+
+    <!-- Status bar - Network Traffic -->
+    <string name="network_traffic_settings_title">Trình theo dõi lưu lượng mạng</string>
+    <string name="network_traffic_settings_summary">Hiển thị mức lưu lượng mạng hiện tại trên thanh trạng thái</string>
+    <string name="network_traffic_mode_title">Chế độ hiển thị</string>
+    <string name="network_traffic_mode_disable">Đã tắt</string>
+    <string name="network_traffic_mode_up">Chỉ tải lên</string>
+    <string name="network_traffic_mode_down">Chỉ tải xuống</string>
+    <string name="network_traffic_mode_all">Tải lên và tải xuống</string>
+    <string name="network_traffic_autohide">Tự động ẩn</string>
+    <string name="network_traffic_autohide_summary">Ẩn trình theo dõi lưu lượng khi không có hoạt động</string>
+    <string name="network_traffic_units_title">Đơn vị đo lưu lượng</string>
+    <string name="network_traffic_units_kilobits">Kilobit mỗi giây (kb/s)</string>
+    <string name="network_traffic_units_megabits">Megabit mỗi giây (Mb/s)</string>
+    <string name="network_traffic_units_kilobytes">Kilobyte mỗi giây (kB/s)</string>
+    <string name="network_traffic_units_megabytes">Megabyte mỗi giây (MB/s)</string>
+    <string name="network_traffic_units_auto">Tự động (kB/s hoặc MB/s)</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">tạm dừng hoạt ảnh</string>
+
+    <!-- Hide developer status -->
+    <string name="search">Tìm kiếm</string>
+    <string name="search_apps">Tìm kiếm ứng dụng</string>
+    <string name="hide_developer_status_title">Ẩn trạng thái nhà phát triển</string>
+    <string name="hide_developer_status_summary">Ẩn trạng thái nhà phát triển khỏi các ứng dụng</string>
+
+    <!-- Pocket mode -->
+    <string name="proximity_wake_title">Ngăn đánh thức ngoài ý muốn</string>
+    <string name="proximity_wake_summary">Kiểm tra cảm biến tiệm cận trước khi đánh thức màn hình</string>
+
+    <!-- Lockscreen battery info indicator -->
+    <string name="lockscreen_battery_info_title">Thông tin sạc trên Màn hình khóa</string>
+    <string name="lockscreen_battery_info_summary">Hiển thị dòng điện, điện áp, công suất và nhiệt độ khi đang sạc</string>
+
+    <!-- Navbar options -->
+    <string name="navbar_category">Thanh điều hướng</string>
+    <string name="show_navbar_hint_title">Gợi ý điều hướng</string>
+    <string name="show_navbar_hint_summary">Hiển thị thanh gợi ý điều hướng ở cuối màn hình</string>
+
+    <!-- Screen rotation suggestion button -->
+    <string name="show_rotation_suggestions_title">Bật nút gợi ý xoay màn hình</string>
+    <string name="show_rotation_suggestions_summary">Hiển thị nút nổi để xoay màn hình khi thiết bị bị nghiêng và tự động xoay đã tắt</string>
+
+    <!-- System update preference -->
+    <string name="system_update_last_checked_time">Kiểm tra lần cuối: <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="system_update_last_checked_date_time">Kiểm tra lần cuối: <xliff:g id="date">%1$s</xliff:g> (<xliff:g id="time">%2$s</xliff:g>)</string>
+    <string name="system_update_available_with_version">Có bản cập nhật: <xliff:g id="version">%1$s</xliff:g></string>
+
+    <!-- App lock -->
+    <string name="app_lock_title">Khóa ứng dụng</string>
+    <plurals name="app_lock_summary">
+        <item quantity="one"><xliff:g example="1" id="Number of applications">%1$d</xliff:g> ứng dụng được bảo vệ</item>
+        <item quantity="other"><xliff:g example="10" id="Number of applications">%1$d</xliff:g> ứng dụng được bảo vệ</item>
+    </plurals>
+    <string name="app_lock_authentication_dialog_title">Mở khóa</string>
+    <string name="enable_debugging">Bật gỡ lỗi</string>
+    <string name="disable_debugging">Tắt gỡ lỗi</string>
+    <string name="app_lock_packages_title">Ứng dụng được bảo vệ</string>
+    <string name="app_lock_packages_summary">Chọn các ứng dụng cần bảo vệ bằng sinh trắc học hoặc thông tin xác thực thiết bị</string>
+    <string name="app_lock_timeout_title">Thời gian chờ tự động khóa</string>
+    <string name="app_lock_timeout_summary">Khoảng thời gian mà sau đó ứng dụng đã mở khóa ở chế độ nền sẽ bị khóa lại</string>
+    <string name="app_lock_notifications_title">Ẩn nội dung thông báo</string>
+    <string name="app_lock_notifications_summary">Nội dung thông báo sẽ bị ẩn và thu gọn đối với các ứng dụng đã chọn khi chúng bị khóa. Thông báo nổi sẽ tự động bị tắt.</string>
+    <string name="app_lock_notifications_disabled_summary">Hãy bảo vệ một ứng dụng trước</string>
+    <string name="app_lock_biometrics_allowed_title">Bật sinh trắc học để mở khóa</string>
+    <string name="app_lock_footer_text">Bong bóng sẽ tự động bị loại bỏ sau thời gian chờ</string>
+    <string name="enable_protection">Bật bảo vệ</string>
+    <string name="hide_from_launcher_title">Ẩn khỏi trình khởi chạy</string>
+    <string name="hide_from_launcher_summary">Ngăn ứng dụng này hiển thị trong bất kỳ trình khởi chạy nào. Yêu cầu khởi động lại trình khởi chạy để các thay đổi có hiệu lực.</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">Giả mạo</string>
+    <string name="spoofing_summary">Play Integrity, danh tính thiết bị và ghi đè ứng dụng</string>
+    <string name="spoofing_integrity_category">Tính toàn vẹn</string>
+    <string name="spoofing_identity_category">Danh tính thiết bị</string>
+    <string name="spoofing_app_specific_category">Ghi đè theo từng ứng dụng</string>
+    <string name="tricky_store_title">Chứng thực</string>
+    <string name="tricky_store_summary">Keybox và các ứng dụng mục tiêu để chứng thực</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Dấu vân tay và các trường bản dựng được cung cấp cho DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Thuộc tính Pixel</string>
+    <string name="spoofing_pixel_props_summary">Giả mạo các ứng dụng đã chọn thành thiết bị Pixel</string>
+    <string name="spoofing_photos_title">Google Ảnh</string>
+    <string name="spoofing_photos_summary">Giả mạo Google Ảnh thành Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">Đặt lại về mặc định</string>
+    <string name="spoofing_reset_defaults_dialog_title">Đặt lại cài đặt giả mạo?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Thao tác này sẽ xóa cấu hình Play Integrity và phần ghi đè bản vá bảo mật, đồng thời khôi phục danh sách mục tiêu mặc định. Keybox và các công tắc bật vẫn được giữ nguyên.</string>
+    <string name="spoofing_reset_defaults_confirm">Đặt lại</string>
+    <string name="spoofing_reset_defaults_done">Đã đặt lại cài đặt giả mạo</string>
+    <string name="pif_no_config">Không có cấu hình</string>
+    <string name="pif_active_model">Đang hoạt động: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Lấy dấu vân tay Pixel</string>
+    <string name="pif_import">Nhập cấu hình</string>
+    <string name="pif_delete">Xóa cấu hình</string>
+    <string name="pif_delete_title">Xóa cấu hình?</string>
+    <string name="pif_delete_message">Dấu vân tay đã lưu sẽ bị xóa.</string>
+    <string name="pif_imported">Đã nhập cấu hình</string>
+    <string name="pif_fetched_model">Đã lấy dấu vân tay cho <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">Xóa dữ liệu Cửa hàng Play?</string>
+    <string name="pif_wipe_playstore_message">Việc áp dụng dấu vân tay này hoạt động tốt nhất với một phiên Cửa hàng Play mới. Xóa dữ liệu ứng dụng Cửa hàng Play ngay bây giờ? Thao tác này sẽ đăng xuất bạn và xóa bộ nhớ đệm cục bộ cũng như hàng đợi tải xuống.</string>
+    <string name="pif_wipe_confirm">Xóa dữ liệu</string>
+    <string name="pif_failed">Thất bại: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Định dạng dấu vân tay không hợp lệ</string>
+    <string name="pif_no_devices">Không tìm thấy thiết bị nào</string>
+    <string name="pif_select_device">Chọn thiết bị</string>
+    <string name="pif_recommended">Được khuyến nghị</string>
+    <string name="pif_advanced">Giả mạo nâng cao</string>
+    <string name="pif_spoof_build_title">Giả mạo các trường bản dựng</string>
+    <string name="pif_spoof_build_summary">Cung cấp các trường Build của dấu vân tay cho DroidGuard</string>
+    <string name="pif_spoof_props_title">Giả mạo thuộc tính hệ thống</string>
+    <string name="pif_spoof_props_summary">Cung cấp ID bản dựng, bản vá và danh tính sản phẩm của dấu vân tay cho DroidGuard</string>
+    <string name="pif_spoof_provider_title">Giả mạo nhà cung cấp keystore</string>
+    <string name="pif_spoof_provider_summary">Làm thất bại các yêu cầu chuỗi chứng chỉ của DroidGuard. Hãy tắt khi đang sử dụng keybox</string>
+    <string name="pif_spoof_signature_title">Giả mạo chữ ký ROM</string>
+    <string name="pif_spoof_signature_summary">Chữ ký thử nghiệm được cung cấp cho DroidGuard</string>
+    <string name="pif_vending_finger_title">Dấu vân tay Cửa hàng Play</string>
+    <string name="pif_vending_finger_summary">Cũng cung cấp dấu vân tay cho Cửa hàng Play. Hãy tắt trừ khi bạn cần</string>
+    <string name="pif_vending_finger_custom">Dấu vân tay Cửa hàng Play tùy chỉnh: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Giả mạo SDK Cửa hàng Play</string>
+    <string name="pif_vending_sdk_summary">Cung cấp SDK 32 cho Cửa hàng Play. Không bao giờ nâng cao hơn SDK thực tế. Hãy tắt trừ khi đang thử nghiệm</string>
+    <string name="pif_fields">Các trường dấu vân tay</string>
+    <string name="pif_edit_value">Chỉnh sửa <xliff:g id="field" example="MODEL">%1$s</xliff:g></string>
+    <string name="pif_value_empty">Giá trị không được để trống</string>
+    <string name="pif_value_integer">Phải là một số nguyên</string>
+    <string name="ts_no_keybox">Chưa cài đặt keybox</string>
+    <string name="ts_keybox_installed">Đã cài đặt keybox</string>
+    <string name="ts_keybox_user">Keybox do bạn nhập</string>
+    <string name="ts_import_keybox">Nhập keybox</string>
+    <string name="ts_delete_keybox">Xóa keybox</string>
+    <string name="ts_delete_keybox_title">Xóa keybox?</string>
+    <string name="ts_delete_keybox_message">Keybox đã cài đặt sẽ bị xóa.</string>
+    <string name="ts_keybox_imported">Đã nhập keybox</string>
+    <string name="ts_wipe_playstore_message">Cửa hàng Play lưu bộ nhớ đệm các kết quả kiểm tra tính toàn vẹn. Xóa dữ liệu ngay bây giờ để keybox mới có hiệu lực? Thao tác này sẽ đăng xuất bạn và xóa bộ nhớ đệm cục bộ cũng như hàng đợi tải xuống.</string>
+    <string name="ts_keybox_deleted">Đã xóa keybox</string>
+    <string name="ts_targets">Ứng dụng mục tiêu</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> ứng dụng</string>
+    <string name="ts_import_targets">Nhập danh sách mục tiêu</string>
+    <string name="ts_targets_imported">Đã nhập danh sách mục tiêu</string>
+    <string name="ts_patch">Ghi đè bản vá bảo mật</string>
+    <string name="ts_patch_summary_unset">Chưa đặt. Chứng thực sử dụng bản vá của thiết bị</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (cũ hơn một năm)</string>
+    <string name="ts_patch_custom">Bản vá theo từng gói</string>
+    <string name="ts_patch_invalid">Sử dụng YYYY-MM-DD, mẫu YYYY-MM-05 hoặc các khối theo từng gói</string>
+    <string name="ts_failed">Thất bại: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Chế độ mục tiêu</string>
+    <string name="ts_mode_off">Không nhắm mục tiêu</string>
+    <string name="ts_mode_auto">Tự động</string>
+    <string name="ts_mode_leaf">Leaf hack</string>
+    <string name="ts_mode_cert">Tạo chứng chỉ</string>
+    <string name="ts_mode_skip">Bỏ qua</string>
+    <string name="pp_enable">Giả mạo thuộc tính Pixel</string>
+    <string name="pp_model">Giả mạo thành</string>
+    <string name="pp_targets">Ứng dụng mục tiêu</string>
+    <string name="spoof_show_system">Hiển thị ứng dụng hệ thống</string>
+    <string name="spoof_filter">Bộ lọc</string>
+    <string name="spoof_no_apps">Không có ứng dụng phù hợp</string>
+
+    <!-- Performance activity animations -->
+    <string name="activity_anim_perf_override_title">Hoạt ảnh hoạt động nhẹ</string>
+    <string name="activity_anim_perf_override_summary">Sử dụng hoạt ảnh lò xo và alpha nhẹ cho các chuyển đổi hoạt động</string>
+
+    <!-- Running services - Background processes tab -->
+    <string name="background_processes_settings_title">Tiến trình nền</string>
+
+    <!-- Override Mock Location restriction -->
+    <string name="override_mock_location_title">Ghi đè hạn chế MockLocation</string>
+    <string name="override_mock_location_summary">Khi bật, các ứng dụng không thể phát hiện vị trí giả</string>
+
+    <!-- Duress password -->
+    <string name="duress_pwd_pref_title">Mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_description">"Có thể nhập mật khẩu khẩn cấp thay cho mật khẩu người dùng ở bất kỳ nơi nào yêu cầu, chẳng hạn như màn hình khóa của bất kỳ người dùng nào và bất kỳ lời nhắc mật khẩu hồ sơ người dùng hoặc hồ sơ công việc nào.
+
+Việc gửi mật khẩu khẩn cấp sẽ ngay lập tức khiến nội dung bộ nhớ không thể truy cập vĩnh viễn, xóa tất cả eSIM và sau đó tắt nguồn thiết bị. Hệ điều hành sẽ vẫn được cài đặt.
+
+Mã PIN khẩn cấp hoạt động giống như mật khẩu khẩn cấp."</string>
+    <string name="duress_pwd_enter_pin">Nhập mã PIN khẩn cấp</string>
+    <string name="duress_pwd_confirm_pin">Xác nhận mã PIN khẩn cấp</string>
+    <string name="duress_pwd_enter_password">Nhập mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_confirm_password">Xác nhận mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_action_add">Thêm mã PIN và mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_add_button">Thêm</string>
+    <string name="duress_pwd_toast_added">Đã thêm mã PIN và mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_toast_updated">Đã cập nhật mã PIN và mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_update_button">Cập nhật</string>
+    <string name="duress_pwd_cancel_button">Hủy</string>
+    <string name="duress_pwd_proceed_button">Tiếp tục</string>
+    <string name="duress_pwd_delete_button">Xóa</string>
+    <string name="duress_pwd_action_update">Cập nhật mã PIN và mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_action_delete">Xóa mã PIN và mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_action_delete_confirmation">Xóa mã PIN và mật khẩu khẩn cấp?</string>
+    <string name="duress_pwd_save_warning_title">CẢNH BÁO</string>
+    <string name="duress_pwd_save_warning_text">"Việc gửi mã PIN/mật khẩu khẩn cấp thay cho mã PIN/mật khẩu người dùng <b>sẽ ngay lập tức khiến nội dung bộ nhớ không thể truy cập vĩnh viễn</b> và sẽ xóa tất cả eSIM."</string>
+    <string name="duress_pwd_save_error">Không thể lưu mã PIN và mật khẩu khẩn cấp.\n\nChi tiết:\n%1$s</string>
+    <string name="duress_pwd_delete_error">Không thể xóa mã PIN và mật khẩu khẩn cấp.\n\nChi tiết:\n%1$s</string>
+    <string name="duress_pwd_error_dialog_dismiss">Bỏ qua</string>
+    <string name="duress_pwd_action_add_pin">Thêm mã PIN khẩn cấp</string>
+    <string name="duress_pwd_action_add_password">Thêm mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_action_update_pin">Cập nhật mã PIN khẩn cấp</string>
+    <string name="duress_pwd_action_update_password">Cập nhật mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_action_delete_pin">Xóa mã PIN khẩn cấp</string>
+    <string name="duress_pwd_action_delete_password">Xóa mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_same_as_owner_pin_error">Mã PIN khẩn cấp không được giống với mã PIN khóa màn hình của bạn</string>
+    <string name="duress_pwd_same_as_owner_password_error">Mật khẩu khẩn cấp không được giống với mật khẩu khóa màn hình của bạn</string>
+    <string name="duress_pwd_requires_pin_or_password">Đặt khóa màn hình bằng mã PIN hoặc mật khẩu để sử dụng thông tin xác thực khẩn cấp</string>
+    <string name="duress_pwd_toast_added_pin">Đã thêm mã PIN khẩn cấp</string>
+    <string name="duress_pwd_toast_added_password">Đã thêm mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_toast_updated_pin">Đã cập nhật mã PIN khẩn cấp</string>
+    <string name="duress_pwd_toast_updated_password">Đã cập nhật mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_toast_deleted_pin">Đã xóa mã PIN khẩn cấp</string>
+    <string name="duress_pwd_toast_deleted_password">Đã xóa mật khẩu khẩn cấp</string>
+    <string name="duress_pwd_pin_mismatch_error">Mã PIN khẩn cấp không khớp</string>
+    <string name="duress_pwd_password_mismatch_error">Mật khẩu khẩn cấp không khớp</string>
+
+</resources>

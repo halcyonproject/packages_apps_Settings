@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2017-2021 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Advanced keyboard settings -->
+    <string name="keyboard_extras_title">Ekstra</string>
+    <string name="advanced_keyboard_settings_title">Setelan lanjutan</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">Debugging sebagai root</string>
+    <string name="adb_enable_summary_root">Izinkan menjalankan debugging Android sebagai root</string>
+
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
+    <string name="show_dev_countdown_cm">{count, plural,
+      =1      {Anda tinggal # langkah lagi untuk mengaktifkan setelan pengembang.}
+      other   {Anda tinggal # langkah lagi untuk mengaktifkan setelan pengembang.}
+    }</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
+    <string name="show_dev_on_cm">Anda telah mengaktifkan setelan pengembang!</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
+    <string name="show_dev_already_cm">Tidak perlu, Anda sudah mengaktifkan setelan pengembang.</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">Ketuk untuk tidur</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Ketuk dua kali pada bilah status atau layar kunci untuk mematikan layar</string>
+
+    <!-- Hotspot extras -->
+    <string name="tethering_allow_vpn_upstreams_title">Gunakan VPN untuk perangkat yang terhubung</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Saat perangkat ini menggunakan VPN, semua perangkat yang terhubung ke hotspot akan menggunakan VPN yang sama</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Acak tata letak</string>
+    <string name="unlock_scramble_pin_layout_summary">Acak tata letak PIN saat membuka kunci perangkat</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Hitam pekat</string>
+    <string name="berry_black_theme_summary">Latar belakang hitam pekat untuk tema gelap</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">Gunakan GPS terbantu</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">Unduh data bantuan satelit dari internet yang dapat meningkatkan kinerja mulai GPS secara signifikan. Untuk panggilan darurat, GPS terbantu selalu diizinkan.</string>
+
+    <!-- Battery Info: Technology -->
+    <string name="battery_technology">Teknologi</string>
+
+    <!-- Battery Info: Health -->
+    <string name="battery_health">Kesehatan</string>
+    <string name="battery_health_good">Baik</string>
+    <string name="battery_health_overheat">Terlalu panas</string>
+    <string name="battery_health_dead">Rusak</string>
+    <string name="battery_health_over_voltage">Tegangan berlebih</string>
+    <string name="battery_health_unspecified_failure">Kegagalan tidak ditentukan</string>
+    <string name="battery_health_cold">Dingin</string>
+    <string name="battery_health_unknown">Tidak diketahui</string>
+
+    <!-- Battery Info: Temperature -->
+    <string name="battery_temperature">Suhu</string>
+
+    <!-- Battery Info: Voltage -->
+    <string name="battery_voltage">Tegangan</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">Kapasitas desain</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Maximum Capacity -->
+    <string name="battery_maximum_capacity">Kapasitas maksimum</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">Peringatan: Opsi ini mungkin tidak berfungsi dengan baik atau menyebabkan kehilangan data sehingga tidak disarankan!</string>
+
+    <!-- Copy to clipboard -->
+    <string name="copied_to_clipboard">Disalin ke papan klip</string>
+    <string name="longpress_to_clipboard">Tekan lama untuk menyalin</string>
+
+    <!-- Radio Info -->
+    <string name="radio_info_title">Info radio</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">Notifikasi mengambang</string>
+    <string name="heads_up_notifications_enabled_summary">Tampilkan notifikasi prioritas dalam jendela mengambang kecil</string>
+
+    <!-- LiveDisplay -->
+    <string name="live_display_summary">Optimalkan layar Anda berdasarkan waktu dan kondisi sekitar untuk meningkatkan keterbacaan dan mengurangi kelelahan mata</string>
+    <string name="live_display_mode">Mode tampilan</string>
+    <string name="live_display_color_temperature_title">Suhu warna</string>
+    <string name="live_display_color_temperature_summary">Siang: <xliff:g id="day_temperature">%1$d</xliff:g>K  Malam: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
+    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
+    <string name="live_display_day">Siang</string>
+    <string name="live_display_night">Malam</string>
+    <string name="live_display_outdoor_mode_title">Mode luar ruangan otomatis</string>
+    <string name="live_display_outdoor_mode_summary">Tingkatkan kecerahan dan saturasi secara otomatis di bawah sinar matahari terik</string>
+    <string name="live_display_anti_flicker_title">Anti-kedip</string>
+    <string name="live_display_anti_flicker_summary">Cegah kedipan berlebih dan kurangi kelelahan mata dalam kondisi cahaya redup. Ini mungkin menurunkan akurasi warna dan memengaruhi cara beberapa item ditampilkan.</string>
+    <string name="live_display_low_power_title">Kurangi konsumsi daya</string>
+    <string name="live_display_low_power_summary">Sesuaikan tampilan untuk konsumsi daya terendah tanpa penurunan kualitas</string>
+    <string name="live_display_enhance_color_title">Tingkatkan warna</string>
+    <string name="live_display_enhance_color_summary">Tingkatkan kecerahan warna kulit, pemandangan, dan gambar lainnya</string>
+    <string name="live_display_color_profile_title">Profil warna</string>
+    <string name="live_display_color_profile_standard_title">Standar</string>
+    <string name="live_display_color_profile_standard_summary">Warna akurat dan putih cerah</string>
+    <string name="live_display_color_profile_natural_title">Alami</string>
+    <string name="live_display_color_profile_natural_summary">Warna realistis dan warna kulit</string>
+    <string name="live_display_color_profile_dynamic_title">Dinamis</string>
+    <string name="live_display_color_profile_dynamic_summary">Warna yang ditingkatkan dan putih cerah</string>
+    <string name="live_display_color_profile_cinema_title">Sinema</string>
+    <string name="live_display_color_profile_cinema_summary">Reproduksi warna sempurna untuk video</string>
+    <string name="live_display_color_profile_astronomy_title">Astronomi</string>
+    <string name="live_display_color_profile_astronomy_summary">Merah tua untuk menjaga penglihatan malam</string>
+    <string name="live_display_color_profile_photography_title">Fotografi</string>
+    <string name="live_display_color_profile_photography_summary">Reproduksi warna sempurna untuk foto</string>
+    <string name="live_display_color_profile_basic_title">Dasar</string>
+    <string name="live_display_color_profile_basic_summary">Gunakan tampilan tanpa kalibrasi</string>
+    <string name="live_display_color_profile_adaptive_title">Adaptif</string>
+    <string name="live_display_color_profile_adaptive_summary">Warna menyesuaikan dengan kondisi sekitar</string>
+    <string name="live_display_color_profile_reading_title">Membaca</string>
+    <string name="live_display_color_profile_reading_summary">Warna lebih hangat untuk mengurangi kelelahan mata</string>
+    <string name="live_display_color_profile_srgb_title">sRGB</string>
+    <string name="live_display_color_profile_srgb_summary">Warna akurat sesuai ruang warna sRGB</string>
+    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
+    <string name="live_display_color_profile_dci_p3_summary">Warna akurat sesuai ruang warna DCI-P3</string>
+    <string name="live_display_color_profile_none_title">Default</string>
+    <string name="live_display_color_profile_none_summary">Profil warna default</string>
+    <string name="live_display_color_profile_hal_native_title">Asli</string>
+    <string name="live_display_color_profile_hal_native_summary">Warna asli dari panel layar</string>
+    <string name="live_display_color_profile_p3_ce_title">DCI-P3 Ditingkatkan</string>
+    <string name="live_display_color_profile_p3_ce_summary">Warna yang ditingkatkan dalam ruang warna DCI-P3</string>
+    <string name="live_display_color_profile_srgb_d65_title">sRGB D65</string>
+    <string name="live_display_color_profile_srgb_d65_summary">Warna akurat sesuai ruang warna sRGB dengan titik putih D65</string>
+    <string name="live_display_color_profile_srgb_native_title">sRGB Asli</string>
+    <string name="live_display_color_profile_srgb_native_summary">Gamut sRGB dengan titik putih asli</string>
+    <string name="live_display_color_profile_hdr1_title">HDR</string>
+    <string name="live_display_color_profile_hdr1_summary">Profil warna rentang dinamis tinggi</string>
+    <string name="live_display_color_profile_38_default_oled_title">Default OLED</string>
+    <string name="live_display_color_profile_38_default_oled_summary">Warna dioptimalkan untuk layar OLED</string>
+    <string name="live_display_color_profile_02_cool_title">Sejuk</string>
+    <string name="live_display_color_profile_02_cool_summary">Titik putih lebih sejuk</string>
+    <string name="live_display_color_profile_01_warm_title">Hangat</string>
+    <string name="live_display_color_profile_01_warm_summary">Titik putih lebih hangat</string>
+    <string name="live_display_reading_mode_title">Mode membaca</string>
+    <string name="live_display_reading_mode_summary">Mode skala abu-abu untuk membaca jangka panjang</string>
+    <string name="color_calibration_title">Kalibrasi warna</string>
+    <string name="color_calibration_summary">Kalibrasi warna di layar</string>
+    <string name="color_red_title">Merah</string>
+    <string name="color_green_title">Hijau</string>
+    <string name="color_blue_title">Biru</string>
+
+    <!-- LiveDisplay : Picture Adjustment -->
+    <string name="picture_adjustment_title">Penyesuaian gambar</string>
+    <string name="picture_adjustment_summary">Sesuaikan rona, saturasi, intensitas, dan kontras</string>
+    <string name="adj_hue_title">Rona</string>
+    <string name="adj_saturation_title">Saturasi</string>
+    <string name="adj_intensity_title">Intensitas</string>
+    <string name="adj_contrast_title">Kontras</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">Sensitivitas sentuh tinggi</string>
+    <string name="high_touch_sensitivity_summary">Tingkatkan sensitivitas layar sentuh agar dapat digunakan saat mengenakan sarung tangan</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">Melayang di layar sentuh</string>
+    <string name="touchscreen_hovering_summary">Memungkinkan Anda mengarahkan kursor di layar seperti mouse di peramban web, desktop jarak jauh, dll</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">Tingkat polling sentuh tinggi</string>
+    <string name="high_touch_polling_rate_summary">Tingkatkan tingkat polling layar sentuh</string>
+
+    <!-- Charging control settings -->
+    <string name="charging_control_title">Kontrol pengisian daya</string>
+    <string name="charging_control_summary">Sesuaikan jadwal dan batas pengisian daya untuk baterai</string>
+    <string name="charging_control_enable_title">Aktifkan kontrol pengisian daya</string>
+    <string name="charging_control_mode_title">Mode pengisian daya</string>
+    <string name="charging_control_mode_auto_title">Jadwal otomatis</string>
+    <string name="charging_control_mode_auto_summary">Tentukan secara otomatis kapan mulai mengisi daya berdasarkan alarm yang disetel</string>
+    <string name="charging_control_mode_custom_title">Jadwal kustom</string>
+    <string name="charging_control_mode_custom_summary">Tetapkan waktu target hingga daya terisi penuh</string>
+    <string name="charging_control_mode_limit_title">Batasi pengisian daya</string>
+    <string name="charging_control_mode_limit_summary">Batasi pengisian daya hingga persentase tertentu</string>
+    <string name="charging_control_start_time_title">Waktu mulai</string>
+    <string name="charging_control_start_time_summary">Kontrol pengisian daya aktif saat Anda mulai mengisi daya setelah %s</string>
+    <string name="charging_control_target_time_title">Waktu target pengisian penuh</string>
+    <string name="charging_control_target_time_summary">Baterai akan terisi penuh pada %s</string>
+    <string name="charging_control_limit_title">Batas</string>
+    <string name="charging_control_limit_summary">Batas saat ini: %d%%</string>
+    <string name="reset">Reset</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Temukan sensor sidik jari di bagian depan tablet Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Temukan sensor sidik jari di bagian depan perangkat Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Temukan sensor sidik jari di bagian depan ponsel Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Temukan sensor sidik jari di bagian belakang tablet Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Temukan sensor sidik jari di bagian belakang perangkat Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Temukan sensor sidik jari di bagian belakang ponsel Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Temukan sensor sidik jari di bagian samping tablet Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Temukan sensor sidik jari di bagian samping perangkat Anda.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Temukan sensor sidik jari di bagian samping ponsel Anda.</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Sentuh sensor di bagian depan tablet Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Sentuh sensor di bagian depan perangkat Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Sentuh sensor di bagian depan ponsel Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Sentuh sensor di bagian belakang tablet Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Sentuh sensor di bagian belakang perangkat Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Sentuh sensor di bagian belakang ponsel Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Sentuh sensor di bagian samping tablet Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Sentuh sensor di bagian samping perangkat Anda.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Sentuh sensor di bagian samping ponsel Anda.</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_settings_picker_pattern_size_message">Pilih ukuran pola</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">Tampilkan kesalahan pola</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">Tampilkan titik pola</string>
+
+    <!-- Display : Rotation -->
+    <string name="display_rotation_title">Setelan rotasi</string>
+    <string name="display_rotation_enabled">Rotasi otomatis diaktifkan</string>
+    <string name="display_rotation_disabled">Rotasi otomatis dinonaktifkan</string>
+    <string name="display_rotation_unit">derajat</string>
+    <string name="display_rotation_category_title">Mode rotasi</string>
+    <string name="display_rotation_0_title">0 derajat</string>
+    <string name="display_rotation_90_title">90 derajat</string>
+    <string name="display_rotation_180_title">180 derajat</string>
+    <string name="display_rotation_270_title">270 derajat</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">Kecerahan otomatis satu kali</string>
+    <string name="auto_brightness_one_shot_summary">Penyesuaian kecerahan hanya akan terjadi saat layar dinyalakan</string>
+
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">5G Cerdas</string>
+    <string name="smart_5g_summary">Beralih secara otomatis antara 5G dan 4G untuk mengurangi konsumsi baterai</string>
+
+    <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">Menu daya</string>
+    <string name="lockscreen_enable_power_menu_summary">Izinkan mengakses menu daya di layar kunci yang aman</string>
+
+    <!-- Torch Power button gestures -->
+    <string name="power_button_torch_title">Senter cepat</string>
+    <string name="power_button_torch_summary">Saat layar mati, menekan lama tombol daya akan mengaktifkan senter</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">Kontrol pemutaran</string>
+    <string name="volume_button_music_control_summary">Saat layar mati, menekan lama tombol volume akan melewati trek musik</string>
+
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">Putar melalui mode</string>
+    <string name="prevent_ringing_option_cycle_summary">Aktif (putar melalui mode)</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">Bangun saat dicolokkan</string>
+    <string name="wake_when_plugged_or_unplugged_summary">Nyalakan layar saat menyambungkan atau memutuskan sumber daya</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">Abaikan flag keamanan jendela</string>
+    <string name="ignore_window_secure_summary">Hapus batas tangkapan layar dan perekaman layar untuk semua aplikasi. Ini bisa nyaman dalam beberapa kasus tetapi dapat menyebabkan kebocoran privasi.</string>
+
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">Opsi getar dalam panggilan</string>
+    <string name="incall_vibrate_connect_title">Getar saat terhubung</string>
+    <string name="incall_vibrate_call_wait_title">Getar saat panggilan tunggu</string>
+    <string name="incall_vibrate_disconnect_title">Getar saat terputus</string>
+
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">Tampilkan Ambient</string>
+    <string name="doze_gesture_ambient_summary">Tampilkan Tampilan Ambient alih-alih membangunkan layar sepenuhnya</string>
+    <string name="gesture_wake_ambient">Tampilkan Ambient</string>
+    <string name="gesture_wake">Bangunkan penuh</string>
+
+    <!-- Doze enablement -->
+    <string name="doze_enabled_title">Tampilan ambient</string>
+    <string name="doze_enabled_summary">Apakah akan mengaktifkan fungsionalitas paket doze</string>
+
+    <!-- Refresh rate -->
+    <string name="refresh_rate_title">Rasio penyegaran</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (Adaptif)</string>
+    <string name="refresh_rate_vrr_title">Rasio penyegaran adaptif</string>
+    <string name="refresh_rate_vrr_summary">Turunkan rasio penyegaran secara otomatis saat layar diam untuk menghemat daya. Dapat menyebabkan kedipan atau pergeseran warna pada layar tertentu</string>
+    <string name="refresh_rate_footer">Rasio penyegaran yang lebih tinggi membuat tampilan lebih halus, tetapi meningkatkan konsumsi daya</string>
+    <string name="keywords_refresh_rate">penyegaran, rasio, halus, puncak, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+
+    <!-- Battery saver refresh rate -->
+    <string name="battery_saver_refresh_rate_title">Kurangi rasio penyegaran</string>
+    <string name="battery_saver_refresh_rate_summary">Gunakan rasio penyegaran layar 60 Hz untuk menghemat daya saat Penghemat Baterai aktif</string>
+
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_entry_purpose">Memungkinkan pengguna mengaktifkan atau menonaktifkan Baterai Adaptif, yang mengoptimalkan penggunaan baterai aplikasi berdasarkan pola penggunaan ponsel untuk memperpanjang masa pakai baterai.</string>
+    <string name="adaptive_battery_management_enabled_purpose">Apakah Baterai Adaptif diaktifkan untuk mengoptimalkan penggunaan baterai berdasarkan pola penggunaan aplikasi.</string>
+    <string name="adaptive_battery_switch_title">Gunakan Baterai Adaptif</string>
+    <string name="basic_battery_saver_title">Penghemat Baterai Standar</string>
+    <string name="basic_battery_saver_summary">Membatasi efek visual dan aktivitas latar belakang. Mengaktifkan tema Gelap, jika belum aktif.</string>
+    <string name="basic_battery_saver_purpose">Mengaktifkan mode Penghemat Baterai Standar yang membatasi efek visual dan aktivitas latar belakang</string>
+    <string name="battery_saver_reminder_category">Pengingat</string>
+    <string name="battery_saver_reminder_switch_title">Pengingat Penghemat Baterai</string>
+    <string name="battery_saver_reminder_switch_summary">Dapatkan pengingat saat baterai lemah</string>
+    <string name="battery_saver_schedule_category">Jadwal</string>
+    <string name="battery_saver_schedule_switch_title">Aktifkan berdasarkan level baterai</string>
+    <string name="battery_saver_schedule_switch_summary">Penghemat Baterai aktif saat baterai turun ke level yang Anda tetapkan</string>
+    <string name="battery_saver_schedule_purpose">Memungkinkan pengguna mengonfigurasi jadwal Penghemat Baterai, termasuk aktivasi otomatis berdasarkan persentase baterai dan penonaktifan otomatis saat diisi daya, serta mengelola pengingat notifikasi baterai lemah.</string>
+    <string name="battery_schedule_title">Jadwal dan pengingat</string>
+    <string name="battery_schedule_summary">Kelola kapan Penghemat Baterai aktif</string>
+    <string name="extreme_battery_saver_title">Penghemat Baterai Ekstrem</string>
+    <string name="extreme_battery_saver_summary">Mencakup semua perubahan yang tercantum di atas. Juga menjeda aplikasi non-esensial dan notifikasinya.</string>
+    <string name="extreme_battery_saver_purpose">Mengaktifkan mode Penghemat Baterai Ekstrem yang menjeda aplikasi dan notifikasi non-esensial</string>
+    <string name="low_power_mode_reminder_enabled_purpose">Apakah akan menerima pengingat notifikasi saat baterai lemah</string>
+
+    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">Sidik Jari Selalu Aktif</string>
+    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">Memungkinkan membuka kunci saat layar mati.\nMengaktifkan dapat menyebabkan bangun yang tidak disengaja.</string>
+
+    <!-- Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">Jaringan tersembunyi</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">Nama hotspot seluler Anda tidak akan muncul dalam daftar jaringan WLAN yang tersedia.</string>
+    <string name="wifi_hotspot_client_manager_title">Perangkat terhubung</string>
+    <string name="wifi_hotspot_client_manager_summary">Daftar dan kelola perangkat yang terhubung ke hotspot</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Daftar perangkat yang terhubung ke hotspot</string>
+    <string name="wifi_hotspot_client_limit_title">Batas perangkat terhubung</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Perangkat Diblokir</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Perangkat Terhubung</string>
+    <string name="wifi_hotspot_block_client_dialog_title">Blokir perangkat</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Tindakan ini akan memutuskan \"<xliff:g id="device_name">%1$s</xliff:g>\" dari perangkat ini dan menambahkannya ke daftar blokir</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">Buka blokir perangkat</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">Perangkat \"<xliff:g id="device_name">%1$s</xliff:g>\" akan dapat terhubung ke hotspot ini</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Tidak ada klien yang tersedia saat ini. Perangkat yang terhubung dan diblokir akan tercantum di sini jika tersedia.</string>
+
+    <!-- Status bar Icon Manager -->
+    <string name="icon_manager_title">Pengelola ikon</string>
+    <string name="icon_manager_summary">Kontrol visibilitas ikon bilah status</string>
+
+    <!-- Notch: Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">Aplikasi layar penuh</string>
+    <string name="display_cutout_force_fullscreen_summary">Paksa aplikasi mengabaikan ruang notch</string>
+    <string name="app_list_search">Cari</string>
+    <string name="app_list_search_apps">Cari aplikasi</string>
+    <string name="app_list_loading">Memuat aplikasi\u2026</string>
+
+    <!-- Screenshot shutter -->
+    <string name="screenshot_shutter_sound_title">Suara tangkapan layar</string>
+
+    <!-- Global Actions -->
+    <string name="global_actions_advanced_reboot_title">Aktifkan mulai ulang lanjutan</string>
+    <string name="global_actions_advanced_reboot_summary">Tampilkan opsi untuk recovery dan bootloader di menu daya</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Usap untuk tangkapan layar</string>
+    <string name="three_finger_gesture_summary">Usap ke bawah dengan tiga jari untuk mengambil tangkapan layar</string>
+
+    <!-- Status bar - Network Traffic -->
+    <string name="network_traffic_settings_title">Pemantau lalu lintas jaringan</string>
+    <string name="network_traffic_settings_summary">Tampilkan tingkat lalu lintas jaringan saat ini di bilah status</string>
+    <string name="network_traffic_mode_title">Mode tampilan</string>
+    <string name="network_traffic_mode_disable">Dinonaktifkan</string>
+    <string name="network_traffic_mode_up">Unggah saja</string>
+    <string name="network_traffic_mode_down">Unduh saja</string>
+    <string name="network_traffic_mode_all">Unggah dan unduh</string>
+    <string name="network_traffic_autohide">Sembunyikan otomatis</string>
+    <string name="network_traffic_autohide_summary">Sembunyikan pemantau lalu lintas saat tidak ada aktivitas</string>
+    <string name="network_traffic_units_title">Satuan pengukuran lalu lintas</string>
+    <string name="network_traffic_units_kilobits">Kilobit per detik (kb/s)</string>
+    <string name="network_traffic_units_megabits">Megabit per detik (Mb/s)</string>
+    <string name="network_traffic_units_kilobytes">Kilobita per detik (kB/s)</string>
+    <string name="network_traffic_units_megabytes">Megabita per detik (MB/s)</string>
+    <string name="network_traffic_units_auto">Otomatis (kB/s atau MB/s)</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">jeda animasi</string>
+
+    <!-- Hide developer status -->
+    <string name="search">Cari</string>
+    <string name="search_apps">Cari aplikasi</string>
+    <string name="hide_developer_status_title">Sembunyikan status pengembang</string>
+    <string name="hide_developer_status_summary">Sembunyikan status pengembang dari aplikasi</string>
+
+    <!-- Pocket mode -->
+    <string name="proximity_wake_title">Cegah bangun tidak disengaja</string>
+    <string name="proximity_wake_summary">Periksa sensor jarak sebelum membangunkan layar</string>
+
+    <!-- Lockscreen battery info indicator -->
+    <string name="lockscreen_battery_info_title">Info Pengisian Daya di Layar Kunci</string>
+    <string name="lockscreen_battery_info_summary">Tampilkan arus, tegangan, watt, dan suhu saat mengisi daya</string>
+
+    <!-- Navbar options -->
+    <string name="navbar_category">Bilah navigasi</string>
+    <string name="show_navbar_hint_title">Petunjuk navigasi</string>
+    <string name="show_navbar_hint_summary">Tampilkan bilah petunjuk navigasi di bagian bawah layar</string>
+
+    <!-- Screen rotation suggestion button -->
+    <string name="show_rotation_suggestions_title">Aktifkan tombol saran rotasi layar</string>
+    <string name="show_rotation_suggestions_summary">Tampilkan tombol mengambang untuk memutar layar saat perangkat dimiringkan dan rotasi otomatis dinonaktifkan</string>
+
+    <!-- System update preference -->
+    <string name="system_update_last_checked_time">Terakhir diperiksa: <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="system_update_last_checked_date_time">Terakhir diperiksa: <xliff:g id="date">%1$s</xliff:g> (<xliff:g id="time">%2$s</xliff:g>)</string>
+    <string name="system_update_available_with_version">Pembaruan tersedia: <xliff:g id="version">%1$s</xliff:g></string>
+
+    <!-- App lock -->
+    <string name="app_lock_title">Kunci aplikasi</string>
+    <plurals name="app_lock_summary">
+        <item quantity="one"><xliff:g example="1" id="Number of applications">%1$d</xliff:g> aplikasi dilindungi</item>
+        <item quantity="other"><xliff:g example="10" id="Number of applications">%1$d</xliff:g> aplikasi dilindungi</item>
+    </plurals>
+    <string name="app_lock_authentication_dialog_title">Buka kunci</string>
+    <string name="enable_debugging">Aktifkan debugging</string>
+    <string name="disable_debugging">Nonaktifkan debugging</string>
+    <string name="app_lock_packages_title">Aplikasi yang dilindungi</string>
+    <string name="app_lock_packages_summary">Pilih aplikasi yang akan dilindungi dengan biometrik atau kredensial perangkat</string>
+    <string name="app_lock_timeout_title">Batas waktu kunci otomatis</string>
+    <string name="app_lock_timeout_summary">Durasi waktu setelah aplikasi yang dibuka di latar belakang harus dikunci</string>
+    <string name="app_lock_notifications_title">Sembunyikan konten notifikasi</string>
+    <string name="app_lock_notifications_summary">Konten notifikasi akan disembunyikan dan diciutkan untuk aplikasi yang dipilih saat terkunci. Notifikasi mengambang akan dinonaktifkan secara otomatis.</string>
+    <string name="app_lock_notifications_disabled_summary">Lindungi aplikasi terlebih dahulu</string>
+    <string name="app_lock_biometrics_allowed_title">Aktifkan biometrik untuk membuka kunci</string>
+    <string name="app_lock_footer_text">Gelembung akan ditutup secara otomatis setelah batas waktu</string>
+    <string name="enable_protection">Aktifkan perlindungan</string>
+    <string name="hide_from_launcher_title">Sembunyikan dari peluncur</string>
+    <string name="hide_from_launcher_summary">Cegah aplikasi ini muncul di peluncur mana pun. Memerlukan mulai ulang peluncur agar perubahan berlaku.</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">Spoofing</string>
+    <string name="spoofing_summary">Play Integrity, identitas perangkat, dan penimpaan aplikasi</string>
+    <string name="spoofing_integrity_category">Integritas</string>
+    <string name="spoofing_identity_category">Identitas perangkat</string>
+    <string name="spoofing_app_specific_category">Penimpaan khusus aplikasi</string>
+    <string name="tricky_store_title">Atestasi</string>
+    <string name="tricky_store_summary">Keybox dan aplikasi target untuk atestasi</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Sidik jari dan bidang build yang disajikan ke DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Properti Pixel</string>
+    <string name="spoofing_pixel_props_summary">Samarkan aplikasi terpilih sebagai Pixel</string>
+    <string name="spoofing_photos_title">Google Foto</string>
+    <string name="spoofing_photos_summary">Samarkan Google Foto sebagai Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">Reset ke default</string>
+    <string name="spoofing_reset_defaults_dialog_title">Reset setelan spoofing?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Ini akan menghapus konfigurasi Play Integrity dan penimpaan patch keamanan, serta memulihkan daftar target default. Keybox dan sakelar aktif tetap disimpan.</string>
+    <string name="spoofing_reset_defaults_confirm">Reset</string>
+    <string name="spoofing_reset_defaults_done">Setelan spoofing direset</string>
+    <string name="pif_no_config">Tidak ada konfigurasi</string>
+    <string name="pif_active_model">Aktif: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Ambil sidik jari Pixel</string>
+    <string name="pif_import">Impor konfigurasi</string>
+    <string name="pif_delete">Hapus konfigurasi</string>
+    <string name="pif_delete_title">Hapus konfigurasi?</string>
+    <string name="pif_delete_message">Sidik jari yang disimpan akan dihapus.</string>
+    <string name="pif_imported">Konfigurasi diimpor</string>
+    <string name="pif_fetched_model">Sidik jari diambil untuk <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">Hapus data Play Store?</string>
+    <string name="pif_wipe_playstore_message">Menerapkan sidik jari ini bekerja paling baik dengan sesi Play Store baru. Hapus data aplikasi Play Store sekarang? Ini akan mengeluarkan Anda dan menghapus cache lokal serta antrean unduhannya.</string>
+    <string name="pif_wipe_confirm">Hapus data</string>
+    <string name="pif_failed">Gagal: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Format sidik jari tidak valid</string>
+    <string name="pif_no_devices">Tidak ada perangkat ditemukan</string>
+    <string name="pif_select_device">Pilih perangkat</string>
+    <string name="pif_recommended">Disarankan</string>
+    <string name="pif_advanced">Spoofing lanjutan</string>
+    <string name="pif_spoof_build_title">Samarkan bidang build</string>
+    <string name="pif_spoof_build_summary">Sajikan bidang Build sidik jari ke DroidGuard</string>
+    <string name="pif_spoof_props_title">Samarkan properti sistem</string>
+    <string name="pif_spoof_props_summary">Sajikan ID build sidik jari, patch, dan identitas produk ke DroidGuard</string>
+    <string name="pif_spoof_provider_title">Samarkan penyedia keystore</string>
+    <string name="pif_spoof_provider_summary">Gagalkan permintaan rantai sertifikat DroidGuard. Biarkan nonaktif saat keybox digunakan</string>
+    <string name="pif_spoof_signature_title">Samarkan tanda tangan ROM</string>
+    <string name="pif_spoof_signature_summary">Tanda tangan eksperimental yang disajikan ke DroidGuard</string>
+    <string name="pif_vending_finger_title">Sidik jari Play Store</string>
+    <string name="pif_vending_finger_summary">Juga sajikan sidik jari ke Play Store. Biarkan nonaktif kecuali Anda membutuhkannya</string>
+    <string name="pif_vending_finger_custom">Sidik jari Play Store kustom: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Samarkan SDK Play Store</string>
+    <string name="pif_vending_sdk_summary">Sajikan SDK 32 ke Play Store. Tidak pernah dinaikkan di atas SDK asli. Biarkan nonaktif kecuali untuk pengujian</string>
+    <string name="pif_fields">Bidang sidik jari</string>
+    <string name="pif_edit_value">Edit <xliff:g id="field" example="MODEL">%1$s</xliff:g></string>
+    <string name="pif_value_empty">Nilai tidak boleh kosong</string>
+    <string name="pif_value_integer">Harus berupa bilangan bulat</string>
+    <string name="ts_no_keybox">Tidak ada keybox terpasang</string>
+    <string name="ts_keybox_installed">Keybox terpasang</string>
+    <string name="ts_keybox_user">Keybox diimpor oleh Anda</string>
+    <string name="ts_import_keybox">Impor keybox</string>
+    <string name="ts_delete_keybox">Hapus keybox</string>
+    <string name="ts_delete_keybox_title">Hapus keybox?</string>
+    <string name="ts_delete_keybox_message">Keybox yang terpasang akan dihapus.</string>
+    <string name="ts_keybox_imported">Keybox diimpor</string>
+    <string name="ts_wipe_playstore_message">Play Store menyimpan cache putusan integritas. Hapus datanya sekarang agar keybox baru berlaku? Ini akan mengeluarkan Anda dan menghapus cache lokal serta antrean unduhannya.</string>
+    <string name="ts_keybox_deleted">Keybox dihapus</string>
+    <string name="ts_targets">Aplikasi target</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> aplikasi</string>
+    <string name="ts_import_targets">Impor daftar target</string>
+    <string name="ts_targets_imported">Daftar target diimpor</string>
+    <string name="ts_patch">Penimpaan patch keamanan</string>
+    <string name="ts_patch_summary_unset">Tidak disetel. Atestasi menggunakan patch perangkat</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (lebih dari setahun)</string>
+    <string name="ts_patch_custom">Patch per paket</string>
+    <string name="ts_patch_invalid">Gunakan YYYY-MM-DD, templat YYYY-MM-05, atau blok per paket</string>
+    <string name="ts_failed">Gagal: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Mode target</string>
+    <string name="ts_mode_off">Tidak ditargetkan</string>
+    <string name="ts_mode_auto">Otomatis</string>
+    <string name="ts_mode_leaf">Leaf hack</string>
+    <string name="ts_mode_cert">Pembuatan sertifikat</string>
+    <string name="ts_mode_skip">Lewati</string>
+    <string name="pp_enable">Samarkan properti Pixel</string>
+    <string name="pp_model">Samarkan sebagai</string>
+    <string name="pp_targets">Aplikasi target</string>
+    <string name="spoof_show_system">Tampilkan aplikasi sistem</string>
+    <string name="spoof_filter">Filter</string>
+    <string name="spoof_no_apps">Tidak ada aplikasi yang cocok</string>
+
+    <!-- Performance activity animations -->
+    <string name="activity_anim_perf_override_title">Animasi aktivitas ringan</string>
+    <string name="activity_anim_perf_override_summary">Gunakan animasi pegas dan alfa ringan untuk transisi aktivitas</string>
+
+    <!-- Running services - Background processes tab -->
+    <string name="background_processes_settings_title">Proses latar belakang</string>
+
+    <!-- Override Mock Location restriction -->
+    <string name="override_mock_location_title">Timpa pembatasan MockLocation</string>
+    <string name="override_mock_location_summary">Saat diaktifkan, aplikasi tidak dapat mendeteksi lokasi palsu</string>
+
+    <!-- Duress password -->
+    <string name="duress_pwd_pref_title">Kata sandi darurat</string>
+    <string name="duress_pwd_description">"Kata sandi darurat dapat dimasukkan sebagai pengganti kata sandi pengguna di mana saja yang memintanya, seperti layar kunci pengguna mana pun dan permintaan kata sandi pengguna atau profil kerja mana pun.
+
+Mengirimkan kata sandi darurat akan segera membuat isi penyimpanan tidak dapat diakses secara permanen, menghapus semua eSIM, lalu mematikan perangkat. Sistem operasi akan tetap terpasang.
+
+PIN darurat berfungsi dengan cara yang sama seperti kata sandi darurat."</string>
+    <string name="duress_pwd_enter_pin">Masukkan PIN darurat</string>
+    <string name="duress_pwd_confirm_pin">Konfirmasi PIN darurat</string>
+    <string name="duress_pwd_enter_password">Masukkan kata sandi darurat</string>
+    <string name="duress_pwd_confirm_password">Konfirmasi kata sandi darurat</string>
+    <string name="duress_pwd_action_add">Tambahkan PIN dan kata sandi darurat</string>
+    <string name="duress_pwd_add_button">Tambah</string>
+    <string name="duress_pwd_toast_added">PIN dan kata sandi darurat ditambahkan</string>
+    <string name="duress_pwd_toast_updated">PIN dan kata sandi darurat diperbarui</string>
+    <string name="duress_pwd_update_button">Perbarui</string>
+    <string name="duress_pwd_cancel_button">Batal</string>
+    <string name="duress_pwd_proceed_button">Lanjutkan</string>
+    <string name="duress_pwd_delete_button">Hapus</string>
+    <string name="duress_pwd_action_update">Perbarui PIN dan kata sandi darurat</string>
+    <string name="duress_pwd_action_delete">Hapus PIN dan kata sandi darurat</string>
+    <string name="duress_pwd_action_delete_confirmation">Hapus PIN dan kata sandi darurat?</string>
+    <string name="duress_pwd_save_warning_title">PERINGATAN</string>
+    <string name="duress_pwd_save_warning_text">"Mengirimkan PIN/kata sandi darurat alih-alih PIN/kata sandi pengguna <b>akan segera membuat isi penyimpanan tidak dapat diakses secara permanen</b> dan akan menghapus semua eSIM."</string>
+    <string name="duress_pwd_save_error">PIN dan kata sandi darurat tidak disimpan.\n\nDetail:\n%1$s</string>
+    <string name="duress_pwd_delete_error">PIN dan kata sandi darurat tidak dihapus.\n\nDetail:\n%1$s</string>
+    <string name="duress_pwd_error_dialog_dismiss">Tutup</string>
+    <string name="duress_pwd_action_add_pin">Tambahkan PIN darurat</string>
+    <string name="duress_pwd_action_add_password">Tambahkan kata sandi darurat</string>
+    <string name="duress_pwd_action_update_pin">Perbarui PIN darurat</string>
+    <string name="duress_pwd_action_update_password">Perbarui kata sandi darurat</string>
+    <string name="duress_pwd_action_delete_pin">Hapus PIN darurat</string>
+    <string name="duress_pwd_action_delete_password">Hapus kata sandi darurat</string>
+    <string name="duress_pwd_same_as_owner_pin_error">PIN darurat tidak boleh sama dengan PIN kunci layar Anda</string>
+    <string name="duress_pwd_same_as_owner_password_error">Kata sandi darurat tidak boleh sama dengan kata sandi kunci layar Anda</string>
+    <string name="duress_pwd_requires_pin_or_password">Setel kunci layar PIN atau kata sandi untuk menggunakan kredensial darurat</string>
+    <string name="duress_pwd_toast_added_pin">PIN darurat ditambahkan</string>
+    <string name="duress_pwd_toast_added_password">Kata sandi darurat ditambahkan</string>
+    <string name="duress_pwd_toast_updated_pin">PIN darurat diperbarui</string>
+    <string name="duress_pwd_toast_updated_password">Kata sandi darurat diperbarui</string>
+    <string name="duress_pwd_toast_deleted_pin">PIN darurat dihapus</string>
+    <string name="duress_pwd_toast_deleted_password">Kata sandi darurat dihapus</string>
+    <string name="duress_pwd_pin_mismatch_error">PIN darurat tidak cocok</string>
+    <string name="duress_pwd_password_mismatch_error">Kata sandi darurat tidak cocok</string>
+
+</resources>

@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2017-2021 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Advanced keyboard settings -->
+    <string name="keyboard_extras_title">Extras</string>
+    <string name="advanced_keyboard_settings_title">Paramètres avancés</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">Débogage root</string>
+    <string name="adb_enable_summary_root">Autoriser l\'exécution du débogage Android en tant que root</string>
+
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
+    <string name="show_dev_countdown_cm">{count, plural,
+      =1      {Vous n\'êtes plus qu\'à # étape d\'activer les options pour les développeurs.}
+      other   {Vous n\'êtes plus qu\'à # étapes d\'activer les options pour les développeurs.}
+    }</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
+    <string name="show_dev_on_cm">Vous avez activé les options pour les développeurs !</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
+    <string name="show_dev_already_cm">Inutile, vous avez déjà activé les options pour les développeurs.</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">Appuyer pour mettre en veille</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Appuyez deux fois sur la barre d\'état ou l\'écran de verrouillage pour éteindre l\'écran</string>
+
+    <!-- Hotspot extras -->
+    <string name="tethering_allow_vpn_upstreams_title">Utiliser le VPN pour les appareils connectés</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Lorsque cet appareil utilise un VPN, tous les appareils connectés au point d\'accès utilisent le même VPN</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Disposer aléatoirement</string>
+    <string name="unlock_scramble_pin_layout_summary">Disposer aléatoirement les touches du code PIN lors du déverrouillage de l\'appareil</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Noir pur</string>
+    <string name="berry_black_theme_summary">Arrière-plan noir pur pour le thème sombre</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">Utiliser le GPS assisté</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">Télécharger les données d\'assistance par satellite depuis Internet, ce qui peut grandement améliorer les performances de démarrage du GPS. Pour les appels d\'urgence, le GPS assisté est toujours autorisé.</string>
+
+    <!-- Battery Info: Technology -->
+    <string name="battery_technology">Technologie</string>
+
+    <!-- Battery Info: Health -->
+    <string name="battery_health">État</string>
+    <string name="battery_health_good">Bon</string>
+    <string name="battery_health_overheat">Surchauffe</string>
+    <string name="battery_health_dead">Hors service</string>
+    <string name="battery_health_over_voltage">Surtension</string>
+    <string name="battery_health_unspecified_failure">Défaillance non spécifiée</string>
+    <string name="battery_health_cold">Froid</string>
+    <string name="battery_health_unknown">Inconnu</string>
+
+    <!-- Battery Info: Temperature -->
+    <string name="battery_temperature">Température</string>
+
+    <!-- Battery Info: Voltage -->
+    <string name="battery_voltage">Tension</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">Capacité nominale</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Maximum Capacity -->
+    <string name="battery_maximum_capacity">Capacité maximale</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">Avertissement : cette option peut ne pas fonctionner correctement ou entraîner une perte de données, elle n\'est donc pas recommandée !</string>
+
+    <!-- Copy to clipboard -->
+    <string name="copied_to_clipboard">Copié dans le presse-papiers</string>
+    <string name="longpress_to_clipboard">Appui long pour copier</string>
+
+    <!-- Radio Info -->
+    <string name="radio_info_title">Informations radio</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">Notifications flottantes</string>
+    <string name="heads_up_notifications_enabled_summary">Afficher les notifications prioritaires dans une petite fenêtre flottante</string>
+
+    <!-- LiveDisplay -->
+    <string name="live_display_summary">Optimisez votre écran en fonction de l\'heure de la journée et des conditions ambiantes pour améliorer la lisibilité et réduire la fatigue oculaire</string>
+    <string name="live_display_mode">Mode d\'affichage</string>
+    <string name="live_display_color_temperature_title">Température de couleur</string>
+    <string name="live_display_color_temperature_summary">Jour : <xliff:g id="day_temperature">%1$d</xliff:g>K  Nuit : <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
+    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
+    <string name="live_display_day">Jour</string>
+    <string name="live_display_night">Nuit</string>
+    <string name="live_display_outdoor_mode_title">Mode extérieur automatique</string>
+    <string name="live_display_outdoor_mode_summary">Augmenter automatiquement la luminosité et la saturation en plein soleil</string>
+    <string name="live_display_anti_flicker_title">Anti-scintillement</string>
+    <string name="live_display_anti_flicker_summary">Évitez le scintillement excessif et réduisez la fatigue oculaire en basse lumière. Cela peut dégrader la précision des couleurs et affecter l\'affichage de certains éléments.</string>
+    <string name="live_display_low_power_title">Réduire la consommation d\'énergie</string>
+    <string name="live_display_low_power_summary">Ajuster l\'écran pour réduire la consommation d\'énergie sans dégradation</string>
+    <string name="live_display_enhance_color_title">Améliorer les couleurs</string>
+    <string name="live_display_enhance_color_summary">Améliorer l\'éclat des couleurs des tons chair, des paysages et d\'autres images</string>
+    <string name="live_display_color_profile_title">Profil de couleur</string>
+    <string name="live_display_color_profile_standard_title">Standard</string>
+    <string name="live_display_color_profile_standard_summary">Couleurs précises et blancs éclatants</string>
+    <string name="live_display_color_profile_natural_title">Naturel</string>
+    <string name="live_display_color_profile_natural_summary">Couleurs et tons chair réalistes</string>
+    <string name="live_display_color_profile_dynamic_title">Dynamique</string>
+    <string name="live_display_color_profile_dynamic_summary">Couleurs améliorées et blancs éclatants</string>
+    <string name="live_display_color_profile_cinema_title">Cinéma</string>
+    <string name="live_display_color_profile_cinema_summary">Reproduction parfaite des couleurs pour la vidéo</string>
+    <string name="live_display_color_profile_astronomy_title">Astronomie</string>
+    <string name="live_display_color_profile_astronomy_summary">Rouge profond pour préserver la vision nocturne</string>
+    <string name="live_display_color_profile_photography_title">Photographie</string>
+    <string name="live_display_color_profile_photography_summary">Reproduction parfaite des couleurs pour les photos</string>
+    <string name="live_display_color_profile_basic_title">Basique</string>
+    <string name="live_display_color_profile_basic_summary">Utiliser l\'écran sans calibrage</string>
+    <string name="live_display_color_profile_adaptive_title">Adaptatif</string>
+    <string name="live_display_color_profile_adaptive_summary">Les couleurs s\'adaptent aux conditions ambiantes</string>
+    <string name="live_display_color_profile_reading_title">Lecture</string>
+    <string name="live_display_color_profile_reading_summary">Couleurs plus chaudes pour réduire la fatigue oculaire</string>
+    <string name="live_display_color_profile_srgb_title">sRGB</string>
+    <string name="live_display_color_profile_srgb_summary">Couleurs conformes à l\'espace colorimétrique sRGB</string>
+    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
+    <string name="live_display_color_profile_dci_p3_summary">Couleurs conformes à l\'espace colorimétrique DCI-P3</string>
+    <string name="live_display_color_profile_none_title">Par défaut</string>
+    <string name="live_display_color_profile_none_summary">Profil de couleur par défaut</string>
+    <string name="live_display_color_profile_hal_native_title">Natif</string>
+    <string name="live_display_color_profile_hal_native_summary">Couleurs natives du panneau d\'affichage</string>
+    <string name="live_display_color_profile_p3_ce_title">DCI-P3 amélioré</string>
+    <string name="live_display_color_profile_p3_ce_summary">Couleurs améliorées dans l\'espace colorimétrique DCI-P3</string>
+    <string name="live_display_color_profile_srgb_d65_title">sRGB D65</string>
+    <string name="live_display_color_profile_srgb_d65_summary">Couleurs conformes à l\'espace sRGB avec point blanc D65</string>
+    <string name="live_display_color_profile_srgb_native_title">sRGB natif</string>
+    <string name="live_display_color_profile_srgb_native_summary">Gamme sRGB avec point blanc natif</string>
+    <string name="live_display_color_profile_hdr1_title">HDR</string>
+    <string name="live_display_color_profile_hdr1_summary">Profil de couleur à plage dynamique élevée</string>
+    <string name="live_display_color_profile_38_default_oled_title">OLED par défaut</string>
+    <string name="live_display_color_profile_38_default_oled_summary">Couleurs optimisées pour l\'écran OLED</string>
+    <string name="live_display_color_profile_02_cool_title">Froid</string>
+    <string name="live_display_color_profile_02_cool_summary">Point blanc plus froid</string>
+    <string name="live_display_color_profile_01_warm_title">Chaud</string>
+    <string name="live_display_color_profile_01_warm_summary">Point blanc plus chaud</string>
+    <string name="live_display_reading_mode_title">Mode lecture</string>
+    <string name="live_display_reading_mode_summary">Mode niveaux de gris pour une lecture prolongée</string>
+    <string name="color_calibration_title">Calibrage des couleurs</string>
+    <string name="color_calibration_summary">Calibrer les couleurs de l\'écran</string>
+    <string name="color_red_title">Rouge</string>
+    <string name="color_green_title">Vert</string>
+    <string name="color_blue_title">Bleu</string>
+
+    <!-- LiveDisplay : Picture Adjustment -->
+    <string name="picture_adjustment_title">Réglage de l\'image</string>
+    <string name="picture_adjustment_summary">Ajuster la teinte, la saturation, l\'intensité et le contraste</string>
+    <string name="adj_hue_title">Teinte</string>
+    <string name="adj_saturation_title">Saturation</string>
+    <string name="adj_intensity_title">Intensité</string>
+    <string name="adj_contrast_title">Contraste</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">Sensibilité tactile élevée</string>
+    <string name="high_touch_sensitivity_summary">Augmenter la sensibilité de l\'écran tactile pour pouvoir l\'utiliser avec des gants</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">Survol tactile</string>
+    <string name="touchscreen_hovering_summary">Permet de survoler l\'écran comme avec une souris dans les navigateurs web, les bureaux à distance, etc.</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">Taux d\'échantillonnage tactile élevé</string>
+    <string name="high_touch_polling_rate_summary">Augmenter le taux d\'échantillonnage de l\'écran tactile</string>
+
+    <!-- Charging control settings -->
+    <string name="charging_control_title">Contrôle de la charge</string>
+    <string name="charging_control_summary">Personnaliser le programme de charge et les limites pour la batterie</string>
+    <string name="charging_control_enable_title">Activer le contrôle de la charge</string>
+    <string name="charging_control_mode_title">Mode de charge</string>
+    <string name="charging_control_mode_auto_title">Programme automatique</string>
+    <string name="charging_control_mode_auto_summary">Déterminer automatiquement quand démarrer la charge en fonction des alarmes définies</string>
+    <string name="charging_control_mode_custom_title">Programme personnalisé</string>
+    <string name="charging_control_mode_custom_summary">Définir une heure cible pour la charge complète</string>
+    <string name="charging_control_mode_limit_title">Limiter la charge</string>
+    <string name="charging_control_mode_limit_summary">Limiter la charge à un certain pourcentage</string>
+    <string name="charging_control_start_time_title">Heure de début</string>
+    <string name="charging_control_start_time_summary">Le contrôle de la charge s\'active lorsque vous commencez à charger après %s</string>
+    <string name="charging_control_target_time_title">Heure cible de charge complète</string>
+    <string name="charging_control_target_time_summary">La batterie sera complètement chargée à %s</string>
+    <string name="charging_control_limit_title">Limite</string>
+    <string name="charging_control_limit_summary">Limite actuelle : %d%%</string>
+    <string name="reset">Réinitialiser</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Localisez le capteur d\'empreintes digitales à l\'avant de votre tablette.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Localisez le capteur d\'empreintes digitales à l\'avant de votre appareil.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Localisez le capteur d\'empreintes digitales à l\'avant de votre téléphone.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Localisez le capteur d\'empreintes digitales à l\'arrière de votre tablette.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Localisez le capteur d\'empreintes digitales à l\'arrière de votre appareil.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Localisez le capteur d\'empreintes digitales à l\'arrière de votre téléphone.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Localisez le capteur d\'empreintes digitales sur le côté de votre tablette.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Localisez le capteur d\'empreintes digitales sur le côté de votre appareil.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Localisez le capteur d\'empreintes digitales sur le côté de votre téléphone.</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Touchez le capteur à l\'avant de votre tablette.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Touchez le capteur à l\'avant de votre appareil.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Touchez le capteur à l\'avant de votre téléphone.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Touchez le capteur à l\'arrière de votre tablette.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Touchez le capteur à l\'arrière de votre appareil.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Touchez le capteur à l\'arrière de votre téléphone.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Touchez le capteur sur le côté de votre tablette.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Touchez le capteur sur le côté de votre appareil.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Touchez le capteur sur le côté de votre téléphone.</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_settings_picker_pattern_size_message">Choisissez une taille de schéma</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">Afficher l\'erreur de schéma</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">Afficher les points du schéma</string>
+
+    <!-- Display : Rotation -->
+    <string name="display_rotation_title">Paramètres de rotation</string>
+    <string name="display_rotation_enabled">La rotation automatique est activée</string>
+    <string name="display_rotation_disabled">La rotation automatique est désactivée</string>
+    <string name="display_rotation_unit">degrés</string>
+    <string name="display_rotation_category_title">Modes de rotation</string>
+    <string name="display_rotation_0_title">0 degré</string>
+    <string name="display_rotation_90_title">90 degrés</string>
+    <string name="display_rotation_180_title">180 degrés</string>
+    <string name="display_rotation_270_title">270 degrés</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">Luminosité automatique ponctuelle</string>
+    <string name="auto_brightness_one_shot_summary">L\'ajustement de la luminosité ne se produira qu\'au moment où l\'écran est allumé</string>
+
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">5G intelligente</string>
+    <string name="smart_5g_summary">Basculer automatiquement entre la 5G et la 4G pour réduire la consommation de batterie</string>
+
+    <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">Menu Marche/Arrêt</string>
+    <string name="lockscreen_enable_power_menu_summary">Autoriser l\'accès au menu Marche/Arrêt sur l\'écran de verrouillage sécurisé</string>
+
+    <!-- Torch Power button gestures -->
+    <string name="power_button_torch_title">Lampe torche rapide</string>
+    <string name="power_button_torch_summary">Lorsque l\'écran est éteint, un appui long sur le bouton Marche/Arrêt allumera la lampe torche</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">Contrôle de lecture</string>
+    <string name="volume_button_music_control_summary">Lorsque l\'écran est éteint, un appui long sur les touches de volume changera de piste musicale</string>
+
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">Alterner entre les modes</string>
+    <string name="prevent_ringing_option_cycle_summary">Activé (alterner entre les modes)</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">Allumer lors du branchement</string>
+    <string name="wake_when_plugged_or_unplugged_summary">Allumer l\'écran lors du branchement ou du débranchement d\'une source d\'alimentation</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">Ignorer les indicateurs de sécurité de fenêtre</string>
+    <string name="ignore_window_secure_summary">Supprimer les limites de capture et d\'enregistrement d\'écran pour toutes les applications. Cela peut être pratique dans certains cas mais peut entraîner des fuites de confidentialité.</string>
+
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">Options de vibration en appel</string>
+    <string name="incall_vibrate_connect_title">Vibrer à la connexion</string>
+    <string name="incall_vibrate_call_wait_title">Vibrer lors d\'un appel en attente</string>
+    <string name="incall_vibrate_disconnect_title">Vibrer à la déconnexion</string>
+
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">Afficher l\'écran ambiant</string>
+    <string name="doze_gesture_ambient_summary">Afficher l\'écran ambiant au lieu de réveiller complètement l\'écran</string>
+    <string name="gesture_wake_ambient">Afficher l\'écran ambiant</string>
+    <string name="gesture_wake">Réveiller complètement</string>
+
+    <!-- Doze enablement -->
+    <string name="doze_enabled_title">Affichage ambiant</string>
+    <string name="doze_enabled_summary">Activer ou non la fonctionnalité du paquet doze</string>
+
+    <!-- Refresh rate -->
+    <string name="refresh_rate_title">Taux de rafraîchissement</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (Adaptatif)</string>
+    <string name="refresh_rate_vrr_title">Taux de rafraîchissement adaptatif</string>
+    <string name="refresh_rate_vrr_summary">Réduire automatiquement le taux de rafraîchissement lorsque l\'écran est inactif pour économiser l\'énergie. Peut provoquer un scintillement ou un décalage des couleurs sur certains écrans</string>
+    <string name="refresh_rate_footer">Un taux de rafraîchissement plus élevé rend l\'écran plus fluide, mais augmente la consommation d\'énergie</string>
+    <string name="keywords_refresh_rate">rafraîchissement, taux, fluide, pic, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+
+    <!-- Battery saver refresh rate -->
+    <string name="battery_saver_refresh_rate_title">Réduire le taux de rafraîchissement</string>
+    <string name="battery_saver_refresh_rate_summary">Utiliser un taux de rafraîchissement de 60 Hz pour économiser l\'énergie lorsque l\'économiseur de batterie est activé</string>
+
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_entry_purpose">Permet aux utilisateurs d\'activer ou de désactiver la batterie adaptative, qui optimise l\'utilisation de la batterie par les applications selon les habitudes d\'utilisation du téléphone pour prolonger l\'autonomie.</string>
+    <string name="adaptive_battery_management_enabled_purpose">Indique si la batterie adaptative est activée pour optimiser l\'utilisation de la batterie selon les habitudes d\'utilisation des applications.</string>
+    <string name="adaptive_battery_switch_title">Utiliser la batterie adaptative</string>
+    <string name="basic_battery_saver_title">Économiseur de batterie standard</string>
+    <string name="basic_battery_saver_summary">Limite les effets visuels et l\'activité en arrière-plan. Active le thème sombre s\'il ne l\'est pas déjà.</string>
+    <string name="basic_battery_saver_purpose">Active le mode Économiseur de batterie standard qui limite les effets visuels et l\'activité en arrière-plan</string>
+    <string name="battery_saver_reminder_category">Rappels</string>
+    <string name="battery_saver_reminder_switch_title">Rappels de l\'économiseur de batterie</string>
+    <string name="battery_saver_reminder_switch_summary">Recevoir des rappels lorsque la batterie est faible</string>
+    <string name="battery_saver_schedule_category">Programmation</string>
+    <string name="battery_saver_schedule_switch_title">Activer selon le niveau de batterie</string>
+    <string name="battery_saver_schedule_switch_summary">L\'économiseur de batterie s\'active lorsque la batterie descend au niveau que vous avez défini</string>
+    <string name="battery_saver_schedule_purpose">Permet aux utilisateurs de configurer les programmations de l\'économiseur de batterie, y compris l\'activation automatique selon le pourcentage de batterie et la désactivation automatique une fois chargé, ainsi que la gestion des rappels de batterie faible.</string>
+    <string name="battery_schedule_title">Programmation et rappels</string>
+    <string name="battery_schedule_summary">Gérer quand l\'économiseur de batterie s\'active</string>
+    <string name="extreme_battery_saver_title">Économiseur de batterie extrême</string>
+    <string name="extreme_battery_saver_summary">Inclut toutes les modifications ci-dessus. Met également en pause les applications non essentielles et leurs notifications.</string>
+    <string name="extreme_battery_saver_purpose">Active le mode Économiseur de batterie extrême qui met en pause les applications non essentielles et leurs notifications</string>
+    <string name="low_power_mode_reminder_enabled_purpose">Indique s\'il faut recevoir des rappels de notification lorsque la batterie est faible</string>
+
+    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">Empreinte toujours active</string>
+    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">Permet de déverrouiller avec l\'écran éteint.\nL\'activation peut provoquer des réveils accidentels.</string>
+
+    <!-- Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">Réseau masqué</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">Le nom de votre point d\'accès mobile n\'apparaîtra pas dans la liste des réseaux WLAN disponibles.</string>
+    <string name="wifi_hotspot_client_manager_title">Appareils connectés</string>
+    <string name="wifi_hotspot_client_manager_summary">Lister et gérer les appareils connectés au point d\'accès</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Lister les appareils connectés au point d\'accès</string>
+    <string name="wifi_hotspot_client_limit_title">Limite d\'appareils connectés</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Appareils bloqués</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Appareils connectés</string>
+    <string name="wifi_hotspot_block_client_dialog_title">Bloquer l\'appareil</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Cette action déconnectera \"<xliff:g id="device_name">%1$s</xliff:g>\" de cet appareil et l\'ajoutera à la liste de blocage</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">Débloquer l\'appareil</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">L\'appareil \"<xliff:g id="device_name">%1$s</xliff:g>\" pourra se connecter à ce point d\'accès</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Aucun client n\'est actuellement disponible. Les appareils connectés et bloqués seront listés ici lorsqu\'ils seront disponibles.</string>
+
+    <!-- Status bar Icon Manager -->
+    <string name="icon_manager_title">Gestionnaire d\'icônes</string>
+    <string name="icon_manager_summary">Contrôler la visibilité des icônes de la barre d\'état</string>
+
+    <!-- Notch: Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">Applications plein écran</string>
+    <string name="display_cutout_force_fullscreen_summary">Forcer les applications à ignorer l\'espace de l\'encoche</string>
+    <string name="app_list_search">Rechercher</string>
+    <string name="app_list_search_apps">Rechercher des applications</string>
+    <string name="app_list_loading">Chargement des applications\u2026</string>
+
+    <!-- Screenshot shutter -->
+    <string name="screenshot_shutter_sound_title">Son de capture d\'écran</string>
+
+     <!-- Global Actions -->
+    <string name="global_actions_advanced_reboot_title">Activer le redémarrage avancé</string>
+    <string name="global_actions_advanced_reboot_summary">Afficher les options de récupération et de bootloader dans le menu Marche/Arrêt</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Balayer pour capturer l\'écran</string>
+    <string name="three_finger_gesture_summary">Balayez vers le bas avec trois doigts pour prendre une capture d\'écran</string>
+
+    <!-- Status bar - Network Traffic -->
+    <string name="network_traffic_settings_title">Moniteur de trafic réseau</string>
+    <string name="network_traffic_settings_summary">Afficher les niveaux de trafic réseau actuels dans la barre d\'état</string>
+    <string name="network_traffic_mode_title">Mode d\'affichage</string>
+    <string name="network_traffic_mode_disable">Désactivé</string>
+    <string name="network_traffic_mode_up">Envoi uniquement</string>
+    <string name="network_traffic_mode_down">Téléchargement uniquement</string>
+    <string name="network_traffic_mode_all">Envoi et téléchargement</string>
+    <string name="network_traffic_autohide">Masquer automatiquement</string>
+    <string name="network_traffic_autohide_summary">Masquer le moniteur de trafic lorsqu\'il n\'y a aucune activité</string>
+    <string name="network_traffic_units_title">Unités de mesure du trafic</string>
+    <string name="network_traffic_units_kilobits">Kilobits par seconde (kb/s)</string>
+    <string name="network_traffic_units_megabits">Mégabits par seconde (Mb/s)</string>
+    <string name="network_traffic_units_kilobytes">Kilooctets par seconde (kB/s)</string>
+    <string name="network_traffic_units_megabytes">Mégaoctets par seconde (MB/s)</string>
+    <string name="network_traffic_units_auto">Automatique (kB/s ou MB/s)</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">mettre en pause l\'animation</string>
+
+    <!-- Hide developer status -->
+    <string name="search">Rechercher</string>
+    <string name="search_apps">Rechercher des applications</string>
+    <string name="hide_developer_status_title">Masquer le statut développeur</string>
+    <string name="hide_developer_status_summary">Masquer le statut développeur aux applications</string>
+
+    <!-- Pocket mode -->
+    <string name="proximity_wake_title">Éviter le réveil accidentel</string>
+    <string name="proximity_wake_summary">Vérifier le capteur de proximité avant de réveiller l\'écran</string>
+
+    <!-- Lockscreen battery info indicator -->
+    <string name="lockscreen_battery_info_title">Infos de charge sur l\'écran de verrouillage</string>
+    <string name="lockscreen_battery_info_summary">Afficher le courant, la tension, la puissance et la température pendant la charge</string>
+
+    <!-- Navbar options -->
+    <string name="navbar_category">Barre de navigation</string>
+    <string name="show_navbar_hint_title">Indicateur de navigation</string>
+    <string name="show_navbar_hint_summary">Afficher la barre d\'indication de navigation en bas de l\'écran</string>
+
+    <!-- Screen rotation suggestion button -->
+    <string name="show_rotation_suggestions_title">Activer le bouton de suggestion de rotation d\'écran</string>
+    <string name="show_rotation_suggestions_summary">Afficher un bouton flottant pour faire pivoter l\'écran lorsque l\'appareil est incliné et que la rotation automatique est désactivée</string>
+
+    <!-- System update preference -->
+    <string name="system_update_last_checked_time">Dernière vérification : <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="system_update_last_checked_date_time">Dernière vérification : <xliff:g id="date">%1$s</xliff:g> (<xliff:g id="time">%2$s</xliff:g>)</string>
+    <string name="system_update_available_with_version">Mise à jour disponible : <xliff:g id="version">%1$s</xliff:g></string>
+
+    <!-- App lock -->
+    <string name="app_lock_title">Verrouillage d\'applications</string>
+    <plurals name="app_lock_summary">
+        <item quantity="one"><xliff:g example="1" id="Number of applications">%1$d</xliff:g> application est protégée</item>
+        <item quantity="other"><xliff:g example="10" id="Number of applications">%1$d</xliff:g> applications sont protégées</item>
+    </plurals>
+    <string name="app_lock_authentication_dialog_title">Déverrouiller</string>
+    <string name="enable_debugging">Activer le débogage</string>
+    <string name="disable_debugging">Désactiver le débogage</string>
+    <string name="app_lock_packages_title">Applications protégées</string>
+    <string name="app_lock_packages_summary">Sélectionnez les applications à protéger par biométrie ou identifiants de l\'appareil</string>
+    <string name="app_lock_timeout_title">Délai de verrouillage automatique</string>
+    <string name="app_lock_timeout_summary">Durée après laquelle une application déverrouillée en arrière-plan doit être verrouillée</string>
+    <string name="app_lock_notifications_title">Masquer les notifications</string>
+    <string name="app_lock_notifications_summary">Le contenu des notifications sera masqué et réduit pour les applications sélectionnées lorsqu\'elles sont verrouillées. Les notifications flottantes seront automatiquement désactivées.</string>
+    <string name="app_lock_notifications_disabled_summary">Protégez d\'abord une application</string>
+    <string name="app_lock_biometrics_allowed_title">Activer la biométrie pour le déverrouillage</string>
+    <string name="app_lock_footer_text">Les bulles seront automatiquement fermées après le délai d\'expiration</string>
+    <string name="enable_protection">Activer la protection</string>
+    <string name="hide_from_launcher_title">Masquer du lanceur</string>
+    <string name="hide_from_launcher_summary">Empêcher cette application d\'apparaître dans un lanceur. Nécessite un redémarrage du lanceur pour prendre effet.</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">Usurpation (Spoofing)</string>
+    <string name="spoofing_summary">Play Integrity, identité de l\'appareil et remplacements par application</string>
+    <string name="spoofing_integrity_category">Intégrité</string>
+    <string name="spoofing_identity_category">Identité de l\'appareil</string>
+    <string name="spoofing_app_specific_category">Remplacements spécifiques aux applications</string>
+    <string name="tricky_store_title">Attestation</string>
+    <string name="tricky_store_summary">Keybox et applications cibles pour l\'attestation</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Empreinte et champs de build fournis à DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Propriétés Pixel</string>
+    <string name="spoofing_pixel_props_summary">Faire passer les applications sélectionnées pour un Pixel</string>
+    <string name="spoofing_photos_title">Google Photos</string>
+    <string name="spoofing_photos_summary">Faire passer Google Photos pour un Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">Réinitialiser par défaut</string>
+    <string name="spoofing_reset_defaults_dialog_title">Réinitialiser les paramètres d\'usurpation ?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Cela efface la configuration Play Integrity et le remplacement du correctif de sécurité, et restaure la liste cible par défaut. Le keybox et les interrupteurs d\'activation sont conservés.</string>
+    <string name="spoofing_reset_defaults_confirm">Réinitialiser</string>
+    <string name="spoofing_reset_defaults_done">Paramètres d\'usurpation réinitialisés</string>
+    <string name="pif_no_config">Aucune configuration</string>
+    <string name="pif_active_model">Actif : <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Récupérer l\'empreinte Pixel</string>
+    <string name="pif_import">Importer la configuration</string>
+    <string name="pif_delete">Supprimer la configuration</string>
+    <string name="pif_delete_title">Supprimer la configuration ?</string>
+    <string name="pif_delete_message">L\'empreinte enregistrée est supprimée.</string>
+    <string name="pif_imported">Configuration importée</string>
+    <string name="pif_fetched_model">Empreinte récupérée pour <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">Effacer les données du Play Store ?</string>
+    <string name="pif_wipe_playstore_message">L\'application de cette empreinte fonctionne mieux avec une nouvelle session Play Store. Effacer les données de l\'application Play Store maintenant ? Cela vous déconnecte et efface son cache local et sa file de téléchargement.</string>
+    <string name="pif_wipe_confirm">Effacer les données</string>
+    <string name="pif_failed">Échec : <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Format d\'empreinte invalide</string>
+    <string name="pif_no_devices">Aucun appareil trouvé</string>
+    <string name="pif_select_device">Sélectionner un appareil</string>
+    <string name="pif_recommended">Recommandé</string>
+    <string name="pif_advanced">Usurpation avancée</string>
+    <string name="pif_spoof_build_title">Usurper les champs de build</string>
+    <string name="pif_spoof_build_summary">Présenter les champs Build de l\'empreinte à DroidGuard</string>
+    <string name="pif_spoof_props_title">Usurper les propriétés système</string>
+    <string name="pif_spoof_props_summary">Présenter l\'identifiant de build, le correctif et l\'identité produit de l\'empreinte à DroidGuard</string>
+    <string name="pif_spoof_provider_title">Usurper le fournisseur keystore</string>
+    <string name="pif_spoof_provider_summary">Faire échouer les demandes de chaîne de certificats DroidGuard. Laisser désactivé lorsqu\'un keybox est utilisé</string>
+    <string name="pif_spoof_signature_title">Usurper la signature ROM</string>
+    <string name="pif_spoof_signature_summary">Signature expérimentale présentée à DroidGuard</string>
+    <string name="pif_vending_finger_title">Empreinte Play Store</string>
+    <string name="pif_vending_finger_summary">Présenter également l\'empreinte au Play Store. Laisser désactivé sauf si nécessaire</string>
+    <string name="pif_vending_finger_custom">Empreinte Play Store personnalisée : <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Usurper le SDK du Play Store</string>
+    <string name="pif_vending_sdk_summary">Présenter le SDK 32 au Play Store. Jamais supérieur au SDK réel. Laisser désactivé sauf pour les tests</string>
+    <string name="pif_fields">Champs d\'empreinte</string>
+    <string name="pif_edit_value">Modifier <xliff:g id="field" example="MODEL">%1$s</xliff:g></string>
+    <string name="pif_value_empty">La valeur ne peut pas être vide</string>
+    <string name="pif_value_integer">Doit être un entier</string>
+    <string name="ts_no_keybox">Aucun keybox installé</string>
+    <string name="ts_keybox_installed">Keybox installé</string>
+    <string name="ts_keybox_user">Keybox importé par vous</string>
+    <string name="ts_import_keybox">Importer un keybox</string>
+    <string name="ts_delete_keybox">Supprimer le keybox</string>
+    <string name="ts_delete_keybox_title">Supprimer le keybox ?</string>
+    <string name="ts_delete_keybox_message">Le keybox installé est supprimé.</string>
+    <string name="ts_keybox_imported">Keybox importé</string>
+    <string name="ts_wipe_playstore_message">Le Play Store met en cache les verdicts d\'intégrité. Effacer ses données maintenant pour que le nouveau keybox prenne effet ? Cela vous déconnecte et efface son cache local et sa file de téléchargement.</string>
+    <string name="ts_keybox_deleted">Keybox supprimé</string>
+    <string name="ts_targets">Applications cibles</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> applications</string>
+    <string name="ts_import_targets">Importer la liste cible</string>
+    <string name="ts_targets_imported">Liste cible importée</string>
+    <string name="ts_patch">Remplacement du correctif de sécurité</string>
+    <string name="ts_patch_summary_unset">Non défini. L\'attestation utilise le correctif de l\'appareil</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (plus d\'un an)</string>
+    <string name="ts_patch_custom">Correctif par paquet</string>
+    <string name="ts_patch_invalid">Utilisez AAAA-MM-JJ, un modèle AAAA-MM-05 ou des blocs par paquet</string>
+    <string name="ts_failed">Échec : <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Mode cible</string>
+    <string name="ts_mode_off">Non ciblé</string>
+    <string name="ts_mode_auto">Automatique</string>
+    <string name="ts_mode_leaf">Leaf hack</string>
+    <string name="ts_mode_cert">Génération de certificat</string>
+    <string name="ts_mode_skip">Ignorer</string>
+    <string name="pp_enable">Usurper les propriétés Pixel</string>
+    <string name="pp_model">Usurper en tant que</string>
+    <string name="pp_targets">Applications cibles</string>
+    <string name="spoof_show_system">Afficher les applications système</string>
+    <string name="spoof_filter">Filtrer</string>
+    <string name="spoof_no_apps">Aucune application correspondante</string>
+
+    <!-- Performance activity animations -->
+    <string name="activity_anim_perf_override_title">Animations d\'activité légères</string>
+    <string name="activity_anim_perf_override_summary">Utiliser des animations légères à ressort et alpha pour les transitions d\'activité</string>
+
+    <!-- Running services - Background processes tab -->
+    <string name="background_processes_settings_title">Processus en arrière-plan</string>
+
+    <!-- Override Mock Location restriction -->
+    <string name="override_mock_location_title">Outrepasser la restriction MockLocation</string>
+    <string name="override_mock_location_summary">Lorsqu\'activé, les applications ne peuvent pas détecter les positions fictives</string>
+
+    <!-- Duress password -->
+    <string name="duress_pwd_pref_title">Mot de passe de contrainte</string>
+    <string name="duress_pwd_description">"Le mot de passe de contrainte peut être saisi à la place du mot de passe utilisateur partout où il est demandé, comme sur l\'écran de verrouillage de tout utilisateur et toute invite de mot de passe d\'utilisateur ou de profil professionnel.
+
+La saisie du mot de passe de contrainte rendra immédiatement le contenu du stockage définitivement inaccessible, supprimera toutes les eSIM puis éteindra l\'appareil. Le système d\'exploitation restera installé.
+
+Le code PIN de contrainte fonctionne de la même manière que le mot de passe de contrainte."</string>
+    <string name="duress_pwd_enter_pin">Saisir le PIN de contrainte</string>
+    <string name="duress_pwd_confirm_pin">Confirmer le PIN de contrainte</string>
+    <string name="duress_pwd_enter_password">Saisir le mot de passe de contrainte</string>
+    <string name="duress_pwd_confirm_password">Confirmer le mot de passe de contrainte</string>
+    <string name="duress_pwd_action_add">Ajouter un PIN et un mot de passe de contrainte</string>
+    <string name="duress_pwd_add_button">Ajouter</string>
+    <string name="duress_pwd_toast_added">PIN et mot de passe de contrainte ajoutés</string>
+    <string name="duress_pwd_toast_updated">PIN et mot de passe de contrainte mis à jour</string>
+    <string name="duress_pwd_update_button">Mettre à jour</string>
+    <string name="duress_pwd_cancel_button">Annuler</string>
+    <string name="duress_pwd_proceed_button">Continuer</string>
+    <string name="duress_pwd_delete_button">Supprimer</string>
+    <string name="duress_pwd_action_update">Mettre à jour le PIN et le mot de passe de contrainte</string>
+    <string name="duress_pwd_action_delete">Supprimer le PIN et le mot de passe de contrainte</string>
+    <string name="duress_pwd_action_delete_confirmation">Supprimer le PIN et le mot de passe de contrainte ?</string>
+    <string name="duress_pwd_save_warning_title">AVERTISSEMENT</string>
+    <string name="duress_pwd_save_warning_text">"La saisie du PIN/mot de passe de contrainte à la place du PIN/mot de passe utilisateur <b>rendra immédiatement le contenu du stockage définitivement inaccessible</b> et supprimera toutes les eSIM."</string>
+    <string name="duress_pwd_save_error">Le PIN et le mot de passe de contrainte n\'ont pas été enregistrés.\n\nDétails :\n%1$s</string>
+    <string name="duress_pwd_delete_error">Le PIN et le mot de passe de contrainte n\'ont pas été supprimés.\n\nDétails :\n%1$s</string>
+    <string name="duress_pwd_error_dialog_dismiss">Fermer</string>
+    <string name="duress_pwd_action_add_pin">Ajouter un PIN de contrainte</string>
+    <string name="duress_pwd_action_add_password">Ajouter un mot de passe de contrainte</string>
+    <string name="duress_pwd_action_update_pin">Mettre à jour le PIN de contrainte</string>
+    <string name="duress_pwd_action_update_password">Mettre à jour le mot de passe de contrainte</string>
+    <string name="duress_pwd_action_delete_pin">Supprimer le PIN de contrainte</string>
+    <string name="duress_pwd_action_delete_password">Supprimer le mot de passe de contrainte</string>
+    <string name="duress_pwd_same_as_owner_pin_error">Le PIN de contrainte ne peut pas être identique à votre PIN de verrouillage d\'écran</string>
+    <string name="duress_pwd_same_as_owner_password_error">Le mot de passe de contrainte ne peut pas être identique à votre mot de passe de verrouillage d\'écran</string>
+    <string name="duress_pwd_requires_pin_or_password">Définissez un code PIN ou un mot de passe de verrouillage d\'écran pour utiliser un identifiant de contrainte</string>
+    <string name="duress_pwd_toast_added_pin">PIN de contrainte ajouté</string>
+    <string name="duress_pwd_toast_added_password">Mot de passe de contrainte ajouté</string>
+    <string name="duress_pwd_toast_updated_pin">PIN de contrainte mis à jour</string>
+    <string name="duress_pwd_toast_updated_password">Mot de passe de contrainte mis à jour</string>
+    <string name="duress_pwd_toast_deleted_pin">PIN de contrainte supprimé</string>
+    <string name="duress_pwd_toast_deleted_password">Mot de passe de contrainte supprimé</string>
+    <string name="duress_pwd_pin_mismatch_error">Les PIN de contrainte ne correspondent pas</string>
+    <string name="duress_pwd_password_mismatch_error">Les mots de passe de contrainte ne correspondent pas</string>
+
+</resources>

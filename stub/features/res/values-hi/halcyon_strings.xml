@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2017-2021 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Advanced keyboard settings -->
+    <string name="keyboard_extras_title">अतिरिक्त</string>
+    <string name="advanced_keyboard_settings_title">उन्नत सेटिंग्स</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">रूट के रूप में डीबगिंग</string>
+    <string name="adb_enable_summary_root">रूट के रूप में Android डीबगिंग चलाने की अनुमति दें</string>
+
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
+    <string name="show_dev_countdown_cm">{count, plural,
+      =1      {आप डेवलपमेंट सेटिंग्स सक्षम करने से # कदम दूर हैं।}
+      other   {आप डेवलपमेंट सेटिंग्स सक्षम करने से # कदम दूर हैं।}
+    }</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
+    <string name="show_dev_on_cm">आपने डेवलपमेंट सेटिंग्स सक्षम कर दी हैं!</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
+    <string name="show_dev_already_cm">कोई आवश्यकता नहीं है, आपने पहले ही डेवलपमेंट सेटिंग्स सक्षम कर दी हैं।</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">सोने के लिए टैप करें</string>
+    <string name="status_bar_double_tap_to_sleep_summary">डिस्प्ले बंद करने के लिए स्टेटस बार या लॉकस्क्रीन पर दो बार टैप करें</string>
+
+    <!-- Hotspot extras -->
+    <string name="tethering_allow_vpn_upstreams_title">कनेक्टेड डिवाइस के लिए VPN उपयोग करें</string>
+    <string name="tethering_allow_vpn_upstreams_summary">जब यह डिवाइस VPN का उपयोग कर रहा हो, तो हॉटस्पॉट से जुड़े सभी डिवाइस उसी VPN का उपयोग करेंगे</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">लेआउट फेरबदल करें</string>
+    <string name="unlock_scramble_pin_layout_summary">डिवाइस अनलॉक करते समय PIN लेआउट को फेरबदल करें</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">शुद्ध काला</string>
+    <string name="berry_black_theme_summary">डार्क थीम के लिए शुद्ध काला बैकग्राउंड</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">सहायक GPS का उपयोग करें</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">इंटरनेट से सैटेलाइट सहायता डेटा डाउनलोड करें जो GPS स्टार्टअप प्रदर्शन को काफी बेहतर बना सकता है। आपातकालीन कॉल के लिए, सहायक GPS हमेशा अनुमत है।</string>
+
+    <!-- Battery Info: Technology -->
+    <string name="battery_technology">तकनीक</string>
+
+    <!-- Battery Info: Health -->
+    <string name="battery_health">स्वास्थ्य</string>
+    <string name="battery_health_good">अच्छा</string>
+    <string name="battery_health_overheat">अधिक गर्म</string>
+    <string name="battery_health_dead">खराब</string>
+    <string name="battery_health_over_voltage">ओवर वोल्टेज</string>
+    <string name="battery_health_unspecified_failure">अनिर्दिष्ट विफलता</string>
+    <string name="battery_health_cold">ठंडा</string>
+    <string name="battery_health_unknown">अज्ञात</string>
+
+    <!-- Battery Info: Temperature -->
+    <string name="battery_temperature">तापमान</string>
+
+    <!-- Battery Info: Voltage -->
+    <string name="battery_voltage">वोल्टेज</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">डिज़ाइन क्षमता</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Maximum Capacity -->
+    <string name="battery_maximum_capacity">अधिकतम क्षमता</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">चेतावनी: यह विकल्प ठीक से काम नहीं कर सकता है या डेटा हानि का कारण बन सकता है और इसलिए इसकी अनुशंसा नहीं की जाती है!</string>
+
+    <!-- Copy to clipboard -->
+    <string name="copied_to_clipboard">क्लिपबोर्ड पर कॉपी किया गया</string>
+    <string name="longpress_to_clipboard">कॉपी करने के लिए देर तक दबाएं</string>
+
+    <!-- Radio Info -->
+    <string name="radio_info_title">रेडियो जानकारी</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">हेड्स-अप</string>
+    <string name="heads_up_notifications_enabled_summary">प्राथमिकता वाली सूचनाओं को एक छोटी फ्लोटिंग विंडो में प्रदर्शित करें</string>
+
+    <!-- LiveDisplay -->
+    <string name="live_display_summary">पठनीयता बेहतर करने और आंखों के तनाव को कम करने के लिए दिन के समय और परिवेश की स्थितियों के आधार पर अपनी स्क्रीन को अनुकूलित करें</string>
+    <string name="live_display_mode">डिस्प्ले मोड</string>
+    <string name="live_display_color_temperature_title">रंग तापमान</string>
+    <string name="live_display_color_temperature_summary">दिन: <xliff:g id="day_temperature">%1$d</xliff:g>K  रात: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
+    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
+    <string name="live_display_day">दिन</string>
+    <string name="live_display_night">रात</string>
+    <string name="live_display_outdoor_mode_title">स्वचालित आउटडोर मोड</string>
+    <string name="live_display_outdoor_mode_summary">तेज धूप में स्वचालित रूप से चमक और संतृप्ति बढ़ाएं</string>
+    <string name="live_display_anti_flicker_title">एंटी फ्लिकर</string>
+    <string name="live_display_anti_flicker_summary">कम रोशनी की स्थिति में अत्यधिक झिलमिलाहट को रोकें और आंखों के तनाव को कम करें। यह रंग सटीकता को कम कर सकता है और कुछ आइटम के प्रदर्शन को प्रभावित कर सकता है।</string>
+    <string name="live_display_low_power_title">बिजली की खपत कम करें</string>
+    <string name="live_display_low_power_summary">बिना किसी गिरावट के न्यूनतम बिजली खपत के लिए डिस्प्ले समायोजित करें</string>
+    <string name="live_display_enhance_color_title">रंग बेहतर करें</string>
+    <string name="live_display_enhance_color_summary">त्वचा के रंग, दृश्यों और अन्य छवियों की रंग जीवंतता में सुधार करें</string>
+    <string name="live_display_color_profile_title">रंग प्रोफ़ाइल</string>
+    <string name="live_display_color_profile_standard_title">मानक</string>
+    <string name="live_display_color_profile_standard_summary">सटीक रंग और चमकदार सफेद</string>
+    <string name="live_display_color_profile_natural_title">प्राकृतिक</string>
+    <string name="live_display_color_profile_natural_summary">यथार्थवादी रंग और त्वचा के टोन</string>
+    <string name="live_display_color_profile_dynamic_title">डायनामिक</string>
+    <string name="live_display_color_profile_dynamic_summary">बेहतर रंग और चमकदार सफेद</string>
+    <string name="live_display_color_profile_cinema_title">सिनेमा</string>
+    <string name="live_display_color_profile_cinema_summary">वीडियो के लिए उत्तम रंग प्रजनन</string>
+    <string name="live_display_color_profile_astronomy_title">खगोल विज्ञान</string>
+    <string name="live_display_color_profile_astronomy_summary">रात्रि दृष्टि को सुरक्षित रखने के लिए गहरा लाल</string>
+    <string name="live_display_color_profile_photography_title">फोटोग्राफी</string>
+    <string name="live_display_color_profile_photography_summary">तस्वीरों के लिए उत्तम रंग प्रजनन</string>
+    <string name="live_display_color_profile_basic_title">बुनियादी</string>
+    <string name="live_display_color_profile_basic_summary">डिस्प्ले को बिना कैलिब्रेशन के उपयोग करें</string>
+    <string name="live_display_color_profile_adaptive_title">अनुकूली</string>
+    <string name="live_display_color_profile_adaptive_summary">रंग परिवेश की स्थितियों के अनुकूल होते हैं</string>
+    <string name="live_display_color_profile_reading_title">पठन</string>
+    <string name="live_display_color_profile_reading_summary">कम आंखों के तनाव के लिए गर्म रंग</string>
+    <string name="live_display_color_profile_srgb_title">sRGB</string>
+    <string name="live_display_color_profile_srgb_summary">sRGB रंग स्थान के अनुरूप सटीक रंग</string>
+    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
+    <string name="live_display_color_profile_dci_p3_summary">DCI-P3 रंग स्थान के अनुरूप सटीक रंग</string>
+    <string name="live_display_color_profile_none_title">डिफ़ॉल्ट</string>
+    <string name="live_display_color_profile_none_summary">डिफ़ॉल्ट रंग प्रोफ़ाइल</string>
+    <string name="live_display_color_profile_hal_native_title">नेटिव</string>
+    <string name="live_display_color_profile_hal_native_summary">डिस्प्ले पैनल के मूल रंग</string>
+    <string name="live_display_color_profile_p3_ce_title">DCI-P3 एन्हांस्ड</string>
+    <string name="live_display_color_profile_p3_ce_summary">DCI-P3 रंग स्थान में बेहतर रंग</string>
+    <string name="live_display_color_profile_srgb_d65_title">sRGB D65</string>
+    <string name="live_display_color_profile_srgb_d65_summary">D65 सफेद बिंदु के साथ sRGB रंग स्थान के अनुरूप सटीक रंग</string>
+    <string name="live_display_color_profile_srgb_native_title">sRGB नेटिव</string>
+    <string name="live_display_color_profile_srgb_native_summary">मूल सफेद बिंदु के साथ sRGB गैमट</string>
+    <string name="live_display_color_profile_hdr1_title">HDR</string>
+    <string name="live_display_color_profile_hdr1_summary">उच्च गतिशील रेंज रंग प्रोफ़ाइल</string>
+    <string name="live_display_color_profile_38_default_oled_title">OLED डिफ़ॉल्ट</string>
+    <string name="live_display_color_profile_38_default_oled_summary">OLED डिस्प्ले के लिए अनुकूलित रंग</string>
+    <string name="live_display_color_profile_02_cool_title">ठंडा</string>
+    <string name="live_display_color_profile_02_cool_summary">ठंडा सफेद बिंदु</string>
+    <string name="live_display_color_profile_01_warm_title">गर्म</string>
+    <string name="live_display_color_profile_01_warm_summary">गर्म सफेद बिंदु</string>
+    <string name="live_display_reading_mode_title">पठन मोड</string>
+    <string name="live_display_reading_mode_summary">लंबे समय तक पढ़ने के लिए ग्रेस्केल मोड</string>
+    <string name="color_calibration_title">रंग कैलिब्रेशन</string>
+    <string name="color_calibration_summary">ऑन-स्क्रीन रंगों को कैलिब्रेट करें</string>
+    <string name="color_red_title">लाल</string>
+    <string name="color_green_title">हरा</string>
+    <string name="color_blue_title">नीला</string>
+
+    <!-- LiveDisplay : Picture Adjustment -->
+    <string name="picture_adjustment_title">चित्र समायोजन</string>
+    <string name="picture_adjustment_summary">रंगत, संतृप्ति, तीव्रता और कंट्रास्ट समायोजित करें</string>
+    <string name="adj_hue_title">रंगत</string>
+    <string name="adj_saturation_title">संतृप्ति</string>
+    <string name="adj_intensity_title">तीव्रता</string>
+    <string name="adj_contrast_title">कंट्रास्ट</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">उच्च स्पर्श संवेदनशीलता</string>
+    <string name="high_touch_sensitivity_summary">टचस्क्रीन संवेदनशीलता बढ़ाएं ताकि दस्ताने पहनकर भी इसका उपयोग किया जा सके</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">टचस्क्रीन होवरिंग</string>
+    <string name="touchscreen_hovering_summary">आपको वेब ब्राउज़र, रिमोट डेस्कटॉप आदि में माउस की तरह स्क्रीन पर होवर करने की अनुमति देता है</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">उच्च स्पर्श पोलिंग दर</string>
+    <string name="high_touch_polling_rate_summary">टचस्क्रीन पोलिंग दर बढ़ाएं</string>
+
+    <!-- Charging control settings -->
+    <string name="charging_control_title">चार्जिंग नियंत्रण</string>
+    <string name="charging_control_summary">बैटरी के लिए चार्जिंग शेड्यूल और सीमाएं अनुकूलित करें</string>
+    <string name="charging_control_enable_title">चार्जिंग नियंत्रण सक्षम करें</string>
+    <string name="charging_control_mode_title">चार्जिंग मोड</string>
+    <string name="charging_control_mode_auto_title">स्वचालित शेड्यूल</string>
+    <string name="charging_control_mode_auto_summary">सेट किए गए अलार्म के आधार पर स्वचालित रूप से तय करें कि चार्जिंग कब शुरू करनी है</string>
+    <string name="charging_control_mode_custom_title">कस्टम शेड्यूल</string>
+    <string name="charging_control_mode_custom_summary">पूर्ण चार्ज के लिए लक्ष्य समय सेट करें</string>
+    <string name="charging_control_mode_limit_title">चार्जिंग सीमित करें</string>
+    <string name="charging_control_mode_limit_summary">चार्जिंग को एक निश्चित प्रतिशत तक सीमित करें</string>
+    <string name="charging_control_start_time_title">प्रारंभ समय</string>
+    <string name="charging_control_start_time_summary">%s के बाद चार्जिंग शुरू करने पर चार्जिंग नियंत्रण सक्रिय होता है</string>
+    <string name="charging_control_target_time_title">पूर्ण चार्ज का लक्ष्य समय</string>
+    <string name="charging_control_target_time_summary">बैटरी %s तक पूरी तरह चार्ज हो जाएगी</string>
+    <string name="charging_control_limit_title">सीमा</string>
+    <string name="charging_control_limit_summary">वर्तमान सीमा: %d%%</string>
+    <string name="reset">रीसेट करें</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">अपने टैबलेट के सामने की ओर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">अपने डिवाइस के सामने की ओर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">अपने फ़ोन के सामने की ओर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">अपने टैबलेट के पीछे की ओर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">अपने डिवाइस के पीछे की ओर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">अपने फ़ोन के पीछे की ओर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">अपने टैबलेट के किनारे पर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">अपने डिवाइस के किनारे पर फिंगरप्रिंट सेंसर खोजें।</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">अपने फ़ोन के किनारे पर फिंगरप्रिंट सेंसर खोजें।</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">अपने टैबलेट के सामने की ओर स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">अपने डिवाइस के सामने की ओर स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">अपने फ़ोन के सामने की ओर स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">अपने टैबलेट के पीछे की ओर स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">अपने डिवाइस के पीछे की ओर स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">अपने फ़ोन के पीछे की ओर स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">अपने टैबलेट के किनारे स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">अपने डिवाइस के किनारे स्थित सेंसर को स्पर्श करें।</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">अपने फ़ोन के किनारे स्थित सेंसर को स्पर्श करें।</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_settings_picker_pattern_size_message">पैटर्न का आकार चुनें</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">पैटर्न त्रुटि दिखाएं</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">पैटर्न बिंदु दिखाएं</string>
+
+    <!-- Display : Rotation -->
+    <string name="display_rotation_title">रोटेशन सेटिंग्स</string>
+    <string name="display_rotation_enabled">ऑटो-रोटेशन सक्षम है</string>
+    <string name="display_rotation_disabled">ऑटो-रोटेशन अक्षम है</string>
+    <string name="display_rotation_unit">डिग्री</string>
+    <string name="display_rotation_category_title">रोटेशन मोड</string>
+    <string name="display_rotation_0_title">0 डिग्री</string>
+    <string name="display_rotation_90_title">90 डिग्री</string>
+    <string name="display_rotation_180_title">180 डिग्री</string>
+    <string name="display_rotation_270_title">270 डिग्री</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">वन-शॉट ऑटो-ब्राइटनेस</string>
+    <string name="auto_brightness_one_shot_summary">चमक समायोजन केवल स्क्रीन चालू होने के समय ही होगा</string>
+
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">स्मार्ट 5G</string>
+    <string name="smart_5g_summary">बैटरी की खपत कम करने के लिए 5G और 4G के बीच स्वचालित रूप से स्विच करें</string>
+
+    <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">पावर मेनू</string>
+    <string name="lockscreen_enable_power_menu_summary">सुरक्षित लॉकस्क्रीन पर पावर मेनू तक पहुंच की अनुमति दें</string>
+
+    <!-- Torch Power button gestures -->
+    <string name="power_button_torch_title">त्वरित टॉर्च</string>
+    <string name="power_button_torch_summary">स्क्रीन बंद होने पर, पावर बटन को देर तक दबाने से टॉर्च चालू हो जाएगी</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">प्लेबैक नियंत्रण</string>
+    <string name="volume_button_music_control_summary">स्क्रीन बंद होने पर, वॉल्यूम कुंजियों को देर तक दबाने से संगीत ट्रैक बदल जाएंगे</string>
+
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">मोड्स के बीच स्विच करें</string>
+    <string name="prevent_ringing_option_cycle_summary">चालू (मोड्स के बीच स्विच करें)</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">प्लग करने पर जगाएं</string>
+    <string name="wake_when_plugged_or_unplugged_summary">पावर स्रोत कनेक्ट या डिस्कनेक्ट करते समय स्क्रीन चालू करें</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">विंडो सुरक्षित फ़्लैग अनदेखा करें</string>
+    <string name="ignore_window_secure_summary">सभी ऐप्स के लिए स्क्रीनशॉट और स्क्रीन रिकॉर्ड सीमाएं हटाएं। यह कुछ मामलों में सुविधाजनक हो सकता है लेकिन गोपनीयता रिसाव का कारण बन सकता है।</string>
+
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">कॉल के दौरान कंपन विकल्प</string>
+    <string name="incall_vibrate_connect_title">कनेक्ट होने पर कंपन करें</string>
+    <string name="incall_vibrate_call_wait_title">कॉल प्रतीक्षा पर कंपन करें</string>
+    <string name="incall_vibrate_disconnect_title">डिस्कनेक्ट होने पर कंपन करें</string>
+
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">एम्बिएंट दिखाएं</string>
+    <string name="doze_gesture_ambient_summary">स्क्रीन को पूरी तरह जगाने के बजाय एम्बिएंट डिस्प्ले दिखाएं</string>
+    <string name="gesture_wake_ambient">एम्बिएंट दिखाएं</string>
+    <string name="gesture_wake">पूरी तरह जगाएं</string>
+
+    <!-- Doze enablement -->
+    <string name="doze_enabled_title">एम्बिएंट डिस्प्ले</string>
+    <string name="doze_enabled_summary">डोज़ पैकेज कार्यक्षमता सक्षम करें</string>
+
+    <!-- Refresh rate -->
+    <string name="refresh_rate_title">रिफ्रेश दर</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (अनुकूली)</string>
+    <string name="refresh_rate_vrr_title">अनुकूली रिफ्रेश दर</string>
+    <string name="refresh_rate_vrr_summary">बिजली बचाने के लिए डिस्प्ले निष्क्रिय होने पर रिफ्रेश दर स्वचालित रूप से कम करें। कुछ डिस्प्ले पर झिलमिलाहट या रंग बदलाव हो सकता है</string>
+    <string name="refresh_rate_footer">उच्च रिफ्रेश दर डिस्प्ले को अधिक सहज बनाती है, लेकिन बिजली की खपत बढ़ाती है</string>
+    <string name="keywords_refresh_rate">रिफ्रेश, दर, सहज, पीक, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+
+    <!-- Battery saver refresh rate -->
+    <string name="battery_saver_refresh_rate_title">रिफ्रेश दर कम करें</string>
+    <string name="battery_saver_refresh_rate_summary">बैटरी सेवर चालू होने पर बिजली बचाने के लिए 60 Hz स्क्रीन रिफ्रेश दर का उपयोग करें</string>
+
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_entry_purpose">उपयोगकर्ताओं को अनुकूली बैटरी को सक्षम या अक्षम करने की अनुमति देता है, जो बैटरी जीवन बढ़ाने के लिए फ़ोन उपयोग पैटर्न के आधार पर ऐप बैटरी उपयोग को अनुकूलित करता है।</string>
+    <string name="adaptive_battery_management_enabled_purpose">ऐप उपयोग पैटर्न के आधार पर बैटरी उपयोग को अनुकूलित करने के लिए अनुकूली बैटरी सक्षम है या नहीं।</string>
+    <string name="adaptive_battery_switch_title">अनुकूली बैटरी का उपयोग करें</string>
+    <string name="basic_battery_saver_title">मानक बैटरी सेवर</string>
+    <string name="basic_battery_saver_summary">दृश्य प्रभावों और पृष्ठभूमि गतिविधि को सीमित करता है। यदि पहले से चालू नहीं है, तो डार्क थीम चालू करता है।</string>
+    <string name="basic_battery_saver_purpose">मानक बैटरी सेवर मोड सक्षम करता है जो दृश्य प्रभावों और पृष्ठभूमि गतिविधि को सीमित करता है</string>
+    <string name="battery_saver_reminder_category">रिमाइंडर</string>
+    <string name="battery_saver_reminder_switch_title">बैटरी सेवर रिमाइंडर</string>
+    <string name="battery_saver_reminder_switch_summary">बैटरी कम होने पर रिमाइंडर प्राप्त करें</string>
+    <string name="battery_saver_schedule_category">शेड्यूल</string>
+    <string name="battery_saver_schedule_switch_title">बैटरी स्तर के आधार पर चालू करें</string>
+    <string name="battery_saver_schedule_switch_summary">जब बैटरी आपके द्वारा सेट किए गए स्तर पर गिरती है तो बैटरी सेवर चालू हो जाता है</string>
+    <string name="battery_saver_schedule_purpose">उपयोगकर्ताओं को बैटरी सेवर शेड्यूल कॉन्फ़िगर करने की अनुमति देता है, जिसमें बैटरी प्रतिशत के आधार पर स्वचालित सक्रियण और चार्ज होने पर स्वचालित निष्क्रियण, साथ ही कम-बैटरी अधिसूचना रिमाइंडर प्रबंधित करना शामिल है।</string>
+    <string name="battery_schedule_title">शेड्यूल और रिमाइंडर</string>
+    <string name="battery_schedule_summary">प्रबंधित करें कि बैटरी सेवर कब चालू होता है</string>
+    <string name="extreme_battery_saver_title">अत्यधिक बैटरी सेवर</string>
+    <string name="extreme_battery_saver_summary">ऊपर सूचीबद्ध सभी परिवर्तन शामिल हैं। गैर-जरूरी ऐप्स और उनकी सूचनाओं को भी रोकता है।</string>
+    <string name="extreme_battery_saver_purpose">अत्यधिक बैटरी सेवर मोड सक्षम करता है जो गैर-जरूरी ऐप्स और सूचनाओं को रोकता है</string>
+    <string name="low_power_mode_reminder_enabled_purpose">बैटरी कम होने पर अधिसूचना रिमाइंडर प्राप्त करना है या नहीं</string>
+
+    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">हमेशा चालू फिंगरप्रिंट</string>
+    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">स्क्रीन बंद होने पर अनलॉक करने की अनुमति देता है।\nसक्षम करने से आकस्मिक वेक-अप हो सकता है।</string>
+
+    <!-- Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">छिपा हुआ नेटवर्क</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">आपके मोबाइल हॉटस्पॉट का नाम उपलब्ध WLAN नेटवर्क की सूची में दिखाई नहीं देगा।</string>
+    <string name="wifi_hotspot_client_manager_title">कनेक्टेड डिवाइस</string>
+    <string name="wifi_hotspot_client_manager_summary">हॉटस्पॉट से जुड़े डिवाइस की सूची देखें और प्रबंधित करें</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">हॉटस्पॉट से जुड़े डिवाइस की सूची देखें</string>
+    <string name="wifi_hotspot_client_limit_title">कनेक्टेड डिवाइस की सीमा</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">अवरुद्ध डिवाइस</string>
+    <string name="wifi_hotspot_connected_clients_list_title">कनेक्टेड डिवाइस</string>
+    <string name="wifi_hotspot_block_client_dialog_title">डिवाइस अवरुद्ध करें</string>
+    <string name="wifi_hotspot_block_client_dialog_text">यह क्रिया \"<xliff:g id="device_name">%1$s</xliff:g>\" को इस डिवाइस से डिस्कनेक्ट कर देगी और इसे ब्लॉकलिस्ट में जोड़ देगी</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">डिवाइस अनब्लॉक करें</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">डिवाइस \"<xliff:g id="device_name">%1$s</xliff:g>\" इस हॉटस्पॉट से कनेक्ट हो सकेगा</string>
+    <string name="wifi_hotspot_client_manager_footer_text">वर्तमान में कोई क्लाइंट उपलब्ध नहीं है। उपलब्ध होने पर कनेक्टेड और अवरुद्ध डिवाइस यहां सूचीबद्ध किए जाएंगे।</string>
+
+    <!-- Status bar Icon Manager -->
+    <string name="icon_manager_title">आइकन प्रबंधक</string>
+    <string name="icon_manager_summary">स्टेटस बार आइकन की दृश्यता नियंत्रित करें</string>
+
+    <!-- Notch: Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">फ़ुल स्क्रीन ऐप्स</string>
+    <string name="display_cutout_force_fullscreen_summary">ऐप्स को नॉच स्पेस को अनदेखा करने के लिए बाध्य करें</string>
+    <string name="app_list_search">खोजें</string>
+    <string name="app_list_search_apps">ऐप्स खोजें</string>
+    <string name="app_list_loading">ऐप्स लोड हो रहे हैं\u2026</string>
+
+    <!-- Screenshot shutter -->
+    <string name="screenshot_shutter_sound_title">स्क्रीनशॉट ध्वनि</string>
+
+     <!-- Global Actions -->
+    <string name="global_actions_advanced_reboot_title">उन्नत पुनरारंभ सक्षम करें</string>
+    <string name="global_actions_advanced_reboot_summary">पावर मेनू में रिकवरी और बूटलोडर के विकल्प दिखाएं</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">स्क्रीनशॉट के लिए स्वाइप करें</string>
+    <string name="three_finger_gesture_summary">स्क्रीनशॉट लेने के लिए तीन अंगुलियों से नीचे स्वाइप करें</string>
+
+    <!-- Status bar - Network Traffic -->
+    <string name="network_traffic_settings_title">नेटवर्क ट्रैफ़िक मॉनिटर</string>
+    <string name="network_traffic_settings_summary">स्टेटस बार में वर्तमान नेटवर्क ट्रैफ़िक स्तर दिखाएं</string>
+    <string name="network_traffic_mode_title">डिस्प्ले मोड</string>
+    <string name="network_traffic_mode_disable">अक्षम</string>
+    <string name="network_traffic_mode_up">केवल अपलोड</string>
+    <string name="network_traffic_mode_down">केवल डाउनलोड</string>
+    <string name="network_traffic_mode_all">अपलोड और डाउनलोड</string>
+    <string name="network_traffic_autohide">स्वतः छिपाएं</string>
+    <string name="network_traffic_autohide_summary">कोई गतिविधि न होने पर ट्रैफ़िक मॉनिटर छिपाएं</string>
+    <string name="network_traffic_units_title">ट्रैफ़िक माप इकाइयाँ</string>
+    <string name="network_traffic_units_kilobits">किलोबिट प्रति सेकंड (kb/s)</string>
+    <string name="network_traffic_units_megabits">मेगाबिट प्रति सेकंड (Mb/s)</string>
+    <string name="network_traffic_units_kilobytes">किलोबाइट प्रति सेकंड (kB/s)</string>
+    <string name="network_traffic_units_megabytes">मेगाबाइट प्रति सेकंड (MB/s)</string>
+    <string name="network_traffic_units_auto">स्वचालित (kB/s या MB/s)</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">एनीमेशन रोकें</string>
+
+    <!-- Hide developer status -->
+    <string name="search">खोजें</string>
+    <string name="search_apps">ऐप्स खोजें</string>
+    <string name="hide_developer_status_title">डेवलपर स्थिति छिपाएं</string>
+    <string name="hide_developer_status_summary">ऐप्स से डेवलपर स्थिति छिपाएं</string>
+
+    <!-- Pocket mode -->
+    <string name="proximity_wake_title">आकस्मिक वेक-अप रोकें</string>
+    <string name="proximity_wake_summary">स्क्रीन जगाने से पहले प्रॉक्सिमिटी सेंसर की जांच करें</string>
+
+    <!-- Lockscreen battery info indicator -->
+    <string name="lockscreen_battery_info_title">लॉक स्क्रीन पर चार्जिंग जानकारी</string>
+    <string name="lockscreen_battery_info_summary">चार्जिंग के दौरान करंट, वोल्टेज, वॉट और तापमान दिखाएं</string>
+
+    <!-- Navbar options -->
+    <string name="navbar_category">नेविगेशन बार</string>
+    <string name="show_navbar_hint_title">नेविगेशन संकेत</string>
+    <string name="show_navbar_hint_summary">स्क्रीन के नीचे नेविगेशन संकेत बार दिखाएं</string>
+
+    <!-- Screen rotation suggestion button -->
+    <string name="show_rotation_suggestions_title">स्क्रीन रोटेशन सुझाव बटन सक्षम करें</string>
+    <string name="show_rotation_suggestions_summary">जब डिवाइस झुका हो और ऑटो-रोटेशन अक्षम हो, तो स्क्रीन घुमाने के लिए एक फ्लोटिंग बटन दिखाएं</string>
+
+    <!-- System update preference -->
+    <string name="system_update_last_checked_time">अंतिम जांच: <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="system_update_last_checked_date_time">अंतिम जांच: <xliff:g id="date">%1$s</xliff:g> (<xliff:g id="time">%2$s</xliff:g>)</string>
+    <string name="system_update_available_with_version">अपडेट उपलब्ध: <xliff:g id="version">%1$s</xliff:g></string>
+
+    <!-- App lock -->
+    <string name="app_lock_title">ऐप लॉक</string>
+    <plurals name="app_lock_summary">
+        <item quantity="one"><xliff:g example="1" id="Number of applications">%1$d</xliff:g> एप्लिकेशन सुरक्षित है</item>
+        <item quantity="other"><xliff:g example="10" id="Number of applications">%1$d</xliff:g> एप्लिकेशन सुरक्षित हैं</item>
+    </plurals>
+    <string name="app_lock_authentication_dialog_title">अनलॉक करें</string>
+    <string name="enable_debugging">डीबगिंग सक्षम करें</string>
+    <string name="disable_debugging">डीबगिंग अक्षम करें</string>
+    <string name="app_lock_packages_title">सुरक्षित ऐप्स</string>
+    <string name="app_lock_packages_summary">बायोमेट्रिक्स या डिवाइस क्रेडेंशियल से सुरक्षित करने के लिए ऐप्स चुनें</string>
+    <string name="app_lock_timeout_title">ऑटो लॉक टाइमआउट</string>
+    <string name="app_lock_timeout_summary">वह अवधि जिसके बाद पृष्ठभूमि में अनलॉक किया गया ऐप लॉक हो जाना चाहिए</string>
+    <string name="app_lock_notifications_title">सूचनाएं छिपाएं</string>
+    <string name="app_lock_notifications_summary">चयनित ऐप्स के लॉक होने पर सूचना सामग्री छिपा दी जाएगी और संक्षिप्त कर दी जाएगी। हेड्स-अप सूचनाएं स्वचालित रूप से अक्षम हो जाएंगी।</string>
+    <string name="app_lock_notifications_disabled_summary">पहले किसी एप्लिकेशन को सुरक्षित करें</string>
+    <string name="app_lock_biometrics_allowed_title">अनलॉक करने के लिए बायोमेट्रिक्स सक्षम करें</string>
+    <string name="app_lock_footer_text">टाइमआउट के बाद बबल्स स्वचालित रूप से बंद हो जाएंगे</string>
+    <string name="enable_protection">सुरक्षा सक्षम करें</string>
+    <string name="hide_from_launcher_title">लॉन्चर से छिपाएं</string>
+    <string name="hide_from_launcher_summary">इस एप्लिकेशन को किसी भी लॉन्चर में दिखने से रोकें। परिवर्तन प्रभावी होने के लिए लॉन्चर को पुनरारंभ करना आवश्यक है।</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">स्पूफिंग</string>
+    <string name="spoofing_summary">Play Integrity, डिवाइस पहचान और ऐप ओवरराइड्स</string>
+    <string name="spoofing_integrity_category">इंटीग्रिटी</string>
+    <string name="spoofing_identity_category">डिवाइस पहचान</string>
+    <string name="spoofing_app_specific_category">ऐप-विशिष्ट ओवरराइड्स</string>
+    <string name="tricky_store_title">सत्यापन</string>
+    <string name="tricky_store_summary">सत्यापन के लिए Keybox और लक्ष्य ऐप्स</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">DroidGuard को भेजे जाने वाले फिंगरप्रिंट और बिल्ड फ़ील्ड</string>
+    <string name="spoofing_pixel_props_title">Pixel प्रॉप्स</string>
+    <string name="spoofing_pixel_props_summary">चयनित ऐप्स को Pixel के रूप में स्पूफ करें</string>
+    <string name="spoofing_photos_title">Google फ़ोटो</string>
+    <string name="spoofing_photos_summary">Google फ़ोटो को Pixel XL के रूप में स्पूफ करें</string>
+    <string name="spoofing_reset_defaults_title">डिफ़ॉल्ट पर रीसेट करें</string>
+    <string name="spoofing_reset_defaults_dialog_title">स्पूफिंग सेटिंग्स रीसेट करें?</string>
+    <string name="spoofing_reset_defaults_dialog_message">यह Play Integrity कॉन्फ़िग और सुरक्षा पैच ओवरराइड को साफ़ कर देगा, और डिफ़ॉल्ट लक्ष्य सूची को पुनर्स्थापित करेगा। Keybox और सक्षम स्विच सुरक्षित रहेंगे।</string>
+    <string name="spoofing_reset_defaults_confirm">रीसेट करें</string>
+    <string name="spoofing_reset_defaults_done">स्पूफिंग सेटिंग्स रीसेट हो गईं</string>
+    <string name="pif_no_config">कोई कॉन्फ़िगरेशन नहीं</string>
+    <string name="pif_active_model">सक्रिय: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Pixel फिंगरप्रिंट प्राप्त करें</string>
+    <string name="pif_import">कॉन्फ़िगरेशन आयात करें</string>
+    <string name="pif_delete">कॉन्फ़िगरेशन हटाएं</string>
+    <string name="pif_delete_title">कॉन्फ़िगरेशन हटाएं?</string>
+    <string name="pif_delete_message">सहेजा गया फिंगरप्रिंट हटा दिया गया है।</string>
+    <string name="pif_imported">कॉन्फ़िगरेशन आयात किया गया</string>
+    <string name="pif_fetched_model"><xliff:g id="model" example="Pixel 6a">%1$s</xliff:g> के लिए फिंगरप्रिंट प्राप्त हुआ</string>
+    <string name="pif_wipe_playstore_title">Play Store डेटा साफ़ करें?</string>
+    <string name="pif_wipe_playstore_message">यह फिंगरप्रिंट एक नए Play Store सत्र के साथ सबसे अच्छा काम करता है। क्या अभी Play Store ऐप डेटा साफ़ करें? यह आपको साइन आउट कर देगा और इसका स्थानीय कैश और डाउनलोड कतार साफ़ कर देगा।</string>
+    <string name="pif_wipe_confirm">डेटा साफ़ करें</string>
+    <string name="pif_failed">विफल: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">अमान्य फिंगरप्रिंट प्रारूप</string>
+    <string name="pif_no_devices">कोई डिवाइस नहीं मिला</string>
+    <string name="pif_select_device">डिवाइस चुनें</string>
+    <string name="pif_recommended">अनुशंसित</string>
+    <string name="pif_advanced">उन्नत स्पूफिंग</string>
+    <string name="pif_spoof_build_title">बिल्ड फ़ील्ड स्पूफ करें</string>
+    <string name="pif_spoof_build_summary">DroidGuard को फिंगरप्रिंट बिल्ड फ़ील्ड प्रस्तुत करें</string>
+    <string name="pif_spoof_props_title">सिस्टम गुण स्पूफ करें</string>
+    <string name="pif_spoof_props_summary">DroidGuard को फिंगरप्रिंट बिल्ड आईडी, पैच और उत्पाद पहचान प्रस्तुत करें</string>
+    <string name="pif_spoof_provider_title">कीस्टोर प्रदाता स्पूफ करें</string>
+    <string name="pif_spoof_provider_summary">DroidGuard प्रमाणपत्र-श्रृंखला अनुरोधों को विफल करें। Keybox उपयोग में होने पर बंद रखें</string>
+    <string name="pif_spoof_signature_title">ROM हस्ताक्षर स्पूफ करें</string>
+    <string name="pif_spoof_signature_summary">DroidGuard को प्रस्तुत प्रायोगिक हस्ताक्षर</string>
+    <string name="pif_vending_finger_title">Play Store फिंगरप्रिंट</string>
+    <string name="pif_vending_finger_summary">Play Store को भी फिंगरप्रिंट प्रस्तुत करें। जब तक आवश्यक न हो बंद रखें</string>
+    <string name="pif_vending_finger_custom">कस्टम Play Store फिंगरप्रिंट: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Play Store SDK स्पूफ करें</string>
+    <string name="pif_vending_sdk_summary">Play Store को SDK 32 प्रस्तुत करें। वास्तविक SDK से ऊपर कभी नहीं बढ़ाया जाता। परीक्षण के अलावा बंद रखें</string>
+    <string name="pif_fields">फिंगरप्रिंट फ़ील्ड</string>
+    <string name="pif_edit_value"><xliff:g id="field" example="MODEL">%1$s</xliff:g> संपादित करें</string>
+    <string name="pif_value_empty">मान खाली नहीं हो सकता</string>
+    <string name="pif_value_integer">एक पूर्णांक होना चाहिए</string>
+    <string name="ts_no_keybox">कोई Keybox स्थापित नहीं है</string>
+    <string name="ts_keybox_installed">Keybox स्थापित है</string>
+    <string name="ts_keybox_user">आपके द्वारा आयात किया गया Keybox</string>
+    <string name="ts_import_keybox">Keybox आयात करें</string>
+    <string name="ts_delete_keybox">Keybox हटाएं</string>
+    <string name="ts_delete_keybox_title">Keybox हटाएं?</string>
+    <string name="ts_delete_keybox_message">स्थापित Keybox हटा दिया गया है।</string>
+    <string name="ts_keybox_imported">Keybox आयात किया गया</string>
+    <string name="ts_wipe_playstore_message">Play Store इंटीग्रिटी निर्णयों को कैश करता है। क्या अभी इसका डेटा साफ़ करें ताकि नया Keybox प्रभावी हो? यह आपको साइन आउट कर देगा और इसका स्थानीय कैश और डाउनलोड कतार साफ़ कर देगा।</string>
+    <string name="ts_keybox_deleted">Keybox हटाया गया</string>
+    <string name="ts_targets">लक्ष्य ऐप्स</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> ऐप्स</string>
+    <string name="ts_import_targets">लक्ष्य सूची आयात करें</string>
+    <string name="ts_targets_imported">लक्ष्य सूची आयात की गई</string>
+    <string name="ts_patch">सुरक्षा पैच ओवरराइड</string>
+    <string name="ts_patch_summary_unset">सेट नहीं है। सत्यापन डिवाइस पैच का उपयोग करता है</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (एक वर्ष से पुराना)</string>
+    <string name="ts_patch_custom">प्रति-पैकेज पैच</string>
+    <string name="ts_patch_invalid">YYYY-MM-DD, YYYY-MM-05 टेम्पलेट या प्रति-पैकेज ब्लॉक का उपयोग करें</string>
+    <string name="ts_failed">विफल: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">लक्ष्य मोड</string>
+    <string name="ts_mode_off">लक्षित नहीं</string>
+    <string name="ts_mode_auto">ऑटो</string>
+    <string name="ts_mode_leaf">लीफ़ हैक</string>
+    <string name="ts_mode_cert">प्रमाणपत्र जनरेशन</string>
+    <string name="ts_mode_skip">छोड़ें</string>
+    <string name="pp_enable">Pixel प्रॉप्स स्पूफ करें</string>
+    <string name="pp_model">इस रूप में स्पूफ करें</string>
+    <string name="pp_targets">लक्ष्य ऐप्स</string>
+    <string name="spoof_show_system">सिस्टम ऐप्स दिखाएं</string>
+    <string name="spoof_filter">फ़िल्टर</string>
+    <string name="spoof_no_apps">कोई मिलान करने वाला ऐप नहीं</string>
+
+    <!-- Performance activity animations -->
+    <string name="activity_anim_perf_override_title">हल्के गतिविधि एनीमेशन</string>
+    <string name="activity_anim_perf_override_summary">गतिविधि ट्रांज़िशन के लिए हल्के स्प्रिंग और अल्फा एनीमेशन का उपयोग करें</string>
+
+    <!-- Running services - Background processes tab -->
+    <string name="background_processes_settings_title">पृष्ठभूमि प्रक्रियाएं</string>
+
+    <!-- Override Mock Location restriction -->
+    <string name="override_mock_location_title">MockLocation प्रतिबंध ओवरराइड करें</string>
+    <string name="override_mock_location_summary">सक्षम होने पर, ऐप्स नकली स्थानों का पता नहीं लगा सकते</string>
+
+    <!-- Duress password -->
+    <string name="duress_pwd_pref_title">आपातकालीन पासवर्ड</string>
+    <string name="duress_pwd_description">"आपातकालीन पासवर्ड को किसी भी ऐसे स्थान पर उपयोगकर्ता पासवर्ड के बजाय दर्ज किया जा सकता है जहाँ इसकी मांग की जाती है, जैसे किसी भी उपयोगकर्ता की लॉक स्क्रीन और किसी भी उपयोगकर्ता या कार्य प्रोफ़ाइल पासवर्ड प्रॉम्प्ट।
+
+आपातकालीन पासवर्ड सबमिट करने से स्टोरेज सामग्री तुरंत स्थायी रूप से दुर्गम हो जाएगी, सभी eSIM हट जाएंगे और फिर डिवाइस बंद हो जाएगा। ऑपरेटिंग सिस्टम इंस्टॉल रहेगा।
+
+आपातकालीन PIN भी आपातकालीन पासवर्ड की तरह ही काम करता है।"</string>
+    <string name="duress_pwd_enter_pin">आपातकालीन PIN दर्ज करें</string>
+    <string name="duress_pwd_confirm_pin">आपातकालीन PIN की पुष्टि करें</string>
+    <string name="duress_pwd_enter_password">आपातकालीन पासवर्ड दर्ज करें</string>
+    <string name="duress_pwd_confirm_password">आपातकालीन पासवर्ड की पुष्टि करें</string>
+    <string name="duress_pwd_action_add">आपातकालीन PIN और पासवर्ड जोड़ें</string>
+    <string name="duress_pwd_add_button">जोड़ें</string>
+    <string name="duress_pwd_toast_added">आपातकालीन PIN और पासवर्ड जोड़ा गया</string>
+    <string name="duress_pwd_toast_updated">आपातकालीन PIN और पासवर्ड अपडेट किया गया</string>
+    <string name="duress_pwd_update_button">अपडेट करें</string>
+    <string name="duress_pwd_cancel_button">रद्द करें</string>
+    <string name="duress_pwd_proceed_button">आगे बढ़ें</string>
+    <string name="duress_pwd_delete_button">हटाएं</string>
+    <string name="duress_pwd_action_update">आपातकालीन PIN और पासवर्ड अपडेट करें</string>
+    <string name="duress_pwd_action_delete">आपातकालीन PIN और पासवर्ड हटाएं</string>
+    <string name="duress_pwd_action_delete_confirmation">आपातकालीन PIN और पासवर्ड हटाएं?</string>
+    <string name="duress_pwd_save_warning_title">चेतावनी</string>
+    <string name="duress_pwd_save_warning_text">"उपयोगकर्ता PIN/पासवर्ड के बजाय आपातकालीन PIN/पासवर्ड सबमिट करने से <b>स्टोरेज सामग्री तुरंत स्थायी रूप से दुर्गम हो जाएगी</b> और सभी eSIM हट जाएंगे।"</string>
+    <string name="duress_pwd_save_error">आपातकालीन PIN और पासवर्ड सहेजे नहीं गए।\n\nविवरण:\n%1$s</string>
+    <string name="duress_pwd_delete_error">आपातकालीन PIN और पासवर्ड हटाए नहीं गए।\n\nविवरण:\n%1$s</string>
+    <string name="duress_pwd_error_dialog_dismiss">ख़ारिज करें</string>
+    <string name="duress_pwd_action_add_pin">आपातकालीन PIN जोड़ें</string>
+    <string name="duress_pwd_action_add_password">आपातकालीन पासवर्ड जोड़ें</string>
+    <string name="duress_pwd_action_update_pin">आपातकालीन PIN अपडेट करें</string>
+    <string name="duress_pwd_action_update_password">आपातकालीन पासवर्ड अपडेट करें</string>
+    <string name="duress_pwd_action_delete_pin">आपातकालीन PIN हटाएं</string>
+    <string name="duress_pwd_action_delete_password">आपातकालीन पासवर्ड हटाएं</string>
+    <string name="duress_pwd_same_as_owner_pin_error">आपातकालीन PIN आपके स्क्रीन लॉक PIN के समान नहीं हो सकता</string>
+    <string name="duress_pwd_same_as_owner_password_error">आपातकालीन पासवर्ड आपके स्क्रीन लॉक पासवर्ड के समान नहीं हो सकता</string>
+    <string name="duress_pwd_requires_pin_or_password">आपातकालीन क्रेडेंशियल का उपयोग करने के लिए PIN या पासवर्ड स्क्रीन लॉक सेट करें</string>
+    <string name="duress_pwd_toast_added_pin">आपातकालीन PIN जोड़ा गया</string>
+    <string name="duress_pwd_toast_added_password">आपातकालीन पासवर्ड जोड़ा गया</string>
+    <string name="duress_pwd_toast_updated_pin">आपातकालीन PIN अपडेट किया गया</string>
+    <string name="duress_pwd_toast_updated_password">आपातकालीन पासवर्ड अपडेट किया गया</string>
+    <string name="duress_pwd_toast_deleted_pin">आपातकालीन PIN हटाया गया</string>
+    <string name="duress_pwd_toast_deleted_password">आपातकालीन पासवर्ड हटाया गया</string>
+    <string name="duress_pwd_pin_mismatch_error">आपातकालीन PIN मेल नहीं खाते</string>
+    <string name="duress_pwd_password_mismatch_error">आपातकालीन पासवर्ड मेल नहीं खाते</string>
+
+</resources>

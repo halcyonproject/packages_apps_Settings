@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2017-2021 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Advanced keyboard settings -->
+    <string name="keyboard_extras_title">Extra\'s</string>
+    <string name="advanced_keyboard_settings_title">Geavanceerde instellingen</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">Foutopsporing als root</string>
+    <string name="adb_enable_summary_root">Android-foutopsporing toestaan als root</string>
+
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
+    <string name="show_dev_countdown_cm">{count, plural,
+      =1      {U bent nog # stap verwijderd van het inschakelen van ontwikkelaarsopties.}
+      other   {U bent nog # stappen verwijderd van het inschakelen van ontwikkelaarsopties.}
+    }</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
+    <string name="show_dev_on_cm">U hebt ontwikkelaarsopties ingeschakeld!</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
+    <string name="show_dev_already_cm">Niet nodig, u hebt ontwikkelaarsopties al ingeschakeld.</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">Tikken om te slapen</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Dubbeltik op de statusbalk of het vergrendelscherm om het scherm uit te schakelen</string>
+
+    <!-- Hotspot extras -->
+    <string name="tethering_allow_vpn_upstreams_title">VPN gebruiken voor verbonden apparaten</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Wanneer dit apparaat een VPN gebruikt, gebruiken alle apparaten die met de hotspot zijn verbonden dezelfde VPN</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Indeling husselen</string>
+    <string name="unlock_scramble_pin_layout_summary">Pincode-indeling husselen bij het ontgrendelen van het apparaat</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Puur zwart</string>
+    <string name="berry_black_theme_summary">Puur zwarte achtergrond voor donker thema</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">Assisted GPS gebruiken</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">Satelliet-ondersteuningsgegevens downloaden van internet om de opstarttijd van GPS aanzienlijk te verbeteren. Voor noodoproepen is Assisted GPS altijd toegestaan.</string>
+
+    <!-- Battery Info: Technology -->
+    <string name="battery_technology">Technologie</string>
+
+    <!-- Battery Info: Health -->
+    <string name="battery_health">Conditie</string>
+    <string name="battery_health_good">Goed</string>
+    <string name="battery_health_overheat">Oververhit</string>
+    <string name="battery_health_dead">Defect</string>
+    <string name="battery_health_over_voltage">Overspanning</string>
+    <string name="battery_health_unspecified_failure">Niet-gespecificeerde fout</string>
+    <string name="battery_health_cold">Koud</string>
+    <string name="battery_health_unknown">Onbekend</string>
+
+    <!-- Battery Info: Temperature -->
+    <string name="battery_temperature">Temperatuur</string>
+
+    <!-- Battery Info: Voltage -->
+    <string name="battery_voltage">Spanning</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">Ontwerpcapaciteit</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+
+    <!-- Battery Info: Maximum Capacity -->
+    <string name="battery_maximum_capacity">Maximale capaciteit</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">Waarschuwing: deze optie werkt mogelijk niet goed of kan leiden tot gegevensverlies en wordt daarom niet aanbevolen!</string>
+
+    <!-- Copy to clipboard -->
+    <string name="copied_to_clipboard">Gekopieerd naar klembord</string>
+    <string name="longpress_to_clipboard">Lang indrukken om te kopiëren</string>
+
+    <!-- Radio Info -->
+    <string name="radio_info_title">Radio-info</string>
+
+    <!-- Heads-up -->
+    <string name="heads_up_notifications_enabled_title">Heads-up</string>
+    <string name="heads_up_notifications_enabled_summary">Prioriteitsmeldingen weergeven in een klein zwevend venster</string>
+
+    <!-- LiveDisplay -->
+    <string name="live_display_summary">Optimaliseer uw scherm op basis van het tijdstip en de omgevingsomstandigheden om de leesbaarheid te verbeteren en vermoeide ogen te verminderen</string>
+    <string name="live_display_mode">Weergavemodus</string>
+    <string name="live_display_color_temperature_title">Kleurtemperatuur</string>
+    <string name="live_display_color_temperature_summary">Dag: <xliff:g id="day_temperature">%1$d</xliff:g>K  Nacht: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
+    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
+    <string name="live_display_day">Dag</string>
+    <string name="live_display_night">Nacht</string>
+    <string name="live_display_outdoor_mode_title">Automatische buitenmodus</string>
+    <string name="live_display_outdoor_mode_summary">Helderheid en verzadiging automatisch verhogen bij fel zonlicht</string>
+    <string name="live_display_anti_flicker_title">Anti-flikkering</string>
+    <string name="live_display_anti_flicker_summary">Voorkom overmatig flikkeren en verminder vermoeide ogen bij weinig licht. Dit kan de kleurnauwkeurigheid verminderen en de weergave van sommige items beïnvloeden.</string>
+    <string name="live_display_low_power_title">Energieverbruik verlagen</string>
+    <string name="live_display_low_power_summary">Scherm aanpassen voor het laagste energieverbruik zonder kwaliteitsverlies</string>
+    <string name="live_display_enhance_color_title">Kleuren verbeteren</string>
+    <string name="live_display_enhance_color_summary">Kleurlevendigheid van huidtinten, landschappen en andere afbeeldingen verbeteren</string>
+    <string name="live_display_color_profile_title">Kleurprofiel</string>
+    <string name="live_display_color_profile_standard_title">Standaard</string>
+    <string name="live_display_color_profile_standard_summary">Nauwkeurige kleuren en helder wit</string>
+    <string name="live_display_color_profile_natural_title">Natuurlijk</string>
+    <string name="live_display_color_profile_natural_summary">Realistische kleuren en huidtinten</string>
+    <string name="live_display_color_profile_dynamic_title">Dynamisch</string>
+    <string name="live_display_color_profile_dynamic_summary">Verbeterde kleuren en helder wit</string>
+    <string name="live_display_color_profile_cinema_title">Bioscoop</string>
+    <string name="live_display_color_profile_cinema_summary">Perfecte kleurweergave voor video</string>
+    <string name="live_display_color_profile_astronomy_title">Astronomie</string>
+    <string name="live_display_color_profile_astronomy_summary">Dieprood voor het behoud van nachtzicht</string>
+    <string name="live_display_color_profile_photography_title">Fotografie</string>
+    <string name="live_display_color_profile_photography_summary">Perfecte kleurweergave voor foto\'s</string>
+    <string name="live_display_color_profile_basic_title">Basis</string>
+    <string name="live_display_color_profile_basic_summary">Het scherm ongekalibreerd gebruiken</string>
+    <string name="live_display_color_profile_adaptive_title">Adaptief</string>
+    <string name="live_display_color_profile_adaptive_summary">Kleuren passen zich aan de omgevingsomstandigheden aan</string>
+    <string name="live_display_color_profile_reading_title">Lezen</string>
+    <string name="live_display_color_profile_reading_summary">Warmere kleuren voor minder vermoeide ogen</string>
+    <string name="live_display_color_profile_srgb_title">sRGB</string>
+    <string name="live_display_color_profile_srgb_summary">Kleuren nauwkeurig voor de sRGB-kleurruimte</string>
+    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
+    <string name="live_display_color_profile_dci_p3_summary">Kleuren nauwkeurig voor de DCI-P3-kleurruimte</string>
+    <string name="live_display_color_profile_none_title">Standaard</string>
+    <string name="live_display_color_profile_none_summary">Standaard kleurprofiel</string>
+    <string name="live_display_color_profile_hal_native_title">Native</string>
+    <string name="live_display_color_profile_hal_native_summary">Kleuren eigen aan het schermpaneel</string>
+    <string name="live_display_color_profile_p3_ce_title">DCI-P3 Verbeterd</string>
+    <string name="live_display_color_profile_p3_ce_summary">Verbeterde kleuren in de DCI-P3-kleurruimte</string>
+    <string name="live_display_color_profile_srgb_d65_title">sRGB D65</string>
+    <string name="live_display_color_profile_srgb_d65_summary">Kleuren nauwkeurig voor de sRGB-kleurruimte met D65-witpunt</string>
+    <string name="live_display_color_profile_srgb_native_title">sRGB Native</string>
+    <string name="live_display_color_profile_srgb_native_summary">sRGB-bereik met native witpunt</string>
+    <string name="live_display_color_profile_hdr1_title">HDR</string>
+    <string name="live_display_color_profile_hdr1_summary">Kleurprofiel met hoog dynamisch bereik</string>
+    <string name="live_display_color_profile_38_default_oled_title">OLED Standaard</string>
+    <string name="live_display_color_profile_38_default_oled_summary">Geoptimaliseerde kleuren voor OLED-scherm</string>
+    <string name="live_display_color_profile_02_cool_title">Koel</string>
+    <string name="live_display_color_profile_02_cool_summary">Koeler witpunt</string>
+    <string name="live_display_color_profile_01_warm_title">Warm</string>
+    <string name="live_display_color_profile_01_warm_summary">Warmer witpunt</string>
+    <string name="live_display_reading_mode_title">Leesmodus</string>
+    <string name="live_display_reading_mode_summary">Grijstintenmodus voor langdurig lezen</string>
+    <string name="color_calibration_title">Kleurkalibratie</string>
+    <string name="color_calibration_summary">Schermkleuren kalibreren</string>
+    <string name="color_red_title">Rood</string>
+    <string name="color_green_title">Groen</string>
+    <string name="color_blue_title">Blauw</string>
+
+    <!-- LiveDisplay : Picture Adjustment -->
+    <string name="picture_adjustment_title">Beeldaanpassing</string>
+    <string name="picture_adjustment_summary">Tint, verzadiging, intensiteit en contrast aanpassen</string>
+    <string name="adj_hue_title">Tint</string>
+    <string name="adj_saturation_title">Verzadiging</string>
+    <string name="adj_intensity_title">Intensiteit</string>
+    <string name="adj_contrast_title">Contrast</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">Hoge aanraakgevoeligheid</string>
+    <string name="high_touch_sensitivity_summary">Aanraakgevoeligheid verhogen zodat het scherm met handschoenen kan worden gebruikt</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">Zweven boven aanraakscherm</string>
+    <string name="touchscreen_hovering_summary">Hiermee kunt u boven het scherm zweven zoals een muis in webbrowsers, externe bureaubladen, enz.</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">Hoge aanraak-pollingrate</string>
+    <string name="high_touch_polling_rate_summary">Aanraak-pollingrate van het scherm verhogen</string>
+
+    <!-- Charging control settings -->
+    <string name="charging_control_title">Oplaadbeheer</string>
+    <string name="charging_control_summary">Oplaadschema en limieten voor de batterij aanpassen</string>
+    <string name="charging_control_enable_title">Oplaadbeheer inschakelen</string>
+    <string name="charging_control_mode_title">Oplaadmodus</string>
+    <string name="charging_control_mode_auto_title">Automatisch schema</string>
+    <string name="charging_control_mode_auto_summary">Automatisch bepalen wanneer het opladen moet starten op basis van ingestelde wekkers</string>
+    <string name="charging_control_mode_custom_title">Aangepast schema</string>
+    <string name="charging_control_mode_custom_summary">Een doeltijd instellen voor volledig opladen</string>
+    <string name="charging_control_mode_limit_title">Opladen beperken</string>
+    <string name="charging_control_mode_limit_summary">Opladen beperken tot een bepaald percentage</string>
+    <string name="charging_control_start_time_title">Starttijd</string>
+    <string name="charging_control_start_time_summary">Oplaadbeheer wordt geactiveerd wanneer u na %s begint met opladen</string>
+    <string name="charging_control_target_time_title">Doeltijd voor volledig opladen</string>
+    <string name="charging_control_target_time_summary">De batterij is volledig opgeladen om %s</string>
+    <string name="charging_control_limit_title">Limiet</string>
+    <string name="charging_control_limit_summary">Huidige limiet: %d%%</string>
+    <string name="reset">Resetten</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Zoek de vingerafdruksensor aan de voorkant van uw tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Zoek de vingerafdruksensor aan de voorkant van uw apparaat.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Zoek de vingerafdruksensor aan de voorkant van uw telefoon.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Zoek de vingerafdruksensor aan de achterkant van uw tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Zoek de vingerafdruksensor aan de achterkant van uw apparaat.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Zoek de vingerafdruksensor aan de achterkant van uw telefoon.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Zoek de vingerafdruksensor aan de zijkant van uw tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Zoek de vingerafdruksensor aan de zijkant van uw apparaat.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Zoek de vingerafdruksensor aan de zijkant van uw telefoon.</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Raak de sensor aan de voorkant van uw tablet aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Raak de sensor aan de voorkant van uw apparaat aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Raak de sensor aan de voorkant van uw telefoon aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Raak de sensor aan de achterkant van uw tablet aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Raak de sensor aan de achterkant van uw apparaat aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Raak de sensor aan de achterkant van uw telefoon aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Raak de sensor aan de zijkant van uw tablet aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Raak de sensor aan de zijkant van uw apparaat aan.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Raak de sensor aan de zijkant van uw telefoon aan.</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_settings_picker_pattern_size_message">Kies een patroongrootte</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">Patroonfout weergeven</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">Patroonpunten weergeven</string>
+
+    <!-- Display : Rotation -->
+    <string name="display_rotation_title">Rotatie-instellingen</string>
+    <string name="display_rotation_enabled">Automatisch draaien is ingeschakeld</string>
+    <string name="display_rotation_disabled">Automatisch draaien is uitgeschakeld</string>
+    <string name="display_rotation_unit">graden</string>
+    <string name="display_rotation_category_title">Rotatiemodi</string>
+    <string name="display_rotation_0_title">0 graden</string>
+    <string name="display_rotation_90_title">90 graden</string>
+    <string name="display_rotation_180_title">180 graden</string>
+    <string name="display_rotation_270_title">270 graden</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">Eenmalige automatische helderheid</string>
+    <string name="auto_brightness_one_shot_summary">Helderheidsaanpassing vindt alleen plaats op het moment dat het scherm wordt ingeschakeld</string>
+
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">Slimme 5G</string>
+    <string name="smart_5g_summary">Automatisch schakelen tussen 5G en 4G om batterijverbruik te verminderen</string>
+
+    <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">Aan/uit-menu</string>
+    <string name="lockscreen_enable_power_menu_summary">Toegang tot het aan/uit-menu toestaan op een beveiligd vergrendelscherm</string>
+
+    <!-- Torch Power button gestures -->
+    <string name="power_button_torch_title">Snelle zaklamp</string>
+    <string name="power_button_torch_summary">Wanneer het scherm uit is, wordt de zaklamp ingeschakeld door de aan/uit-knop lang in te drukken</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">Afspeelbediening</string>
+    <string name="volume_button_music_control_summary">Wanneer het scherm uit is, kunt u muzieknummers overslaan door de volumeknoppen lang in te drukken</string>
+
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">Door modi bladeren</string>
+    <string name="prevent_ringing_option_cycle_summary">Aan (door modi bladeren)</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">Ontwaken bij aansluiten</string>
+    <string name="wake_when_plugged_or_unplugged_summary">Het scherm inschakelen bij het aansluiten of loskoppelen van een voedingsbron</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">Beveiligingsvlaggen van vensters negeren</string>
+    <string name="ignore_window_secure_summary">Beperkingen voor schermafbeeldingen en schermopnamen voor alle apps verwijderen. Dit kan in sommige gevallen handig zijn, maar kan leiden tot privacylekken.</string>
+
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">Trilopties tijdens gesprek</string>
+    <string name="incall_vibrate_connect_title">Trillen bij verbinden</string>
+    <string name="incall_vibrate_call_wait_title">Trillen bij wisselgesprek</string>
+    <string name="incall_vibrate_disconnect_title">Trillen bij ophangen</string>
+
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">Omgevingsdisplay tonen</string>
+    <string name="doze_gesture_ambient_summary">Omgevingsdisplay tonen in plaats van het scherm volledig te wekken</string>
+    <string name="gesture_wake_ambient">Omgevingsdisplay tonen</string>
+    <string name="gesture_wake">Volledig wekken</string>
+
+    <!-- Doze enablement -->
+    <string name="doze_enabled_title">Omgevingsdisplay</string>
+    <string name="doze_enabled_summary">Of de functionaliteit van het doze-pakket moet worden ingeschakeld</string>
+
+    <!-- Refresh rate -->
+    <string name="refresh_rate_title">Vernieuwingsfrequentie</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (Adaptief)</string>
+    <string name="refresh_rate_vrr_title">Adaptieve vernieuwingsfrequentie</string>
+    <string name="refresh_rate_vrr_summary">Verlaag automatisch de vernieuwingsfrequentie wanneer het scherm inactief is om energie te besparen. Kan flikkering of kleurverschuiving veroorzaken op bepaalde schermen</string>
+    <string name="refresh_rate_footer">Een hogere vernieuwingsfrequentie maakt het scherm vloeiender, maar verhoogt het energieverbruik</string>
+    <string name="keywords_refresh_rate">vernieuwen, frequentie, vloeiend, piek, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+
+    <!-- Battery saver refresh rate -->
+    <string name="battery_saver_refresh_rate_title">Vernieuwingsfrequentie verlagen</string>
+    <string name="battery_saver_refresh_rate_summary">60 Hz vernieuwingsfrequentie gebruiken om energie te besparen wanneer Batterijbesparing is ingeschakeld</string>
+
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_entry_purpose">Hiermee kunnen gebruikers Adaptieve batterij in- of uitschakelen, waarmee het batterijgebruik van apps wordt geoptimaliseerd op basis van gebruikspatronen van de telefoon om de batterijduur te verlengen.</string>
+    <string name="adaptive_battery_management_enabled_purpose">Of Adaptieve batterij is ingeschakeld om het batterijgebruik te optimaliseren op basis van app-gebruikspatronen.</string>
+    <string name="adaptive_battery_switch_title">Adaptieve batterij gebruiken</string>
+    <string name="basic_battery_saver_title">Standaard Batterijbesparing</string>
+    <string name="basic_battery_saver_summary">Beperkt visuele effecten en achtergrondactiviteit. Schakelt Donker thema in, als dit nog niet aanstaat.</string>
+    <string name="basic_battery_saver_purpose">Schakelt de standaardmodus voor Batterijbesparing in die visuele effecten en achtergrondactiviteit beperkt</string>
+    <string name="battery_saver_reminder_category">Herinneringen</string>
+    <string name="battery_saver_reminder_switch_title">Herinneringen voor Batterijbesparing</string>
+    <string name="battery_saver_reminder_switch_summary">Herinneringen ontvangen wanneer de batterij bijna leeg is</string>
+    <string name="battery_saver_schedule_category">Schema</string>
+    <string name="battery_saver_schedule_switch_title">Inschakelen op basis van batterijniveau</string>
+    <string name="battery_saver_schedule_switch_summary">Batterijbesparing wordt ingeschakeld wanneer de batterij daalt tot een door u ingesteld niveau</string>
+    <string name="battery_saver_schedule_purpose">Hiermee kunnen gebruikers schema\'s voor Batterijbesparing configureren, inclusief automatische activering op basis van batterijpercentage en automatische deactivering wanneer opgeladen, evenals het beheren van meldingen voor een bijna lege batterij.</string>
+    <string name="battery_schedule_title">Schema en herinneringen</string>
+    <string name="battery_schedule_summary">Beheren wanneer Batterijbesparing wordt ingeschakeld</string>
+    <string name="extreme_battery_saver_title">Extreme Batterijbesparing</string>
+    <string name="extreme_battery_saver_summary">Bevat alle hierboven vermelde wijzigingen. Pauzeert ook niet-essentiële apps en hun meldingen.</string>
+    <string name="extreme_battery_saver_purpose">Schakelt de extreme modus voor Batterijbesparing in die niet-essentiële apps en meldingen pauzeert</string>
+    <string name="low_power_mode_reminder_enabled_purpose">Of er meldingsherinneringen moeten worden ontvangen wanneer de batterij bijna leeg is</string>
+
+    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">Altijd actieve vingerafdruk</string>
+    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">Maakt ontgrendelen met uitgeschakeld scherm mogelijk.\nInschakelen kan onbedoeld ontwaken veroorzaken.</string>
+
+    <!-- Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">Verborgen netwerk</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">De naam van uw mobiele hotspot verschijnt niet in de lijst met beschikbare WLAN-netwerken.</string>
+    <string name="wifi_hotspot_client_manager_title">Verbonden apparaten</string>
+    <string name="wifi_hotspot_client_manager_summary">Apparaten weergeven en beheren die met de hotspot zijn verbonden</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Apparaten weergeven die met de hotspot zijn verbonden</string>
+    <string name="wifi_hotspot_client_limit_title">Limiet van verbonden apparaten</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Geblokkeerde apparaten</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Verbonden apparaten</string>
+    <string name="wifi_hotspot_block_client_dialog_title">Apparaat blokkeren</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Deze actie verbreekt de verbinding van \"<xliff:g id="device_name">%1$s</xliff:g>\" met dit apparaat en voegt het toe aan de blokkeerlijst</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">Apparaat deblokkeren</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">Het apparaat \"<xliff:g id="device_name">%1$s</xliff:g>\" kan verbinding maken met deze hotspot</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Er zijn momenteel geen clients beschikbaar. Verbonden en geblokkeerde apparaten worden hier weergegeven zodra ze beschikbaar zijn.</string>
+
+    <!-- Status bar Icon Manager -->
+    <string name="icon_manager_title">Pictogrambeheer</string>
+    <string name="icon_manager_summary">Zichtbaarheid van statusbalkpictogrammen beheren</string>
+
+    <!-- Notch: Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">Volledig scherm-apps</string>
+    <string name="display_cutout_force_fullscreen_summary">Apps dwingen de ruimte van de inkeping te negeren</string>
+    <string name="app_list_search">Zoeken</string>
+    <string name="app_list_search_apps">Apps zoeken</string>
+    <string name="app_list_loading">Apps laden\u2026</string>
+
+    <!-- Screenshot shutter -->
+    <string name="screenshot_shutter_sound_title">Schermafbeeldingsgeluid</string>
+
+     <!-- Global Actions -->
+    <string name="global_actions_advanced_reboot_title">Geavanceerd herstarten inschakelen</string>
+    <string name="global_actions_advanced_reboot_summary">Opties voor recovery en bootloader weergeven in het aan/uit-menu</string>
+
+    <!-- Three-fingers-swipe to screenshot -->
+    <string name="three_finger_gesture">Vegen voor schermafbeelding</string>
+    <string name="three_finger_gesture_summary">Veeg met drie vingers omlaag om een schermafbeelding te maken</string>
+
+    <!-- Status bar - Network Traffic -->
+    <string name="network_traffic_settings_title">Netwerkverkeermonitor</string>
+    <string name="network_traffic_settings_summary">Huidige netwerkverkeersniveaus weergeven in de statusbalk</string>
+    <string name="network_traffic_mode_title">Weergavemodus</string>
+    <string name="network_traffic_mode_disable">Uitgeschakeld</string>
+    <string name="network_traffic_mode_up">Alleen uploaden</string>
+    <string name="network_traffic_mode_down">Alleen downloaden</string>
+    <string name="network_traffic_mode_all">Uploaden en downloaden</string>
+    <string name="network_traffic_autohide">Automatisch verbergen</string>
+    <string name="network_traffic_autohide_summary">De verkeersmonitor verbergen wanneer er geen activiteit is</string>
+    <string name="network_traffic_units_title">Meeteenheden voor verkeer</string>
+    <string name="network_traffic_units_kilobits">Kilobits per seconde (kb/s)</string>
+    <string name="network_traffic_units_megabits">Megabits per seconde (Mb/s)</string>
+    <string name="network_traffic_units_kilobytes">Kilobytes per seconde (kB/s)</string>
+    <string name="network_traffic_units_megabytes">Megabytes per seconde (MB/s)</string>
+    <string name="network_traffic_units_auto">Automatisch (kB/s of MB/s)</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">de animatie pauzeren</string>
+
+    <!-- Hide developer status -->
+    <string name="search">Zoeken</string>
+    <string name="search_apps">Apps zoeken</string>
+    <string name="hide_developer_status_title">Ontwikkelaarsstatus verbergen</string>
+    <string name="hide_developer_status_summary">Ontwikkelaarsstatus verbergen voor apps</string>
+
+    <!-- Pocket mode -->
+    <string name="proximity_wake_title">Onbedoeld ontwaken voorkomen</string>
+    <string name="proximity_wake_summary">Controleer de nabijheidssensor voordat het scherm wordt gewekt</string>
+
+    <!-- Lockscreen battery info indicator -->
+    <string name="lockscreen_battery_info_title">Oplaadinfo op vergrendelscherm</string>
+    <string name="lockscreen_battery_info_summary">Stroom, spanning, wattage en temperatuur weergeven tijdens het opladen</string>
+
+    <!-- Navbar options -->
+    <string name="navbar_category">Navigatiebalk</string>
+    <string name="show_navbar_hint_title">Navigatiehint</string>
+    <string name="show_navbar_hint_summary">Navigatiehintbalk onderaan het scherm weergeven</string>
+
+    <!-- Screen rotation suggestion button -->
+    <string name="show_rotation_suggestions_title">Knop voor schermrotatiesuggestie inschakelen</string>
+    <string name="show_rotation_suggestions_summary">Een zwevende knop weergeven om het scherm te draaien wanneer het apparaat gekanteld is en automatisch draaien is uitgeschakeld</string>
+
+    <!-- System update preference -->
+    <string name="system_update_last_checked_time">Laatst gecontroleerd: <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="system_update_last_checked_date_time">Laatst gecontroleerd: <xliff:g id="date">%1$s</xliff:g> (<xliff:g id="time">%2$s</xliff:g>)</string>
+    <string name="system_update_available_with_version">Update beschikbaar: <xliff:g id="version">%1$s</xliff:g></string>
+
+    <!-- App lock -->
+    <string name="app_lock_title">App-vergrendeling</string>
+    <plurals name="app_lock_summary">
+        <item quantity="one"><xliff:g example="1" id="Number of applications">%1$d</xliff:g> app is beveiligd</item>
+        <item quantity="other"><xliff:g example="10" id="Number of applications">%1$d</xliff:g> apps zijn beveiligd</item>
+    </plurals>
+    <string name="app_lock_authentication_dialog_title">Ontgrendelen</string>
+    <string name="enable_debugging">Foutopsporing inschakelen</string>
+    <string name="disable_debugging">Foutopsporing uitschakelen</string>
+    <string name="app_lock_packages_title">Beveiligde apps</string>
+    <string name="app_lock_packages_summary">Selecteer de apps die u wilt beveiligen met biometrie of apparaatinloggegevens</string>
+    <string name="app_lock_timeout_title">Time-out automatische vergrendeling</string>
+    <string name="app_lock_timeout_summary">Tijdsduur waarna een ontgrendelde app op de achtergrond moet worden vergrendeld</string>
+    <string name="app_lock_notifications_title">Meldingen verbergen</string>
+    <string name="app_lock_notifications_summary">Meldingsinhoud wordt verborgen en samengevouwen voor geselecteerde apps wanneer ze vergrendeld zijn. Heads-up meldingen worden automatisch uitgeschakeld.</string>
+    <string name="app_lock_notifications_disabled_summary">Beveilig eerst een app</string>
+    <string name="app_lock_biometrics_allowed_title">Biometrie inschakelen voor ontgrendelen</string>
+    <string name="app_lock_footer_text">Bubbels worden automatisch gesloten na de time-out</string>
+    <string name="enable_protection">Beveiliging inschakelen</string>
+    <string name="hide_from_launcher_title">Verbergen in launcher</string>
+    <string name="hide_from_launcher_summary">Voorkom dat deze app in een launcher wordt weergegeven. Vereist een herstart van de launcher om wijzigingen door te voeren.</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">Spoofing</string>
+    <string name="spoofing_summary">Play Integrity, apparaatidentiteit en app-overschrijvingen</string>
+    <string name="spoofing_integrity_category">Integriteit</string>
+    <string name="spoofing_identity_category">Apparaatidentiteit</string>
+    <string name="spoofing_app_specific_category">App-specifieke overschrijvingen</string>
+    <string name="tricky_store_title">Attestatie</string>
+    <string name="tricky_store_summary">Keybox en doel-apps voor attestatie</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Vingerafdruk en build-velden geleverd aan DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Pixel-eigenschappen</string>
+    <string name="spoofing_pixel_props_summary">Geselecteerde apps spoofen als een Pixel</string>
+    <string name="spoofing_photos_title">Google Foto\'s</string>
+    <string name="spoofing_photos_summary">Google Foto\'s spoofen als een Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">Standaardwaarden herstellen</string>
+    <string name="spoofing_reset_defaults_dialog_title">Spoofing-instellingen resetten?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Dit wist de Play Integrity-configuratie en de overschrijving van de beveiligingspatch, en herstelt de standaard doellijst. De keybox en de schakelaars voor inschakelen blijven behouden.</string>
+    <string name="spoofing_reset_defaults_confirm">Resetten</string>
+    <string name="spoofing_reset_defaults_done">Spoofing-instellingen gereset</string>
+    <string name="pif_no_config">Geen configuratie</string>
+    <string name="pif_active_model">Actief: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Pixel-vingerafdruk ophalen</string>
+    <string name="pif_import">Configuratie importeren</string>
+    <string name="pif_delete">Configuratie verwijderen</string>
+    <string name="pif_delete_title">Configuratie verwijderen?</string>
+    <string name="pif_delete_message">De opgeslagen vingerafdruk wordt verwijderd.</string>
+    <string name="pif_imported">Configuratie geïmporteerd</string>
+    <string name="pif_fetched_model">Vingerafdruk opgehaald voor <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">Play Store-gegevens wissen?</string>
+    <string name="pif_wipe_playstore_message">Het toepassen van deze vingerafdruk werkt het beste met een nieuwe Play Store-sessie. Nu de gegevens van de Play Store-app wissen? Hiermee wordt u afgemeld en worden de lokale cache en downloadwachtrij gewist.</string>
+    <string name="pif_wipe_confirm">Gegevens wissen</string>
+    <string name="pif_failed">Mislukt: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Ongeldig vingerafdrukformaat</string>
+    <string name="pif_no_devices">Geen apparaten gevonden</string>
+    <string name="pif_select_device">Apparaat selecteren</string>
+    <string name="pif_recommended">Aanbevolen</string>
+    <string name="pif_advanced">Geavanceerde spoofing</string>
+    <string name="pif_spoof_build_title">Build-velden spoofen</string>
+    <string name="pif_spoof_build_summary">De Build-velden van de vingerafdruk aan DroidGuard presenteren</string>
+    <string name="pif_spoof_props_title">Systeemeigenschappen spoofen</string>
+    <string name="pif_spoof_props_summary">De build-id, patch en productidentiteit van de vingerafdruk aan DroidGuard presenteren</string>
+    <string name="pif_spoof_provider_title">Keystore-provider spoofen</string>
+    <string name="pif_spoof_provider_summary">DroidGuard-verzoeken voor certificaatketens laten mislukken. Laat uit wanneer een keybox in gebruik is</string>
+    <string name="pif_spoof_signature_title">ROM-handtekening spoofen</string>
+    <string name="pif_spoof_signature_summary">Experimentele handtekening gepresenteerd aan DroidGuard</string>
+    <string name="pif_vending_finger_title">Play Store-vingerafdruk</string>
+    <string name="pif_vending_finger_summary">De vingerafdruk ook aan de Play Store presenteren. Laat uit tenzij u dit nodig hebt</string>
+    <string name="pif_vending_finger_custom">Aangepaste Play Store-vingerafdruk: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Play Store SDK spoofen</string>
+    <string name="pif_vending_sdk_summary">SDK 32 aan de Play Store presenteren. Wordt nooit boven de echte SDK verhoogd. Laat uit tenzij u test</string>
+    <string name="pif_fields">Vingerafdrukvelden</string>
+    <string name="pif_edit_value"><xliff:g id="field" example="MODEL">%1$s</xliff:g> bewerken</string>
+    <string name="pif_value_empty">Waarde mag niet leeg zijn</string>
+    <string name="pif_value_integer">Moet een geheel getal zijn</string>
+    <string name="ts_no_keybox">Geen keybox geïnstalleerd</string>
+    <string name="ts_keybox_installed">Keybox geïnstalleerd</string>
+    <string name="ts_keybox_user">Keybox door u geïmporteerd</string>
+    <string name="ts_import_keybox">Keybox importeren</string>
+    <string name="ts_delete_keybox">Keybox verwijderen</string>
+    <string name="ts_delete_keybox_title">Keybox verwijderen?</string>
+    <string name="ts_delete_keybox_message">De geïnstalleerde keybox wordt verwijderd.</string>
+    <string name="ts_keybox_imported">Keybox geïmporteerd</string>
+    <string name="ts_wipe_playstore_message">Play Store slaat integriteitsoordelen op in de cache. Nu de gegevens wissen zodat de nieuwe keybox van kracht wordt? Hiermee wordt u afgemeld en worden de lokale cache en downloadwachtrij gewist.</string>
+    <string name="ts_keybox_deleted">Keybox verwijderd</string>
+    <string name="ts_targets">Doel-apps</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> apps</string>
+    <string name="ts_import_targets">Doellijst importeren</string>
+    <string name="ts_targets_imported">Doellijst geïmporteerd</string>
+    <string name="ts_patch">Overschrijving beveiligingspatch</string>
+    <string name="ts_patch_summary_unset">Niet ingesteld. Attestatie gebruikt de apparaatpatch</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (ouder dan een jaar)</string>
+    <string name="ts_patch_custom">Patch per pakket</string>
+    <string name="ts_patch_invalid">Gebruik JJJJ-MM-DD, een JJJJ-MM-05-sjabloon of blokken per pakket</string>
+    <string name="ts_failed">Mislukt: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Doelmodus</string>
+    <string name="ts_mode_off">Niet getarget</string>
+    <string name="ts_mode_auto">Automatisch</string>
+    <string name="ts_mode_leaf">Leaf-hack</string>
+    <string name="ts_mode_cert">Certificaatgeneratie</string>
+    <string name="ts_mode_skip">Overslaan</string>
+    <string name="pp_enable">Pixel-eigenschappen spoofen</string>
+    <string name="pp_model">Spoofen als</string>
+    <string name="pp_targets">Doel-apps</string>
+    <string name="spoof_show_system">Systeem-apps weergeven</string>
+    <string name="spoof_filter">Filteren</string>
+    <string name="spoof_no_apps">Geen overeenkomende apps</string>
+
+    <!-- Performance activity animations -->
+    <string name="activity_anim_perf_override_title">Lichtgewicht activiteitsanimaties</string>
+    <string name="activity_anim_perf_override_summary">Lichtgewicht veer- en alfa-animaties gebruiken voor activiteitsovergangen</string>
+
+    <!-- Running services - Background processes tab -->
+    <string name="background_processes_settings_title">Achtergrondprocessen</string>
+
+    <!-- Override Mock Location restriction -->
+    <string name="override_mock_location_title">MockLocation-beperking overschrijven</string>
+    <string name="override_mock_location_summary">Indien ingeschakeld kunnen apps geen neplocaties detecteren</string>
+
+    <!-- Duress password -->
+    <string name="duress_pwd_pref_title">Noodwachtwoord</string>
+    <string name="duress_pwd_description">"Een noodwachtwoord kan worden ingevoerd in plaats van het gebruikerswachtwoord op elke plek waar daarom wordt gevraagd, zoals het vergrendelscherm van een gebruiker en elke wachtwoordprompt voor een gebruikers- of werkprofiel.
+
+Het invoeren van het noodwachtwoord maakt de opslaginhoud onmiddellijk permanent ontoegankelijk, verwijdert alle eSIM\'s en schakelt vervolgens het apparaat uit. Het besturingssysteem blijft geïnstalleerd.
+
+Een noodpincode werkt op dezelfde manier als een noodwachtwoord."</string>
+    <string name="duress_pwd_enter_pin">Noodpincode invoeren</string>
+    <string name="duress_pwd_confirm_pin">Noodpincode bevestigen</string>
+    <string name="duress_pwd_enter_password">Noodwachtwoord invoeren</string>
+    <string name="duress_pwd_confirm_password">Noodwachtwoord bevestigen</string>
+    <string name="duress_pwd_action_add">Noodpincode en -wachtwoord toevoegen</string>
+    <string name="duress_pwd_add_button">Toevoegen</string>
+    <string name="duress_pwd_toast_added">Noodpincode en -wachtwoord toegevoegd</string>
+    <string name="duress_pwd_toast_updated">Noodpincode en -wachtwoord bijgewerkt</string>
+    <string name="duress_pwd_update_button">Bijwerken</string>
+    <string name="duress_pwd_cancel_button">Annuleren</string>
+    <string name="duress_pwd_proceed_button">Doorgaan</string>
+    <string name="duress_pwd_delete_button">Verwijderen</string>
+    <string name="duress_pwd_action_update">Noodpincode en -wachtwoord bijwerken</string>
+    <string name="duress_pwd_action_delete">Noodpincode en -wachtwoord verwijderen</string>
+    <string name="duress_pwd_action_delete_confirmation">Noodpincode en -wachtwoord verwijderen?</string>
+    <string name="duress_pwd_save_warning_title">WAARSCHUWING</string>
+    <string name="duress_pwd_save_warning_text">"Het invoeren van de noodpincode/het noodwachtwoord in plaats van de gebruikerspincode/het gebruikerswachtwoord <b>maakt de opslaginhoud onmiddellijk permanent ontoegankelijk</b> en verwijdert alle eSIM\'s."</string>
+    <string name="duress_pwd_save_error">Noodpincode en -wachtwoord zijn niet opgeslagen.\n\nDetails:\n%1$s</string>
+    <string name="duress_pwd_delete_error">Noodpincode en -wachtwoord zijn niet verwijderd.\n\nDetails:\n%1$s</string>
+    <string name="duress_pwd_error_dialog_dismiss">Sluiten</string>
+    <string name="duress_pwd_action_add_pin">Noodpincode toevoegen</string>
+    <string name="duress_pwd_action_add_password">Noodwachtwoord toevoegen</string>
+    <string name="duress_pwd_action_update_pin">Noodpincode bijwerken</string>
+    <string name="duress_pwd_action_update_password">Noodwachtwoord bijwerken</string>
+    <string name="duress_pwd_action_delete_pin">Noodpincode verwijderen</string>
+    <string name="duress_pwd_action_delete_password">Noodwachtwoord verwijderen</string>
+    <string name="duress_pwd_same_as_owner_pin_error">Noodpincode mag niet hetzelfde zijn als uw schermvergrendelingspincode</string>
+    <string name="duress_pwd_same_as_owner_password_error">Noodwachtwoord mag niet hetzelfde zijn als uw schermvergrendelingswachtwoord</string>
+    <string name="duress_pwd_requires_pin_or_password">Stel een pincode of wachtwoord voor schermvergrendeling in om een noodinloggegeven te gebruiken</string>
+    <string name="duress_pwd_toast_added_pin">Noodpincode toegevoegd</string>
+    <string name="duress_pwd_toast_added_password">Noodwachtwoord toegevoegd</string>
+    <string name="duress_pwd_toast_updated_pin">Noodpincode bijgewerkt</string>
+    <string name="duress_pwd_toast_updated_password">Noodwachtwoord bijgewerkt</string>
+    <string name="duress_pwd_toast_deleted_pin">Noodpincode verwijderd</string>
+    <string name="duress_pwd_toast_deleted_password">Noodwachtwoord verwijderd</string>
+    <string name="duress_pwd_pin_mismatch_error">Noodpincodes komen niet overeen</string>
+    <string name="duress_pwd_password_mismatch_error">Noodwachtwoorden komen niet overeen</string>
+
+</resources>

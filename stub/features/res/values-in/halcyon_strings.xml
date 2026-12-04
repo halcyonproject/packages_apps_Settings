@@ -580,4 +580,9 @@ PIN darurat berfungsi dengan cara yang sama seperti kata sandi darurat."</string
     <string name="duress_pwd_pin_mismatch_error">PIN darurat tidak cocok</string>
     <string name="duress_pwd_password_mismatch_error">Kata sandi darurat tidak cocok</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Volume aplikasi</string>
+    <string name="app_volume_title">Kontrol volume per aplikasi</string>
+    <string name="app_volume_summary">Tampilkan tombol volume per aplikasi di dialog volume</string>
+
 </resources>

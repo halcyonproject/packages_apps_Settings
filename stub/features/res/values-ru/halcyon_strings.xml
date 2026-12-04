@@ -584,4 +584,9 @@ PIN-код принуждения работает так же, как и пар
     <string name="duress_pwd_pin_mismatch_error">PIN-коды принуждения не совпадают</string>
     <string name="duress_pwd_password_mismatch_error">Пароли принуждения не совпадают</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Громкость приложений</string>
+    <string name="app_volume_title">Регулировка громкости по приложениям</string>
+    <string name="app_volume_summary">Показывать кнопку громкости приложений в панели громкости</string>
+
 </resources>

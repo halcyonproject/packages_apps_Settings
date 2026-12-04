@@ -580,4 +580,9 @@ Die Notfall-PIN funktioniert genauso wie das Notfall-Passwort."</string>
     <string name="duress_pwd_pin_mismatch_error">Notfall-PINs stimmen nicht überein</string>
     <string name="duress_pwd_password_mismatch_error">Notfall-Passwörter stimmen nicht überein</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">App-Lautstärke</string>
+    <string name="app_volume_title">App-spezifische Lautstärkeregelung</string>
+    <string name="app_volume_summary">Schaltfläche für App-Lautstärke im Lautstärkedialog anzeigen</string>
+
 </resources>

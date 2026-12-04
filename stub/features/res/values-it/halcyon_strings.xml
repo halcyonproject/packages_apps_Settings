@@ -580,4 +580,9 @@ Il PIN di emergenza funziona allo stesso modo della password di emergenza."</str
     <string name="duress_pwd_pin_mismatch_error">I PIN di emergenza non corrispondono</string>
     <string name="duress_pwd_password_mismatch_error">Le password di emergenza non corrispondono</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Volume app</string>
+    <string name="app_volume_title">Controllo volume per app</string>
+    <string name="app_volume_summary">Mostra il pulsante del volume per app nella finestra del volume</string>
+
 </resources>

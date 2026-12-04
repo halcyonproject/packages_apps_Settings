@@ -580,4 +580,9 @@ Een noodpincode werkt op dezelfde manier als een noodwachtwoord."</string>
     <string name="duress_pwd_pin_mismatch_error">Noodpincodes komen niet overeen</string>
     <string name="duress_pwd_password_mismatch_error">Noodwachtwoorden komen niet overeen</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">App-volume</string>
+    <string name="app_volume_title">Volumeregeling per app</string>
+    <string name="app_volume_summary">Knop voor app-volume weergeven in het volumepaneel</string>
+
 </resources>

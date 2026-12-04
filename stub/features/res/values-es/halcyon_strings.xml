@@ -580,4 +580,9 @@ El PIN de coacción funciona de la misma manera que la contraseña de coacción.
     <string name="duress_pwd_pin_mismatch_error">Los PIN de coacción no coinciden</string>
     <string name="duress_pwd_password_mismatch_error">Las contraseñas de coacción no coinciden</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Volumen de la aplicación</string>
+    <string name="app_volume_title">Control de volumen por aplicación</string>
+    <string name="app_volume_summary">Mostrar el botón de volumen por aplicación en el panel de volumen</string>
+
 </resources>

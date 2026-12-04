@@ -580,4 +580,9 @@ O PIN de coação funciona da mesma forma que a palavra-passe de coação."</str
     <string name="duress_pwd_pin_mismatch_error">Os PINs de coação não coincidem</string>
     <string name="duress_pwd_password_mismatch_error">As palavras-passe de coação não coincidem</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Volume do app</string>
+    <string name="app_volume_title">Controle de volume por app</string>
+    <string name="app_volume_summary">Mostrar botão de volume por app na caixa de diálogo de volume</string>
+
 </resources>

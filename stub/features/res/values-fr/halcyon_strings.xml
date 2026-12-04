@@ -580,4 +580,9 @@ Le code PIN de contrainte fonctionne de la même manière que le mot de passe de
     <string name="duress_pwd_pin_mismatch_error">Les PIN de contrainte ne correspondent pas</string>
     <string name="duress_pwd_password_mismatch_error">Les mots de passe de contrainte ne correspondent pas</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Volume par application</string>
+    <string name="app_volume_title">Contrôle du volume par application</string>
+    <string name="app_volume_summary">Afficher le bouton de volume par application dans le panneau de volume</string>
+
 </resources>

@@ -580,4 +580,9 @@ Gumagana ang duress PIN sa parehong paraan tulad ng duress password."</string>
     <string name="duress_pwd_pin_mismatch_error">Hindi tugma ang mga duress PIN</string>
     <string name="duress_pwd_password_mismatch_error">Hindi tugma ang mga duress password</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Volume ng app</string>
+    <string name="app_volume_title">Kontrol ng volume bawat app</string>
+    <string name="app_volume_summary">Ipakita ang button ng volume bawat app sa dialog ng volume</string>
+
 </resources>

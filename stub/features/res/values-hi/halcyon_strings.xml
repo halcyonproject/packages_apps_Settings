@@ -580,4 +580,9 @@
     <string name="duress_pwd_pin_mismatch_error">आपातकालीन PIN मेल नहीं खाते</string>
     <string name="duress_pwd_password_mismatch_error">आपातकालीन पासवर्ड मेल नहीं खाते</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">ऐप वॉल्यूम</string>
+    <string name="app_volume_title">प्रति-ऐप वॉल्यूम नियंत्रण</string>
+    <string name="app_volume_summary">वॉल्यूम डायलॉग में प्रति-ऐप वॉल्यूम बटन दिखाएं</string>
+
 </resources>

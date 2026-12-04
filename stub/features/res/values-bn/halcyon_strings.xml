@@ -580,4 +580,9 @@
     <string name="duress_pwd_pin_mismatch_error">চাপজনিত পিন মেলে না</string>
     <string name="duress_pwd_password_mismatch_error">চাপজনিত পাসওয়ার্ড মেলে না</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">অ্যাপ ভলিউম</string>
+    <string name="app_volume_title">অ্যাপ-প্রতি ভলিউম নিয়ন্ত্রণ</string>
+    <string name="app_volume_summary">ভলিউম ডায়ালগে অ্যাপ-প্রতি ভলিউম বোতাম দেখান</string>
+
 </resources>

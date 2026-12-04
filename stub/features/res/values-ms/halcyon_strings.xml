@@ -580,4 +580,9 @@ PIN paksaan berfungsi dengan cara yang sama seperti kata laluan paksaan."</strin
     <string name="duress_pwd_pin_mismatch_error">PIN paksaan tidak sepadan</string>
     <string name="duress_pwd_password_mismatch_error">Kata laluan paksaan tidak sepadan</string>
 
+    <!-- Per-app volume -->
+    <string name="app_volume">Kelantangan apl</string>
+    <string name="app_volume_title">Kawalan kelantangan setiap apl</string>
+    <string name="app_volume_summary">Tunjukkan butang kelantangan setiap apl dalam dialog kelantangan</string>
+
 </resources>

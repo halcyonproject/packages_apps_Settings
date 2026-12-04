@@ -579,5 +579,22 @@ Duress PIN works the same way duress password does."</string>
     <string name="duress_pwd_save_error">Duress PIN and password were not saved.\n\nDetails:\n%1$s</string>
     <string name="duress_pwd_delete_error">Duress PIN and password were not deleted.\n\nDetails:\n%1$s</string>
     <string name="duress_pwd_error_dialog_dismiss">Dismiss</string>
+    <string name="duress_pwd_action_add_pin">Add duress PIN</string>
+    <string name="duress_pwd_action_add_password">Add duress password</string>
+    <string name="duress_pwd_action_update_pin">Update duress PIN</string>
+    <string name="duress_pwd_action_update_password">Update duress password</string>
+    <string name="duress_pwd_action_delete_pin">Delete duress PIN</string>
+    <string name="duress_pwd_action_delete_password">Delete duress password</string>
+    <string name="duress_pwd_same_as_owner_pin_error">Duress PIN cannot be the same as your screen lock PIN</string>
+    <string name="duress_pwd_same_as_owner_password_error">Duress password cannot be the same as your screen lock password</string>
+    <string name="duress_pwd_requires_pin_or_password">Set a PIN or password screen lock to use a duress credential</string>
+    <string name="duress_pwd_toast_added_pin">Added duress PIN</string>
+    <string name="duress_pwd_toast_added_password">Added duress password</string>
+    <string name="duress_pwd_toast_updated_pin">Updated duress PIN</string>
+    <string name="duress_pwd_toast_updated_password">Updated duress password</string>
+    <string name="duress_pwd_toast_deleted_pin">Deleted duress PIN</string>
+    <string name="duress_pwd_toast_deleted_password">Deleted duress password</string>
+    <string name="duress_pwd_pin_mismatch_error">Duress PINs don\'t match</string>
+    <string name="duress_pwd_password_mismatch_error">Duress passwords don\'t match</string>
 
 </resources>

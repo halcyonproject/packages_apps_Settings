@@ -3,180 +3,248 @@ package com.android.settings.security;
 import android.app.AlertDialog;
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.UserHandle;
+import android.text.Html;
 import android.util.Log;
+import android.view.WindowManager;
+import android.widget.Toast;
 
-import androidx.annotation.DrawableRes;
 import androidx.annotation.Nullable;
-import androidx.annotation.StringRes;
+import androidx.preference.Preference;
+import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceScreen;
 
 import com.android.internal.widget.LockPatternUtils;
 import com.android.internal.widget.LockscreenCredential;
 import com.android.settings.R;
+import com.android.settings.password.ChooseLockGeneric;
 import com.android.settings.password.ChooseLockSettingsHelper;
-import com.google.android.setupdesign.GlifRecyclerLayout;
-import com.google.android.setupdesign.items.IItem;
-import com.google.android.setupdesign.items.Item;
-import com.google.android.setupdesign.items.ItemGroup;
-import com.google.android.setupdesign.items.RecyclerItemAdapter;
+import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
+import com.android.settingslib.widget.FooterPreference;
+import com.android.settingslib.widget.SettingsBasePreferenceFragment;
+import com.android.settingslib.widget.TopIntroPreference;
 
-import java.util.Objects;
+import static com.android.internal.widget.LockPatternUtils.CREDENTIAL_TYPE_PASSWORD;
+import static com.android.internal.widget.LockPatternUtils.CREDENTIAL_TYPE_PIN;
 
-import static java.util.Objects.requireNonNull;
-
-public class DuressPasswordMainActivity extends DuressPasswordActivity implements RecyclerItemAdapter.OnItemSelectedListener {
+public class DuressPasswordMainActivity extends CollapsingToolbarBaseActivity {
     private static final String TAG = DuressPasswordMainActivity.class.getSimpleName();
-    private static final String KEY_USER_CREDENTIAL = "user_credential";
-    private static final String KEY_HAS_ASKED_FOR_USER_CREDENTIALS = "asked_for_user_credentials";
 
-    private GlifRecyclerLayout layout;
+    private static final int REQUEST_CONFIRM_CREDENTIAL = 100;
+    private static final int REQUEST_CHOOSE_LOCK = 101;
+    private static final String KEY_HAS_ASKED_FOR_USER_CREDENTIALS = "asked_for_user_creds";
+
+    @Nullable
     private LockscreenCredential userCredential;
     private boolean askedForUserCredentials;
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
-        var layout = new GlifRecyclerLayout(this);
-        this.layout = layout;
-        layout.setIcon(getDrawable(R.drawable.ic_lock));
-        layout.setHeaderText(R.string.duress_pwd_pref_title);
-        adjustDescriptionStyle(layout);
-        layout.setDescriptionText(R.string.duress_pwd_description);
-
-        setContentView(layout);
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
+        setTitle(R.string.duress_pwd_pref_title);
 
         if (savedInstanceState != null) {
-            userCredential = savedInstanceState.getParcelable(KEY_USER_CREDENTIAL, LockscreenCredential.class);
+            userCredential = savedInstanceState.getParcelable(
+                    ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD, LockscreenCredential.class);
             askedForUserCredentials = savedInstanceState.getBoolean(KEY_HAS_ASKED_FOR_USER_CREDENTIALS);
+        }
+
+        if (userCredential != null) {
+            attachFragmentIfNeeded();
+            return;
+        }
+
+        if (!askedForUserCredentials) {
+            var lockPatternUtils = new LockPatternUtils(this);
+            int credType = lockPatternUtils.getCredentialTypeForUser(UserHandle.myUserId());
+            if (credType != CREDENTIAL_TYPE_PIN && credType != CREDENTIAL_TYPE_PASSWORD) {
+                askedForUserCredentials = true;
+                var intent = new Intent(this, ChooseLockGeneric.class);
+                startActivityForResult(intent, REQUEST_CHOOSE_LOCK);
+                return;
+            }
+
+            launchConfirmCredential();
         }
     }
 
-    @Override
-    protected boolean hasUserCredential() {
-        return userCredential != null && !userCredential.isNone();
+    private void launchConfirmCredential() {
+        askedForUserCredentials = true;
+        boolean launched = new ChooseLockSettingsHelper.Builder(this)
+                .setRequestCode(REQUEST_CONFIRM_CREDENTIAL)
+                .setReturnCredentials(true)
+                .show();
+        if (!launched) {
+            finish();
+        }
     }
 
     @Override
     protected void onSaveInstanceState(Bundle outState) {
         super.onSaveInstanceState(outState);
-        outState.putParcelable(KEY_USER_CREDENTIAL, userCredential);
+        outState.putParcelable(ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD, userCredential);
         outState.putBoolean(KEY_HAS_ASKED_FOR_USER_CREDENTIALS, askedForUserCredentials);
     }
 
     @Override
-    protected void onResume() {
-        super.onResume();
-
-        if (userCredential == null) {
-            if (!getLockPatternUtils().isSecure(getUserId())) {
-                userCredential = LockscreenCredential.createNone();
-            } else if (!askedForUserCredentials) {
-                var b = new ChooseLockSettingsHelper.Builder(this);
-                b.setRequestCode(REQ_CODE_OBTAIN_USER_CREDENTIALS);
-                b.setReturnCredentials(true);
-                b.setForegroundOnly(true);
-                b.show();
-                askedForUserCredentials = true;
-            }
-        }
-
-        updateActionList();
-    }
-
-    private void updateActionList() {
-        if (userCredential == null) {
-            Log.d(TAG, "no userCredential, skipping updateActionList");
-            return;
-        }
-
-        var g = new ItemGroup();
-
-        if (getLockPatternUtils().hasDuressCredentials(userCredential)) {
-            g.addChild(createItem(R.string.duress_pwd_action_update, R.drawable.ic_edit));
-            g.addChild(createItem(R.string.duress_pwd_action_delete, R.drawable.ic_delete));
-        } else {
-            g.addChild(createItem(R.string.duress_pwd_action_add, R.drawable.ic_add_24dp));
-        }
-
-        var adapter = new RecyclerItemAdapter(g);
-        adapter.setOnItemSelectedListener(this);
-        layout.setAdapter(adapter);
-    }
-
-    private Item createItem(@StringRes int title, @DrawableRes int icon) {
-        var i = new Item();
-        i.setId(title);
-        i.setTitle(getText(title));
-        i.setIcon(getDrawable(icon));
-        return i;
-    }
-
-    // RecyclerItemAdapter.OnItemSelectedListener
-    @Override
-    public void onItemSelected(IItem iitem) {
-        Item item = (Item) iitem;
-        int id = item.getId();
-
-        if (id == R.string.duress_pwd_action_add || id == R.string.duress_pwd_action_update) {
-            var i = new Intent(this, DuressPasswordSetupActivity.class);
-            i.putExtra(DuressPasswordSetupActivity.EXTRA_TITLE_TEXT, id);
-            i.putExtra(DuressPasswordSetupActivity.EXTRA_USER_CREDENTIAL, userCredential);
-            allowNextOnStop = true;
-            startActivityForResult(i, REQ_CODE_SETUP);
-        } else if (id == R.string.duress_pwd_action_delete) {
-            var b = new AlertDialog.Builder(this);
-            b.setMessage(R.string.duress_pwd_action_delete_confirmation);
-            b.setPositiveButton(R.string.duress_pwd_delete_button, (dialog, which) -> {
-                LockPatternUtils lpu = getLockPatternUtils();
-                try {
-                    lpu.deleteDuressCredentials(userCredential);
-                } catch (Exception e) {
-                    Log.e(TAG, "deleteDuressCredentials failed", e);
-
-                    var d = new AlertDialog.Builder(this);
-                    d.setMessage(getString(R.string.duress_pwd_delete_error, e.toString()));
-                    d.setNeutralButton(R.string.duress_pwd_error_dialog_dismiss, null);
-                    d.show();
-                    return;
-                }
-                updateActionList();
-            });
-            b.setNegativeButton(R.string.duress_pwd_cancel_button, null);
-            b.show();
-        }
-    }
-
-    static final int REQ_CODE_OBTAIN_USER_CREDENTIALS = 1;
-    static final int REQ_CODE_SETUP = 2;
-
-    @Override
-    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        if (requestCode == REQ_CODE_SETUP) {
-            if (resultCode == RESULT_CANCELED) {
+    protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == REQUEST_CHOOSE_LOCK) {
+            var lockPatternUtils = new LockPatternUtils(this);
+            int credType = lockPatternUtils.getCredentialTypeForUser(UserHandle.myUserId());
+            if (credType == CREDENTIAL_TYPE_PIN || credType == CREDENTIAL_TYPE_PASSWORD) {
+                launchConfirmCredential();
+            } else {
                 finish();
             }
             return;
         }
-
-        if (requestCode != REQ_CODE_OBTAIN_USER_CREDENTIALS) {
-            throw new IllegalStateException(Integer.toString(resultCode));
-        }
-
-        Log.d(TAG, "onActivityResult, requestCode: " + requestCode + ", resultCode: " + resultCode);
-
-        if (resultCode != RESULT_OK) {
+        if (requestCode == REQUEST_CONFIRM_CREDENTIAL) {
+            if (resultCode == RESULT_OK && data != null) {
+                userCredential = data.getParcelableExtra(
+                        ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD, LockscreenCredential.class);
+                if (userCredential != null) {
+                    attachFragmentIfNeeded();
+                    return;
+                }
+            }
             finish();
-            return;
+        }
+    }
+
+    private void attachFragmentIfNeeded() {
+        var fm = getSupportFragmentManager();
+        if (fm.findFragmentById(com.android.settingslib.collapsingtoolbar.R.id.content_frame) == null) {
+            fm.beginTransaction()
+                    .replace(com.android.settingslib.collapsingtoolbar.R.id.content_frame,
+                            new DuressPasswordFragment())
+                    .commitNow();
+        }
+    }
+
+    @Nullable
+    LockscreenCredential getUserCredential() {
+        return userCredential;
+    }
+
+    public static class DuressPasswordFragment extends SettingsBasePreferenceFragment {
+        private static final int REQUEST_SETUP = 200;
+
+        @Override
+        public void onCreatePreferences(@Nullable Bundle savedInstanceState, @Nullable String rootKey) {
+            var context = requireContext();
+            PreferenceScreen screen = getPreferenceManager().createPreferenceScreen(context);
+            setPreferenceScreen(screen);
+            rebuildPreferences();
         }
 
-        if (data == null) {
-            throw new IllegalStateException("data == null");
+        @Override
+        public void onResume() {
+            super.onResume();
+            rebuildPreferences();
         }
 
-        var credential = data.getParcelableExtra(ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD, LockscreenCredential.class);
-        if (credential == null) {
-            throw new IllegalStateException("no returned credential");
+        @Override
+        public void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
+            super.onActivityResult(requestCode, resultCode, data);
+            if (requestCode == REQUEST_SETUP && resultCode == RESULT_OK) {
+                rebuildPreferences();
+            }
         }
-        userCredential = credential;
+
+        private void rebuildPreferences() {
+            var activity = (DuressPasswordMainActivity) requireActivity();
+            LockscreenCredential ownerCred = activity.getUserCredential();
+            if (ownerCred == null) {
+                return;
+            }
+
+            PreferenceScreen screen = getPreferenceScreen();
+            screen.removeAll();
+            var context = requireContext();
+            var lpu = new LockPatternUtils(context);
+
+            var intro = new TopIntroPreference(context);
+            intro.setTitle(R.string.duress_pwd_description);
+            screen.addPreference(intro);
+
+            int credType = lpu.getCredentialTypeForUser(UserHandle.myUserId());
+            boolean isPin = credType == CREDENTIAL_TYPE_PIN;
+            boolean isPassword = credType == CREDENTIAL_TYPE_PASSWORD;
+            boolean isSupportedLockType = isPin || isPassword;
+            boolean hasDuress = lpu.hasDuressCredentials(ownerCred);
+
+            var category = new PreferenceCategory(context);
+            screen.addPreference(category);
+
+            var actionPref = new Preference(context);
+            if (!isSupportedLockType) {
+                actionPref.setTitle(R.string.duress_pwd_action_add);
+                actionPref.setSummary(R.string.duress_pwd_requires_pin_or_password);
+                actionPref.setEnabled(false);
+            } else {
+                if (hasDuress) {
+                    actionPref.setTitle(isPin ? R.string.duress_pwd_action_update_pin
+                            : R.string.duress_pwd_action_update_password);
+                } else {
+                    actionPref.setTitle(isPin ? R.string.duress_pwd_action_add_pin
+                            : R.string.duress_pwd_action_add_password);
+                }
+                actionPref.setOnPreferenceClickListener(p -> {
+                    launchSetup(isPin, hasDuress, ownerCred);
+                    return true;
+                });
+            }
+            category.addPreference(actionPref);
+
+            if (hasDuress) {
+                var deletePref = new Preference(context);
+                deletePref.setTitle(isPin ? R.string.duress_pwd_action_delete_pin
+                        : isPassword ? R.string.duress_pwd_action_delete_password
+                        : R.string.duress_pwd_action_delete);
+                deletePref.setOnPreferenceClickListener(p -> {
+                    showDeleteDialog(lpu, ownerCred, isPin);
+                    return true;
+                });
+                category.addPreference(deletePref);
+            }
+
+            var footer = new FooterPreference(context);
+            footer.setTitle(Html.fromHtml(getString(R.string.duress_pwd_save_warning_text),
+                    Html.FROM_HTML_MODE_COMPACT));
+            screen.addPreference(footer);
+        }
+
+        private void launchSetup(boolean isPin, boolean isUpdate, LockscreenCredential ownerCred) {
+            var intent = new Intent(requireContext(), DuressPasswordSetupActivity.class);
+            intent.putExtra(DuressPasswordSetupActivity.EXTRA_IS_PIN, isPin);
+            intent.putExtra(DuressPasswordSetupActivity.EXTRA_IS_UPDATE, isUpdate);
+            intent.putExtra(DuressPasswordSetupActivity.EXTRA_USER_CREDENTIAL, ownerCred);
+            startActivityForResult(intent, REQUEST_SETUP);
+        }
+
+        private void showDeleteDialog(LockPatternUtils lpu, LockscreenCredential ownerCred, boolean isPin) {
+            var d = new AlertDialog.Builder(requireContext());
+            d.setMessage(R.string.duress_pwd_action_delete_confirmation);
+            d.setNegativeButton(R.string.duress_pwd_cancel_button, null);
+            d.setPositiveButton(R.string.duress_pwd_delete_button, (dialog, which) -> {
+                try {
+                    lpu.deleteDuressCredentials(ownerCred);
+                } catch (Throwable e) {
+                    Log.e(TAG, "", e);
+                    var err = new AlertDialog.Builder(requireContext());
+                    err.setMessage(getString(R.string.duress_pwd_delete_error, e.toString()));
+                    err.setNeutralButton(R.string.duress_pwd_error_dialog_dismiss, null);
+                    err.show();
+                    return;
+                }
+                Toast.makeText(requireContext(),
+                        isPin ? R.string.duress_pwd_toast_deleted_pin : R.string.duress_pwd_toast_deleted_password,
+                        Toast.LENGTH_SHORT).show();
+                rebuildPreferences();
+            });
+            d.show();
+        }
     }
 }

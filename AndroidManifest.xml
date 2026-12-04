@@ -3369,7 +3369,7 @@
 
         <activity android:name=".security.DuressPasswordMainActivity"
             android:excludeFromRecents="true"
-            android:theme="@style/GlifTheme.Light"
+            android:theme="@style/Theme.SubSettings"
             android:permission="android.permission.MANAGE_SAFETY_CENTER"
             android:exported="false">
 
@@ -3384,7 +3384,7 @@
 
         <activity android:name=".security.DuressPasswordSetupActivity"
             android:excludeFromRecents="true"
-            android:theme="@style/GlifTheme.Light"
+            android:theme="@style/Theme.SubSettings"
             android:exported="false" />
 
         <activity android:name=".biometrics.fingerprint.FingerprintEnrollSuggestionActivity"

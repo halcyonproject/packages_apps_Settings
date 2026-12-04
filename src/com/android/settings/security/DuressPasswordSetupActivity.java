@@ -2,197 +2,229 @@ package com.android.settings.security;
 
 import android.app.AlertDialog;
 import android.os.Bundle;
+import android.text.Editable;
+import android.text.Html;
+import android.text.InputType;
+import android.text.TextWatcher;
 import android.util.Log;
 import android.view.KeyEvent;
+import android.view.WindowManager;
 import android.view.inputmethod.EditorInfo;
-import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.annotation.IdRes;
 import androidx.annotation.Nullable;
-import androidx.annotation.StringRes;
 
 import com.android.internal.widget.LockPatternUtils;
 import com.android.internal.widget.LockscreenCredential;
 import com.android.internal.widget.PasswordValidationError;
 import com.android.settings.R;
-import com.google.android.setupcompat.template.FooterBarMixin;
-import com.google.android.setupcompat.template.FooterButton;
-import com.google.android.setupdesign.GlifLayout;
+import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
+import com.google.android.material.button.MaterialButton;
+import com.google.android.material.textfield.TextInputEditText;
+import com.google.android.material.textfield.TextInputLayout;
 
 import java.util.List;
 import java.util.Objects;
-import java.util.function.Function;
 
-public class DuressPasswordSetupActivity extends DuressPasswordActivity
-        implements TextView.OnEditorActionListener {
-    static final String TAG = DuressPasswordSetupActivity.class.getSimpleName();
-    static final String EXTRA_USER_CREDENTIAL = "user_credential";
-    static final String EXTRA_TITLE_TEXT = "title";
+public class DuressPasswordSetupActivity extends CollapsingToolbarBaseActivity {
+    private static final String TAG = DuressPasswordSetupActivity.class.getSimpleName();
+
+    public static final String EXTRA_IS_PIN = "is_pin";
+    public static final String EXTRA_IS_UPDATE = "is_update";
+    public static final String EXTRA_USER_CREDENTIAL = "user_credential";
+
+    private boolean isPin;
     private boolean isUpdate;
+    private LockscreenCredential userCredential;
 
-    enum DuressCredentialType {
-        PIN(LockscreenCredential::createPin,
-                R.id.pin_input, R.id.pin_input_confirmation,
-                R.string.lockpassword_confirm_pins_dont_match),
-        PASSWORD(LockscreenCredential::createPassword,
-                R.id.password_input, R.id.password_input_confirmation,
-                R.string.lockpassword_confirm_passwords_dont_match),
-        ;
+    private TextView titleView;
+    private TextInputLayout inputLayout;
+    private TextInputEditText inputEditText;
+    private MaterialButton primaryButton;
 
-        final Function<String, LockscreenCredential> credenialCreator;
-        final @IdRes int mainInputId;
-        final @IdRes int confirmationInputId;
-        final @StringRes int confirmationMismatchText;
-
-        DuressCredentialType(Function<String, LockscreenCredential> credenialCreator,
-                             int mainInputId, int confirmationInputId,
-                             int confirmationMismatchText) {
-            this.credenialCreator = credenialCreator;
-            this.mainInputId = mainInputId;
-            this.confirmationInputId = confirmationInputId;
-            this.confirmationMismatchText = confirmationMismatchText;
-        }
-
-        LockscreenCredential createCredential(DuressPasswordSetupActivity activity) {
-            EditText ed = activity.requireViewById(mainInputId);
-            return credenialCreator.apply(ed.getText().toString());
-        }
-    }
+    private boolean isConfirmStep;
+    @Nullable
+    private String firstEntry;
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
+        setTitle("");
+
+        var intent = getIntent();
+        isPin = intent.getBooleanExtra(EXTRA_IS_PIN, true);
+        isUpdate = intent.getBooleanExtra(EXTRA_IS_UPDATE, false);
+        userCredential = Objects.requireNonNull(
+                intent.getParcelableExtra(EXTRA_USER_CREDENTIAL, LockscreenCredential.class));
 
         setContentView(R.layout.duress_password_setup);
 
-        GlifLayout layout = requireViewById(R.id.glif_layout);
-        int headerText = getIntent().getIntExtra(EXTRA_TITLE_TEXT, 0);
-        isUpdate = headerText == R.string.duress_pwd_action_update;
-        layout.setHeaderText(headerText);
-        adjustDescriptionStyle(layout);
+        titleView = requireViewById(R.id.setup_title);
+        inputLayout = requireViewById(R.id.credential_input_layout);
+        inputEditText = requireViewById(R.id.credential_input);
+        primaryButton = requireViewById(R.id.primary_button);
+        MaterialButton cancelButton = requireViewById(R.id.cancel_button);
 
-        FooterBarMixin footerBar = layout.getMixin(FooterBarMixin.class);
-        {
-            var b = new FooterButton.Builder(this);
-            b.setText(isUpdate ? R.string.duress_pwd_update_button : R.string.duress_pwd_add_button);
-            b.setButtonType(FooterButton.ButtonType.DONE);
-            b.setListener(v -> save());
-            b.setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Primary);
-            footerBar.setPrimaryButton(b.build());
+        if (isPin) {
+            inputEditText.setInputType(
+                    InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
+        } else {
+            inputEditText.setInputType(
+                    InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
         }
-        {
-            var b = new FooterButton.Builder(this);
-            b.setText(R.string.duress_pwd_cancel_button);
-            b.setButtonType(FooterButton.ButtonType.CANCEL);
-            b.setListener(v -> finish());
-            b.setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Secondary);
-            footerBar.setSecondaryButton(b.build());
-        }
-        for (var ct : DuressCredentialType.values()) {
-            for (int id : new int[] { ct.mainInputId, ct.confirmationInputId }) {
-                EditText ed = requireViewById(id);
-                ed.setTag(ct);
-                ed.setOnEditorActionListener(this);
+
+        cancelButton.setOnClickListener(v -> {
+            if (isConfirmStep) {
+                enterFirstStep();
+            } else {
+                finish();
             }
-        }
+        });
+        primaryButton.setOnClickListener(v -> onPrimaryClicked());
+
+        inputEditText.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {}
+
+            @Override
+            public void afterTextChanged(Editable s) {
+                updatePrimaryButtonState();
+            }
+        });
+
+        inputEditText.setOnEditorActionListener((v, actionId, event) -> {
+            if (actionId == EditorInfo.IME_ACTION_DONE
+                    || (event != null && event.getKeyCode() == KeyEvent.KEYCODE_ENTER)) {
+                if (primaryButton.isEnabled()) {
+                    onPrimaryClicked();
+                }
+                return true;
+            }
+            return false;
+        });
+
+        enterFirstStep();
+        inputEditText.requestFocus();
     }
 
-    // TextView.OnEditorActionListener
-    @Override
-    public boolean onEditorAction(TextView v, int actionId, KeyEvent event) {
-        if ((actionId != EditorInfo.IME_ACTION_NEXT && actionId != EditorInfo.IME_ACTION_DONE)) {
+    private void enterFirstStep() {
+        isConfirmStep = false;
+        firstEntry = null;
+        titleView.setText(isPin ? R.string.duress_pwd_enter_pin : R.string.duress_pwd_enter_password);
+        inputLayout.setHint(isPin ? R.string.unlock_set_unlock_pin_title
+                : R.string.unlock_set_unlock_password_title);
+        inputLayout.setError(null);
+        inputEditText.setText("");
+        primaryButton.setText(R.string.next_label);
+        updatePrimaryButtonState();
+    }
+
+    private void enterConfirmStep(String entry) {
+        isConfirmStep = true;
+        firstEntry = entry;
+        titleView.setText(isPin ? R.string.duress_pwd_confirm_pin : R.string.duress_pwd_confirm_password);
+        inputLayout.setHint(isPin ? R.string.unlock_set_unlock_pin_title
+                : R.string.unlock_set_unlock_password_title);
+        inputLayout.setError(null);
+        inputEditText.setText("");
+        primaryButton.setText(isUpdate ? R.string.duress_pwd_update_button
+                : R.string.duress_pwd_add_button);
+        updatePrimaryButtonState();
+    }
+
+    private LockscreenCredential createCandidateCredential(String text) {
+        return isPin ? LockscreenCredential.createPin(text)
+                : LockscreenCredential.createPassword(text);
+    }
+
+    private boolean matchesOwnerCredential(String text) {
+        if (userCredential.isNone() || text.isEmpty()) {
             return false;
         }
-
-        EditText ed = (EditText) v;
-        DuressCredentialType ct = (DuressCredentialType) ed.getTag();
-        int id = v.getId();
-
-        if (id == ct.mainInputId) {
-            return !checkCredentialInputErrors(ct);
-        }
-        if (id == ct.confirmationInputId) {
-            return !checkCredentialConfirmationError(ct);
-        }
-        return false;
+        return userCredential.equals(createCandidateCredential(text));
     }
 
-    private void save() {
-        boolean credentialCheckRes = true;
-        for (DuressCredentialType ct : DuressCredentialType.values()) {
-            credentialCheckRes &= checkCredentialInputErrors(ct);
-            credentialCheckRes &= checkCredentialConfirmationError(ct);
-        }
-        if (!credentialCheckRes) {
+    private void updatePrimaryButtonState() {
+        String text = inputEditText.getText() != null ? inputEditText.getText().toString() : "";
+
+        if (!isConfirmStep && matchesOwnerCredential(text)) {
+            inputLayout.setError(getString(isPin ? R.string.duress_pwd_same_as_owner_pin_error
+                    : R.string.duress_pwd_same_as_owner_password_error));
+            primaryButton.setEnabled(false);
             return;
         }
 
-        var userCredential = getIntent().getParcelableExtra(EXTRA_USER_CREDENTIAL, LockscreenCredential.class);
-        Objects.requireNonNull(userCredential, EXTRA_USER_CREDENTIAL);
-        LockscreenCredential pin = DuressCredentialType.PIN.createCredential(this);
-        LockscreenCredential password = DuressCredentialType.PASSWORD.createCredential(this);
-        LockPatternUtils lockPatternUtils = getLockPatternUtils();
+        inputLayout.setError(null);
+        primaryButton.setEnabled(!text.isEmpty());
+    }
 
-        Runnable save = () -> {
+    private void onPrimaryClicked() {
+        String text = inputEditText.getText() != null ? inputEditText.getText().toString() : "";
+
+        if (!isConfirmStep) {
+            if (matchesOwnerCredential(text)) {
+                inputLayout.setError(getString(isPin ? R.string.duress_pwd_same_as_owner_pin_error
+                        : R.string.duress_pwd_same_as_owner_password_error));
+                primaryButton.setEnabled(false);
+                return;
+            }
+
+            LockscreenCredential candidate = createCandidateCredential(text);
+            List<PasswordValidationError> errors = LockPatternUtils.validateDuressCredential(candidate);
+            if (!errors.isEmpty()) {
+                inputLayout.setError(convertValidationErrors(errors));
+                return;
+            }
+
+            enterConfirmStep(text);
+            return;
+        }
+
+        if (!text.equals(firstEntry)) {
+            inputLayout.setError(getText(isPin ? R.string.duress_pwd_pin_mismatch_error
+                    : R.string.duress_pwd_password_mismatch_error));
+            return;
+        }
+
+        LockscreenCredential candidate = createCandidateCredential(text);
+        LockscreenCredential pin = isPin ? candidate : LockscreenCredential.createNone();
+        LockscreenCredential password = isPin ? LockscreenCredential.createNone() : candidate;
+        var lpu = new LockPatternUtils(this);
+
+        Runnable saveAction = () -> {
             try {
-                lockPatternUtils.setDuressCredentials(userCredential, pin, password);
-            } catch (Exception e) {
-                Log.e(TAG, "setDuressCredentials failed", e);
-
+                lpu.setDuressCredentials(userCredential, pin, password);
+            } catch (Throwable e) {
+                Log.e(TAG, "", e);
                 var d = new AlertDialog.Builder(this);
                 d.setMessage(getString(R.string.duress_pwd_save_error, e.toString()));
                 d.setNeutralButton(R.string.duress_pwd_error_dialog_dismiss, null);
                 d.show();
                 return;
             }
-            Toast.makeText(this,
-                    isUpdate ? R.string.duress_pwd_toast_updated : R.string.duress_pwd_toast_added,
-                    Toast.LENGTH_LONG).show();
+            int toastRes = isUpdate
+                    ? (isPin ? R.string.duress_pwd_toast_updated_pin : R.string.duress_pwd_toast_updated_password)
+                    : (isPin ? R.string.duress_pwd_toast_added_pin : R.string.duress_pwd_toast_added_password);
+            Toast.makeText(this, toastRes, Toast.LENGTH_SHORT).show();
+            setResult(RESULT_OK);
             finish();
         };
 
-        if (isUpdate) {
-            save.run();
-        } else {
-            var warning = new AlertDialog.Builder(this);
-            warning.setTitle(R.string.duress_pwd_save_warning_title);
-            warning.setMessage(R.string.duress_pwd_save_warning_text);
-            warning.setNegativeButton(R.string.duress_pwd_cancel_button, null);
-            warning.setPositiveButton(R.string.duress_pwd_proceed_button, (d, w) -> {
-                save.run();
-            });
-            warning.show();
-        }
+        var warning = new AlertDialog.Builder(this);
+        warning.setTitle(R.string.duress_pwd_save_warning_title);
+        warning.setMessage(Html.fromHtml(getString(R.string.duress_pwd_save_warning_text),
+                Html.FROM_HTML_MODE_COMPACT));
+        warning.setNegativeButton(R.string.duress_pwd_cancel_button, null);
+        warning.setPositiveButton(R.string.duress_pwd_proceed_button, (d, which) -> saveAction.run());
+        warning.show();
     }
 
-    private boolean checkCredentialInputErrors(DuressCredentialType ct) {
-        EditText ed = requireViewById(ct.mainInputId);
-        String text = ed.getText().toString();
-        LockscreenCredential c = ct.credenialCreator.apply(text);
-
-        List<PasswordValidationError> errors = LockPatternUtils.validateDuressCredential(c);
-        String error = null;
-        boolean res = true;
-        if (!errors.isEmpty()) {
-            res = false;
-            error = convertValidationErrors(c.isPassword(), errors);
-        }
-        ed.setError(error);
-        return res;
-    }
-
-    private boolean checkCredentialConfirmationError(DuressCredentialType ct) {
-        EditText main = requireViewById(ct.mainInputId);
-        EditText confirmation = requireViewById(ct.confirmationInputId);
-
-        boolean res = main.getText().toString().equals(confirmation.getText().toString());
-        confirmation.setError(res ? null : getText(ct.confirmationMismatchText));
-        return res;
-    }
-
-    private String convertValidationErrors(boolean isPassword, List<PasswordValidationError> errors) {
+    private String convertValidationErrors(List<PasswordValidationError> errors) {
         var sb = new StringBuilder();
         for (PasswordValidationError e : errors) {
             if (sb.length() > 0) {
@@ -200,12 +232,12 @@ public class DuressPasswordSetupActivity extends DuressPasswordActivity
             }
             switch (e.errorCode) {
                 case PasswordValidationError.TOO_SHORT:
-                    sb.append(getString(isPassword
+                    sb.append(getString(!isPin
                             ? R.string.lockpassword_password_too_short
                             : R.string.lockpassword_pin_too_short, e.requirement));
                     break;
                 case PasswordValidationError.TOO_LONG:
-                    sb.append(getString(isPassword
+                    sb.append(getString(!isPin
                             ? R.string.lockpassword_password_too_long
                             : R.string.lockpassword_pin_too_long, e.requirement + 1));
                     break;
